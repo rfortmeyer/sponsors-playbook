@@ -1,0 +1,81 @@
+The Sponsor's Playbook
+Lesson 40: The rise of private credit and what it changes
+
+Welcome to The Sponsor's Playbook. This is lesson 40: The rise of private credit and what it changes.
+
+Picture this. Your sponsor finds a freight brokerage in the Southeast, a good one, about eight million dollars of EBITDA. The seller has a second bidder and wants to sign in five weeks. Your deal partner calls and says, "We need the financing locked before we submit the offer."
+
+In the old model, that meant a bank. The bank would take weeks to underwrite and syndicate the loan to a crowd of investors, and it might change terms mid-process if the market moved. Today the sponsor makes one call to a private credit fund. That fund says it can commit the whole amount, hold it on its own books, and close in time.
+
+That shift is what we're covering today. It changes who your lender is, how fast you can move, and what happens when you need a favor.
+
+Let's define it. Private credit, in this context, means loans made to companies by non-bank lenders. Think direct lending funds, business development companies, insurance-backed credit platforms, and pension money. They lend from pooled capital and usually hold the loan until it's repaid. They don't sell it into a public market.
+
+Compare that to the broadly syndicated loan market. There, a bank arranges the deal, gets a credit rating, markets it to dozens or hundreds of institutional investors, and the loan can trade afterward. That market tends to favor larger companies. Private credit grew up serving the middle market, the companies too small, too complex, or too time-pressed for that process. It has since grown into the larger deal sizes too.
+
+Why did it grow? After the financial crisis, banks faced tighter capital rules and pulled back from middle-market leveraged lending. Institutional investors wanted yield and stepped in. Sponsors liked what they found. Since then it has become a standard part of the buyout toolkit, and the rate environment of recent years made floating-rate loans especially attractive to investors.
+
+Now the core product. The most common structure is the unitranche. Instead of a first lien term loan plus a second lien or mezzanine piece, you get one loan with one blended interest rate, one set of documents, and often one lender or a small group. Alongside it, you often see a delayed draw term loan. That's a commitment to lend money later, for add-on acquisitions, if you meet agreed conditions. The revolver we covered in lesson 35 may sit with the same lenders or with a bank.
+
+The loan is floating rate. You pay a benchmark, today usually SOFR, plus a fixed margin. Margins vary by cycle, size, and credit quality, so treat any number I give you as illustrative. In recent years, margins on middle-market private credit have often run higher than on comparable syndicated loans, though competition among lenders has narrowed that gap at various points.
+
+So what is different in practice? Four things.
+
+First, speed and certainty. One or a few lenders can decide quickly, and there's no marketing process where the market can turn on you.
+
+Second, flexibility. A lender that holds the loan can design around your situation. Delayed draw capacity for add-ons is a good example. A syndicated loan can do this too, but private lenders often tailor it more.
+
+Third, covenants. Many syndicated loans for larger borrowers are covenant-lite, with no maintenance test other than a springing one on the revolver. Private credit loans in the middle market more often keep a maintenance covenant, often a leverage test, sometimes a fixed charge test. That brings back everything from lessons 32 and 33. Although I should say this varies by deal size. At the top end of private credit, cov-lite terms have shown up too.
+
+Fourth, the relationship. When trouble comes, you aren't dealing with a faceless group of holders and an agent bank. You are dealing with people at one fund who know your name. That helps and hurts, and we'll get to both.
+
+Now, a worked example. Keep the numbers simple.
+
+Your company has thirty million dollars of EBITDA. The sponsor is financing a recapitalization and wants one hundred thirty-five million dollars of debt. That's four and a half times leverage.
+
+Option one is a private credit unitranche. The margin is SOFR plus five and a half percent. Let's assume SOFR is about four percent. So the all-in rate is about nine and a half percent. On one hundred thirty-five million, that's roughly twelve point eight million dollars of interest a year. The lender charges a two percent upfront fee or original issue discount, about two point seven million dollars. It includes a thirty million dollar delayed draw for add-ons. The maintenance covenant is leverage at six times, which we'll test in a moment. The commitment can be signed in about six weeks.
+
+Option two is a syndicated loan, assuming your company can even access that market. The margin is SOFR plus four and a half percent. All-in is about eight and a half percent. Interest on the same one hundred thirty-five million is about eleven and a half million dollars. Upfront fees are one and a half percent, about two million dollars. It's cov-lite. But the process takes longer, the market may move before it closes, and there's no ready add-on commitment. If you want to do an acquisition later, you'll rely on an incremental facility, which means a new deal.
+
+Compare costs. Private credit costs about one percentage point more in margin. On one hundred thirty-five million dollars, that is about one point three five million dollars a year. Add roughly seven hundred thousand dollars of extra upfront fees. Over three years, you'd pay somewhere around four and a half million dollars more. That's real money.
+
+What did you buy for it? Certainty of close. A committed pool for add-ons. One counterparty to call. Terms shaped to your business, such as a negotiated addback for branch startup losses, which we discussed in lesson 34.
+
+Now test the covenant. Debt is one hundred thirty-five million. The leverage limit is six times. Divide one thirty-five by six and you get twenty-two and a half million dollars. That's the minimum EBITDA you can have before breaching. Your EBITDA is thirty. So EBITDA can fall seven and a half million, or twenty-five percent, before you trip. That's a reasonable cushion by market standards, often set around twenty-five to thirty-five percent below the sponsor's model. But freight is cyclical. Brokers lived through a long freight downturn where gross margin per load got squeezed. A twenty-five percent EBITDA drop isn't a far-fetched scenario. It's a planning case.
+
+Now the floating rate. If SOFR rises one percentage point, interest goes up about one point three five million dollars. If it falls one point, interest falls by that amount. Unless you hedge, rate moves hit your fixed charge coverage directly, as we saw in lesson 33.
+
+So which option is better? Neither, in the abstract. The sponsor picks private credit when speed, certainty, and add-on capacity outweigh the extra cost. The board should ask whether the extra four and a half million dollars is the price of a deal that otherwise doesn't happen. If it is, it's cheap. If the sponsor had time and market access, it may be an expensive convenience.
+
+Now, what this means for you as COO and General Counsel.
+
+First, your lender is closer to your business. Private credit funds often require monthly financials, quarterly compliance certificates, and sometimes lender calls. They'll ask for operating detail: gross margin per load, customer concentration, carrier payables, receivables aging, and the status of any claims. For a broker, that includes contingent auto liability exposure from carrier-selection lawsuits, insurance coverage, and your broker bond. You'll supply much of that data. Build a clean reporting package once, reconcile it to what goes to the board, and keep one set of numbers, as lesson 39 said.
+
+Second, you'll be negotiating more of the documents. With fewer lenders, terms are more negotiable. Spend your energy on definitions. The EBITDA definition, the addback caps, how capitalized software is treated, how startup branch losses are handled, and the conditions to drawing the delayed draw loan. Check the ticking fee, which is what you pay on the undrawn commitment. Check the deadline to use it. Many commitments expire after twelve to twenty-four months, so a delayed acquisition can leave you paying for nothing.
+
+Third, call protection matters. Private credit loans often come with prepayment premiums. A common pattern is something like one-oh-two in year one and one-oh-one in year two, though some are longer, and some have a make-whole in the first period. That affects lesson 38. Repricing a private loan is not as free as repricing a syndicated one. And it affects an exit. If a buyer wants to refinance your debt in eighteen months, call protection is a cost in the sale.
+
+Fourth, how will each party look at this? The sponsor sees speed, certainty, add-on capacity, and a lender that may flex in a downturn. The sponsor also remembers that the lender may hold many loans with the same sponsor, so the relationship runs both ways. The board looks at total cost, covenant headroom, and what the lender can do in default. The lender looks at your reporting, your cash forecast, and whether surprises come from you or from their own monitoring.
+
+Fifth, think about a stressed scenario. A lender that holds the whole loan can amend quickly, and often more constructively than a crowd of holders can. But it can also be tough. It may charge an amendment fee, raise the margin, add a PIK component, or tighten reporting. And it has the leverage to do that. Don't assume friendliness means softness.
+
+Now the common mistakes.
+
+Mistake one: comparing offers on margin alone. Spread is the headline. The real cost includes the upfront fee, the call protection, the ticking fee on undrawn capacity, the draw conditions, and your costs of reporting. And the real benefit includes how fast it closes and how easily you can do the next acquisition.
+
+Mistake two: treating the relationship as a substitute for the document. The lender's people may be great. But their credit committee decides, and the fund's own limits, timelines, and investors drive their behavior. A friendly partner does not change a tight definition. If you need something, get it written in before signing.
+
+Mistake three: ignoring the floating rate. Private credit is almost always floating. If you borrow at four and a half times and rates rise, your coverage shrinks while your leverage ratio doesn't change. Know your hedging policy, your lender's requirements, and what a one point rate move does to your fixed charge test.
+
+Let's recap.
+
+Private credit means non-bank lenders making loans they hold. Typical products are unitranche loans, delayed draw term loans, and revolvers. The trade-off against syndicated loans is usually a higher price in exchange for speed, certainty, flexibility, and a single counterparty. Maintenance covenants are more common in the middle market, though it varies by deal size and cycle. In our example, an extra one point three five million dollars a year in interest, plus extra fees, bought certainty and add-on capacity, with a leverage covenant that tolerated about a twenty-five percent EBITDA decline. And for you, the work is the same as before, applied to a closer relationship: supply clean numbers, read the definitions, understand draw conditions and call protection, and run the downside including rate moves.
+
+Here's your question for today. If your lender called this afternoon and asked for a clear picture of the next two quarters, which numbers would you be confident giving them, and which would you need to check first?
+
+Next time, we'll look at what actually drives multiple expansion.
+
+Key takeaways:
+- Private credit means non-bank lenders that hold the loans they make, most often unitranche loans plus delayed draw commitments for add-ons, and it typically trades a higher all-in cost for speed, certainty, flexibility, and a single counterparty; covenant packages and pricing vary by deal size and cycle.
+- Compare private credit and syndicated offers on total cost and flexibility, including margin, upfront fees, call protection, ticking fees, draw conditions, floating-rate exposure, and covenant headroom, not just the spread.
+- As COO and General Counsel, expect closer lender scrutiny: deliver one reconciled set of numbers, negotiate definitions and addbacks before signing, track delayed draw deadlines, and run downside and rate-change cases against the covenant.
