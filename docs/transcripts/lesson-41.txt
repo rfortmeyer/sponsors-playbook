@@ -1,0 +1,101 @@
+The Sponsor's Playbook
+Lesson 41: What actually drives multiple expansion
+
+Welcome to The Sponsor's Playbook. This is lesson 41: What actually drives multiple expansion.
+
+Picture a board meeting three years into the hold. The sponsor's deal partner puts up one slide. It shows the original model, and one line on it says, "Exit multiple: same as entry." Then she says, "We keep getting asked to underwrite a higher number. Tell me why a buyer would pay it."
+
+Nobody answers right away. Then the CFO talks about growth, the head of sales talks about pipeline, and you, the COO and General Counsel, realize you have a few answers of your own. You just haven't thought of them as valuation answers.
+
+That's today's lesson. Multiple expansion is the part of private equity returns people talk about most casually and understand least. Let's take it apart.
+
+Start with the basics, which you already know, so I'll be quick. Enterprise value is the multiple times EBITDA. If a company is worth ten times EBITDA, every dollar of EBITDA is worth ten dollars of enterprise value. Equity value is enterprise value minus net debt.
+
+So equity returns come from three sources. First, EBITDA growth. Second, debt paydown, meaning cash the business generates that reduces net debt. Third, the change in the multiple between entry and exit. Multiple expansion is that third piece. You buy at ten times, you sell at eleven, and you've expanded by one turn.
+
+Here's the point most people miss. The multiple is not a reward for doing a good job. It's a price, and the price is set by a buyer's view of three things: how much cash the business will produce, how fast that cash will grow, and how confident they are in both. A higher multiple means the buyer is paying more per dollar of EBITDA because they believe those dollars are more durable, more growable, or less risky.
+
+So when we ask what drives expansion, we're really asking two questions. What changes in the market? And what changes in the company?
+
+Take the market first, because it's the part you don't control. Multiples move with interest rates, with credit availability, with how many buyers are chasing deals, and with sentiment about a sector. Lessons 37 and 40 touched on this from the debt side. When private credit is abundant and cheap, buyers can pay more and still hit their returns. When credit tightens, multiples compress, even for good companies. A sponsor can have a perfect hold period and still sell into a weak market.
+
+That's why careful sponsors separate market expansion from company-specific expansion. They'll happily accept the first if it shows up. They try not to underwrite it.
+
+Now the company side. This is where you work. In practice, buyers pay up for roughly six things.
+
+One is scale. Larger companies usually trade at higher multiples. There are more buyers who can afford them, the earnings are less volatile, and one lost customer doesn't sink the year.
+
+Two is growth, especially organic growth. A business growing twelve percent on its own is valued differently from one growing three percent.
+
+Three is quality of revenue. Is it recurring, contracted, repeat, or one-off? We'll spend all of next lesson on this, so I'll just flag it now. It's usually the biggest lever.
+
+Four is concentration and diversification. If one customer is thirty percent of gross profit, a buyer prices that fear in.
+
+Five is margin and cash conversion. Not just high EBITDA, but EBITDA that turns into cash without heavy working capital or capital spending.
+
+Six is management depth and information quality. A buyer who can see clean, reliable numbers and a team that doesn't depend on one founder pays for lower risk.
+
+Notice that none of those is "we made more EBITDA." The multiple depends on the character of the EBITDA, not just the amount.
+
+Now an edge case, and it matters in freight. Multiples and earnings often move in opposite directions across a cycle. In a freight downturn, brokerage gross margins get squeezed, EBITDA falls, and buyers often look through the trough and pay a higher multiple on depressed earnings. At the peak, when spot rates are high and margins are fat, buyers often apply a lower multiple, because they don't believe the peak is permanent. So a seller can get hurt twice: selling at the top of the cycle and getting a lower multiple on a number the buyer is already haircutting. Selling at the bottom has its own problem, which is a low EBITDA base. Either way, the quality of earnings story becomes the thing that separates you from the cycle.
+
+Let's make this concrete with a worked example. I'll keep the numbers clean and ignore fees and management equity.
+
+A sponsor buys a freight brokerage with twenty million dollars of EBITDA at ten times. Enterprise value is two hundred million dollars. They finance it with one hundred million of debt, which is five times leverage, and one hundred million of equity.
+
+Five years later, EBITDA has grown to thirty million. Over those years, the business generated enough cash to pay debt down from one hundred million to seventy million. Hold those facts fixed. The only thing we'll vary is the exit multiple.
+
+Scenario one: they exit at the same ten times. Enterprise value is three hundred million. Subtract seventy million of debt, and equity is two hundred thirty million. On one hundred million invested, that's a two point three times return.
+
+Look at where the gain of one hundred thirty million came from. EBITDA grew by ten million, and at ten times that's one hundred million of value. Debt paydown added thirty million. The multiple contributed zero. So in the base case, nearly all the return is operating performance and cash, with no help from the multiple.
+
+Scenario two: the market is tougher and they exit at eight times. Enterprise value is two hundred forty million. Subtract seventy, and equity is one hundred seventy million. That's one point seven times. Two turns of compression took sixty million dollars out of the equity.
+
+Scenario three: they exit at twelve times. Enterprise value is three hundred sixty million. Subtract seventy, and equity is two hundred ninety million. That's two point nine times.
+
+Here's the arithmetic to remember. With thirty million of exit EBITDA, every one turn of multiple is worth thirty million dollars of enterprise value. All of that falls to equity, because the debt is fixed. On a hundred million equity check, one turn is about three tenths of a turn of return. That's why sponsors care so much. Debt makes the multiple a levered bet.
+
+It also explains how a sponsor thinks about downside. If you assume ten times going in, a loss of two turns at exit takes out more return than the growth plan added. A good plan survives a lower exit multiple. A fragile plan needs the multiple to rescue it.
+
+One more piece of the example, because it's the trap. Suppose that along the way the company bought five million dollars of EBITDA in small brokerages at six times, so thirty million dollars. Once folded into a larger platform, that EBITDA is valued at ten times, so fifty million. That's twenty million dollars of value created by what's called multiple arbitrage, or buy-and-build. It's real money. But it isn't the platform's multiple expanding. It's the blended average moving because you bought cheaper things. And it only holds if the acquired earnings really behave like platform earnings, meaning the customers stay, the carriers stay, and the integration works. If a buyer's diligence finds otherwise, they'll value that slice at the lower multiple, and the arbitrage disappears.
+
+So what does this mean for you, as COO and General Counsel?
+
+First, you own several of the proof points. A buyer's diligence team will go through your world in detail. They'll read the top customer contracts: term, termination rights, volume commitments, pricing mechanics, and change-of-control or assignment clauses. If your largest accounts can leave on thirty days' notice and nothing is written down, you've got a lot of revenue that a buyer will treat as spot business. Moving key customers to longer terms, or at least clean, current master agreements, is a legal task that directly supports valuation.
+
+Second, compliance. In brokerage, that means your operating authority, your surety bond or trust requirements, how you classify agents and employees, your handling of cargo claims, and your controls against double brokering and fraud. None of these will raise your multiple by itself. But a problem found in diligence shows up as a price reduction, a special indemnity, or an escrow. Clean compliance protects the multiple rather than expanding it. That's still worth money.
+
+Third, recruiting. Management depth is a valuation input. A branch network where the top performers could walk out with their books looks risky. Retention agreements, non-competes where enforceable, and a bench of second-line leaders reduce that risk. Enforceability varies by state, so check yours.
+
+Fourth, data. Your data and development group is the difference between telling a story and proving one. Can you show gross margin per load by customer, repeat rate, share of contractual versus spot volume, and customer cohort retention? Can you reconcile them to the financials? A buyer pays for numbers they trust.
+
+Fifth, your startup branch unit. New branches usually lose money at first, and those losses affect reported EBITDA. Back in lesson 34 we saw covenants cap how much startup loss can be added back. Buyers can be just as picky. Some will credit a branch with a proven ramp, with cohorts of earlier branches showing when they break even. Others will treat the losses as a cost of doing business. Your tracking of branch ramp curves is what lets the sponsor argue for the first view.
+
+Now how do the sponsor, the board, and the lenders look at all this?
+
+The sponsor thinks about the exit from day one. They'll ask what story the next buyer will pay for, and what evidence will back it up. They want a short list of metrics that move the story and a plan for each.
+
+The board will want those metrics in regular reporting, tied to the same numbers used in the covenant calculations, as we discussed in lessons 33 and 39. One set of reconciled numbers.
+
+Lenders care less about your multiple and more about the cushion beneath their loan. If the enterprise value is two hundred million and the debt is one hundred million, the loan is covered by half the value. If the multiple drops two turns, the cushion shrinks. Private credit lenders in particular watch this, as lesson 40 suggested, and a business with durable earnings gets better terms.
+
+Now a few common mistakes.
+
+The first is underwriting multiple expansion in the base case. Sponsors with discipline treat it as upside. If your plan only works with a higher exit multiple, push back early, because the plan is more fragile than it looks.
+
+The second is confusing buy-and-build arbitrage with improvement. Acquiring cheap earnings is a legitimate strategy. But if the acquired businesses aren't integrated, the buyer won't give them the platform multiple. Your integration work, systems, contracts, and people are what make the arbitrage stick.
+
+The third is chasing EBITDA that buyers will discount. Growing volume at thin margins, leaning on large addbacks, or booking one-time wins as run-rate can raise the number and lower the multiple at the same time. The buyer's quality of earnings review will strip them out. A smaller EBITDA that's clean often beats a larger one that needs explaining.
+
+Let's recap.
+
+Multiple expansion is the change between the entry and exit multiple, one of three return sources alongside EBITDA growth and debt paydown. A multiple is a price for confidence in cash flow, so what moves it is scale, organic growth, revenue quality, diversification, cash conversion, and management and data quality, plus a market you don't control. In our example, a one turn change was worth thirty million dollars of equity, so a plan should survive a lower exit multiple. For you, the levers are contracts, compliance, talent, data, and how you present branch economics.
+
+Here's your question for today. If a buyer paid one full turn more for your company in three years, what would they point to? And which of those things could you prove with data today?
+
+Next time, we'll go deeper on the biggest driver in that list: quality of revenue, and how recurring, contracted, and transactional income get valued differently.
+
+Key takeaways:
+- Multiple expansion is only one of three return sources, alongside EBITDA growth and debt paydown, and because debt is fixed, each turn of exit multiple flows entirely to equity. In our example, one turn was worth thirty million dollars on a hundred million equity check.
+- Buyers pay for the character of EBITDA, meaning durability, growth, concentration, cash conversion, and management and data quality, not just its size, and market-driven expansion should be treated as upside rather than underwritten. Multiples and earnings can also move in opposite directions across the freight cycle.
+- As COO and General Counsel, you control proof points: customer contract terms, compliance hygiene, talent retention, reliable KPIs, and branch ramp evidence. Avoid mistaking buy-and-build arbitrage for improvement, and avoid growing EBITDA that a buyer will discount.
