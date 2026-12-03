@@ -655,6 +655,22 @@
         "As COO and General Counsel, you control proof points: customer contract terms, compliance hygiene, talent retention, reliable KPIs, and branch ramp evidence. Avoid mistaking buy-and-build arbitrage for improvement, and avoid growing EBITDA that a buyer will discount."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 41,
+      "title": "Quality of revenue: recurring, contracted, and transactional",
+      "file": "lesson-42.mp3",
+      "bytes": 5843948,
+      "duration": "0:12:10",
+      "pub_date": "Thu, 03 Dec 2026 11:05:47 +0000",
+      "generated": "20261203110547",
+      "words": 2044,
+      "takeaways": [
+        "Recurring describes behavior, contracted describes legal obligation, and transactional means every sale restarts at zero; in brokerage, routing-guide freight is usually repeat revenue, not contracted, unless it carries real minimums, terms, and termination protections.",
+        "Buyers value each type of EBITDA differently, so shifting the mix toward committed revenue can raise value without growing EBITDA (in our illustration, from seven point eight to eight point six times), but fixed-price contracts can still squeeze margin when costs rise.",
+        "As COO and General Counsel, build a contract abstract for material customers, define revenue labels consistently across data, sponsor, board, and lender reporting, track branch customer cohorts from spot to repeat to committed, and count only the revenue stage you can prove."
+      ],
+      "tts": "openai:default"
     }
   ]
 }

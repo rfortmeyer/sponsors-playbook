@@ -1,0 +1,95 @@
+The Sponsor's Playbook
+Lesson 42: Quality of revenue: recurring, contracted, and transactional
+
+Welcome to The Sponsor's Playbook. This is lesson 42: Quality of revenue: recurring, contracted, and transactional.
+
+Picture a diligence call. A buyer's analyst is on the line with your CFO. Your company just had a record year. The analyst says, "Great. Of that revenue, how much is committed for next year?"
+
+There's a pause. Your CFO says, "Well, most of it is contract freight. Those customers have been with us for years."
+
+The analyst asks, "Is there a volume commitment?"
+
+Another pause. "Not exactly."
+
+That "not exactly" can cost a turn of multiple. Today is about why. It's about the difference between revenue that repeats, revenue that's committed, and revenue that has to be won again every week.
+
+Last lesson, we said buyers pay for the character of EBITDA, not just its size. Quality of revenue is the most important part of that character. It asks one question: how likely is this revenue to show up again, and how much of that likelihood is written down?
+
+Let's use three terms precisely, because people blur them constantly.
+
+Recurring revenue is revenue that comes back on a regular basis, usually because the customer is paying for ongoing access or service. A software subscription is the textbook case. Customers pay monthly or annually, and stopping takes an active decision.
+
+Contracted revenue is revenue backed by a legally binding commitment. That could be a minimum volume, a fixed fee, a term with a termination penalty, or a take-or-pay structure. The key idea is that the customer owes you something even if their needs change.
+
+Transactional revenue is revenue earned one transaction at a time, with no obligation on either side to do the next one. A spot load is the cleanest example.
+
+Here's the trap. These categories overlap, but they are not the same. Revenue can be recurring in behavior without being contracted in law. A customer might tender you forty loads a week for three years. That's a lovely pattern. But if they can send tomorrow's loads to someone else with no notice and no penalty, you have repeat revenue, not committed revenue. Buyers know the difference, and they price it.
+
+Freight brokerage makes this especially tricky. Most brokers have a master services agreement with the shipper, plus a routing guide or an annual bid. The bid gives you rates and a position in the guide. It usually does not give you volume. The shipper is saying, "If I tender this lane, here's what I'll pay and whom I'll offer it to first." That's a pricing agreement and a priority ranking. It's not a purchase commitment. Contract freight in the industry sense is often closer to repeat revenue than to contracted revenue in the investor sense.
+
+Contrast that with managed transportation, where you run a customer's whole freight program for a fee. Or dedicated capacity arrangements. Or a technology or software fee. Those often have multi-year terms, minimums, and real termination provisions. That's contracted revenue.
+
+One more distinction before the example. In brokerage, you can look at revenue two ways. Gross revenue is everything the shipper pays you, including the amount you pass through to carriers. Net revenue, or gross profit, is what you keep after paying the carrier. Quality of revenue analysis for a broker should be done on gross profit, because a hundred dollars of pass-through revenue and a hundred dollars of margin are very different things. Buyers will rebuild your revenue mix on that basis whether you do it or not.
+
+Now the worked example. Keep your ears on the proportions, not the decimals.
+
+Say your brokerage earns forty million dollars of gross profit and ten million dollars of EBITDA. To keep this simple, assume EBITDA is spread across the three revenue types in proportion to gross profit. In real life, margins differ by type, and a good analysis would split that out.
+
+Here's the mix. Eight million dollars of gross profit, or twenty percent, comes from managed transportation and similar arrangements with multi-year terms, fixed fees, and minimums. That's contracted. Twenty million, or fifty percent, comes from contract-rate customers in routing guides. They've repeated for years, but there are no volume commitments. Call that repeat. And twelve million, or thirty percent, is spot freight.
+
+So of your ten million dollars of EBITDA, about two million is contracted, five million is repeat, and three million is spot.
+
+Now think like a buyer. They're not going to apply one multiple to all ten million. They'll weigh each piece by how durable it looks. These multiples are purely illustrative. Real numbers depend on the deal size, the cycle, and who's buying. But suppose a buyer would pay ten times for the contracted piece, eight times for the repeat piece, and six times for the spot piece.
+
+Do the math. Two million at ten times is twenty million dollars. Five million at eight times is forty million. Three million at six times is eighteen million. Add them up and you get seventy-eight million dollars of enterprise value. On ten million of EBITDA, that's a blended multiple of seven point eight times.
+
+Now suppose that over two years, your team converts part of the business. Some spot customers move into managed programs, and a few repeat customers sign real minimums. EBITDA stays at ten million, but the mix shifts. Now four million is contracted, five million is repeat, and one million is spot.
+
+Four million at ten times is forty. Five million at eight is forty. One million at six is six. Total is eighty-six million dollars. The blended multiple is eight point six times.
+
+Same EBITDA. Eight million dollars more value. And in the sponsor's equity math from last lesson, because debt is fixed, that whole difference flows to equity. That's the logic behind investing in contract quality.
+
+There's a subtler lesson inside this example, and it matters for a broker. Contracted does not automatically mean stable margin. If you lock in fixed customer rates for a year and the spot truckload market tightens, your buy rates go up and your gross margin gets squeezed. The revenue stayed. The profit didn't. When the market loosens, the reverse happens, and contract-heavy brokers look like heroes. Sophisticated buyers will normalize for that. If your best year was a year when spot costs fell against fixed contract prices, expect them to haircut that margin. So quality of revenue has two parts: will the revenue stay, and will the margin on it stay?
+
+Let's turn to what this means for you, as COO and General Counsel.
+
+First, you own the contract language, and the contract language is the evidence. In diligence, the buyer's counsel will read your top customer agreements line by line. They're looking for several things. Is there termination for convenience, and on how much notice? Are there minimum volumes, and what happens if the customer misses them? Can the customer reopen pricing mid-term? Does the contract auto-renew? And critically, is there a change of control or anti-assignment clause? If your biggest customer can walk or renegotiate because the company gets sold, that's not contracted revenue to a buyer. That's a consent item. Build a contract abstract now, with those terms for every material customer. It's far cheaper than doing it under a diligence deadline.
+
+Second, you control how revenue gets labeled. Your data and development team probably tags customers somewhere in your TMS or your reporting layer. Those tags need clear definitions that match what a buyer will use: contracted with a minimum, repeat without commitment, and spot. Define them, document them, and apply them consistently. If the sponsor's deck calls something contracted and your contract abstract says there's no commitment, you've created a credibility problem. And as we saw in Lesson 40, lenders want one reconciled set of numbers. Revenue classification is part of that.
+
+Third, your startup branches. New branch revenue is almost always spot-heavy at first. That's normal. The proof point a buyer wants is conversion: how many branch customers move from spot to repeat, and then to committed. If your branch dashboards only show total gross profit, you're hiding your best evidence. Track cohorts. For each group of customers a branch won in a given quarter, how much is still shipping with you a year later? That retention curve is worth more than a lot of forecast slides.
+
+Fourth, recruiting and legal work together here. In brokerage, a lot of customer relationships live with individual sales reps. A buyer will ask whether the revenue belongs to the company or to the person. Restrictive covenants, non-solicit and confidentiality agreements, and how accounts are assigned and shared all matter. Enforceability of non-competes varies a lot by state, so work with counsel on what is actually enforceable where your people sit. Shared account ownership and multiple points of contact make revenue more durable than a single-rep relationship.
+
+Now, how will each audience read this?
+
+The sponsor will use revenue quality to decide what to underwrite and what to pay for add-ons. They'll also use it in the exit story. A mix shift toward committed revenue is a narrative they can sell.
+
+The board will ask whether the forecast is built on commitments or on hope. Show them the forecast split by revenue type, and show how much of next year's gross profit is already covered by contract.
+
+The lenders care about this for a different reason: downside protection. Revenue with minimums and terms gives them visibility into cash flow, which supports covenant headroom and, if you have a borrowing base, the quality of the receivables behind it. And revisit Lesson 34 here. If your adjusted EBITDA includes pro forma credit for contracts that are signed but not yet live, the credit agreement will define when that addback is allowed, whether it's capped, and what evidence you need. Read the actual text. A signed contract with a start date is a very different thing from a verbal win.
+
+Now, three common mistakes.
+
+The first is calling repeat revenue recurring and contracted. It feels harmless, because your customers really are loyal. But a buyer's counsel will read the paper, and when the label fails, trust in the rest of the deck suffers. Better to say, "We have eighty percent repeat revenue, and here's the retention data," than to claim a commitment you can't produce.
+
+The second is counting pipeline and not-yet-live wins as if they were in the run rate. A signed award letter, a routing guide position, and a customer who is actually tendering freight are three different stages. Count revenue at the stage you can prove, and keep a clear line between booked, live, and ramped.
+
+The third is chasing contracted revenue at any price. Locking in a multi-year fixed rate with a big shipper might raise your contracted percentage. But if the pricing leaves no room for a cost spike, or the contract hands the customer broad termination or reopener rights anyway, you've bought a label, not quality. Ask what the customer is actually committing to, and what you're committing to in return, including service-level penalties and capacity guarantees.
+
+Let's recap.
+
+Recurring, contracted, and transactional are three different things. Recurring is about behavior. Contracted is about legal obligation. Transactional means every sale starts from zero. In brokerage, most contract freight is repeat revenue, not committed revenue, unless there are real minimums, terms, and termination protections.
+
+Buyers value each type differently, so shifting mix can raise value without growing EBITDA at all. In our example, moving from seven point eight times to eight point six times added eight million dollars on ten million of EBITDA. And contracted revenue doesn't guarantee stable margin if you've fixed your price while your costs float.
+
+For you, that means contract abstracts, consistent revenue definitions, cohort tracking in the new branches, and clean answers on change of control and rep-owned relationships. Give the sponsor, board, and lenders the same numbers, split the same way.
+
+Here's your question for today. Take your ten largest customers, and for each one, ask: what, in writing, would stop them from moving next week's freight to someone else? If the honest answer for most of them is "nothing, except the relationship," that's your starting point.
+
+Next time, we'll look at customer concentration and how buyers discount it.
+
+Key takeaways:
+- Recurring describes behavior, contracted describes legal obligation, and transactional means every sale restarts at zero; in brokerage, routing-guide freight is usually repeat revenue, not contracted, unless it carries real minimums, terms, and termination protections.
+- Buyers value each type of EBITDA differently, so shifting the mix toward committed revenue can raise value without growing EBITDA (in our illustration, from seven point eight to eight point six times), but fixed-price contracts can still squeeze margin when costs rise.
+- As COO and General Counsel, build a contract abstract for material customers, define revenue labels consistently across data, sponsor, board, and lender reporting, track branch customer cohorts from spot to repeat to committed, and count only the revenue stage you can prove.
