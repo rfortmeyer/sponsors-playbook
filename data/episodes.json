@@ -671,6 +671,22 @@
         "As COO and General Counsel, build a contract abstract for material customers, define revenue labels consistently across data, sponsor, board, and lender reporting, track branch customer cohorts from spot to repeat to committed, and count only the revenue stage you can prove."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 42,
+      "title": "Customer concentration and how buyers discount it",
+      "file": "lesson-43.mp3",
+      "bytes": 6182286,
+      "duration": "0:12:53",
+      "pub_date": "Fri, 04 Dec 2026 17:50:08 +0000",
+      "generated": "20261204175008",
+      "words": 2210,
+      "takeaways": [
+        "Buyers measure concentration on gross profit and contribution margin, not just revenue, and they combine affiliates; they discount it through lower or split multiples, earnouts and holdbacks, closing conditions, and tougher lender downside cases.",
+        "In our example, a customer providing a quarter of twenty million dollars of EBITDA, valued at six times instead of nine, cut enterprise value by fifteen million and equity by fifteen percent, and borrowing base concentration limits can also reduce liquidity today.",
+        "As COO and General Counsel, abstract the key customer contracts including termination and change of control terms, build one consistent concentration view, document retention evidence, control confidentiality in diligence, and diversify without chasing low-margin freight."
+      ],
+      "tts": "openai:default"
     }
   ]
 }

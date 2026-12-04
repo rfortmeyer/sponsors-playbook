@@ -1,0 +1,79 @@
+The Sponsor's Playbook
+Lesson 43: Customer concentration and how buyers discount it
+
+Welcome to The Sponsor's Playbook. This is lesson 43: Customer concentration and how buyers discount it.
+
+Picture a buyer's diligence call. Your brokerage is in a sale process. The numbers look good, and the quality of revenue work from last lesson went well. Then an analyst asks a quiet question. "Your largest shipper is about a quarter of your gross profit. They run a bid every year. What happens if they cut your share in half at the next bid?"
+
+Nobody answers right away. Everyone on your side is doing the same math. That pause is where value gets lost, and today we're going to talk about how much, and who decides.
+
+Start with the definition. Customer concentration is the degree to which your earnings depend on a small number of customers. Buyers usually look at the largest customer, the top five, and the top ten, each as a share of revenue and, more importantly, of gross profit or contribution margin.
+
+That last point matters a lot in freight brokerage. Brokerage revenue is gross. It includes the carrier cost you pass through. A customer that is twenty percent of revenue might be twelve percent of gross profit if the freight is low margin. Or it might be thirty percent if you earn rich margins on their hard-to-cover lanes. The number that matters is the share of profit that disappears if the customer goes away. So always ask for both views.
+
+Now, where is the line? There isn't one universal number. Many buyers start paying attention when a single customer passes ten percent of revenue, and the discomfort grows quickly past fifteen or twenty. A sponsor might also care about the top ten together. Practice varies by deal size, by sector, and by the credit cycle. A small business with a seventy million dollar EBITDA multiple argument is judged differently than a large platform. In a hot market, buyers shrug. In a tight market, they sharpen their pencils.
+
+Concentration also isn't only about a single name. Buyers aggregate affiliates. Three plants under one parent company is one customer for these purposes, even if three different people sign the rate confirmations. They look at industry concentration, like too much automotive or too much retail. They look at lane and geography concentration. And they look at relationship concentration, meaning one sales rep or one founder who holds the account personally.
+
+So why do buyers discount it? Because concentration turns a business with many small risks into one with a few big ones. A diversified book behaves like an average. When a few customers drive the profit, the future depends on a handful of decisions, and you don't control those decisions. In Lesson 41, we said buyers pay for the character of EBITDA, not just its size. Concentration is one of the main characteristics they inspect.
+
+How does the discount actually show up? There are five common ways.
+
+First, a lower headline multiple. The buyer prices the whole business a bit lower because of the risk.
+
+Second, a split valuation. The buyer values the diversified earnings at one multiple and the concentrated earnings at a lower one.
+
+Third, contingent price. Part of the purchase price becomes an earnout, tied to keeping the customer for, say, eighteen to twenty-four months. Or part goes into an escrow or holdback.
+
+Fourth, conditions. The buyer may ask for a customer call before signing, or a consent or comfort letter from the customer as a closing condition. That is a big deal, because it means the customer knows about your sale process.
+
+Fifth, a downside case in the buyer's lender package. Lenders underwrite to the case where the customer leaves, and that affects how much debt the buyer can raise, which affects what they can pay.
+
+Let's work an example, and I'll keep the numbers simple.
+
+Say your company has twenty million dollars of adjusted EBITDA. A buyer would pay nine times for a well-diversified business of this kind, so the clean valuation is one hundred eighty million dollars. Now suppose your largest shipper contributes five million of that twenty million. That's twenty-five percent of EBITDA. The relationship is five years old. You're a primary provider in their routing guide, which, as we said last lesson, is repeat revenue, not contracted revenue. The customer rebids the freight every year.
+
+The buyer does a split valuation. The fifteen million of diversified EBITDA gets the full nine times. That's one hundred thirty-five million. The five million from the big shipper gets six times, because the buyer sees it as less durable. That's thirty million. Total: one hundred sixty-five million. Compared to one hundred eighty, the discount is fifteen million dollars. The blended multiple falls from nine times to eight and a quarter times.
+
+Now watch what it does to the equity. Assume the company carries eighty million of net debt. At one hundred eighty million of enterprise value, equity is one hundred million. At one hundred sixty-five million, equity is eighty-five million. A discount of about eight percent on enterprise value became a fifteen percent hit to equity. That's the leverage effect we saw in Lesson 41. Debt is fixed, so every dollar of discount lands on the equity holders. That includes the sponsor and the management equity pool you may be part of.
+
+Here's the alternative structure, which is just as common. The buyer pays nine times, but ties some of the price to retention. Maybe one hundred sixty-five million at closing, with up to fifteen million more if the customer's gross profit stays above an agreed level for two years. On paper the price looks the same. But the risk has moved. You've turned a valuation argument into a performance bet, and as the operating executive, you're the one who has to deliver it.
+
+Notice something else. If the customer really did leave, you wouldn't lose only five million of EBITDA. You'd lose the margin, and then your fixed costs, like people, systems, and office space, would be spread across less gross profit. Buyers know that. Some will run the downside case with more than a dollar-for-dollar loss.
+
+Now the lender's view, because it connects to Lesson 35. Your revolver's borrowing base counts only eligible receivables. Most asset-based facilities cap how much of the eligible pool can come from one account debtor. Caps vary, but a common range is somewhere around fifteen to twenty-five percent, and stronger credits often get a higher cap. Say you have forty million dollars of eligible receivables, and the big shipper owes ten million. If the cap is twenty percent, only eight million counts. Two million is excluded as over the concentration limit. At an eighty-five percent advance rate, that's about one point seven million dollars of availability that vanishes. So concentration is a valuation issue at exit and a liquidity issue today. And remember the double hit from Lesson 35. If that customer slows its payments, you suffer in cash and in the borrowing base at once.
+
+Lenders also care about the downside covenant case from Lessons 37 and 39. If losing one customer pushes you past your leverage covenant, the lender sees a single point of failure, and may ask for tighter terms or lower leverage up front.
+
+So what does this mean for you as COO and General Counsel? You can't change the history of your customer base this quarter, but you control much of what buyers see.
+
+Start with the contract abstract we talked about last lesson. For every material customer, document the term, the termination rights, the minimums if any, the pricing and reopener provisions, and the payment terms. Then add the clauses that matter most for concentration. Is there a termination for convenience right, and on how many days' notice? Is there a change of control or assignment clause that gives the customer a say if the company is sold? Is there exclusivity, or most favored pricing? Are there audit rights, insurance requirements, or a supplier code of conduct with termination rights for noncompliance? Big shippers can and do cut off brokers for compliance problems, so your compliance hygiene is part of customer retention. A buyer's counsel will find all of this. You want to find it first.
+
+Second, build a concentration view with data and development. Show customer share by revenue, gross profit, and contribution margin. Show the top one, five, and ten. Roll up affiliates under a single parent. Show trends over several years, because a customer that has grown from eight percent to twenty-two percent tells a different story than one that was always at twenty-two. And show share of wallet. If you carry thirty percent of a shipper's freight and they have room to give you more, that's a different risk than if you're already at ninety percent.
+
+Third, tell the retention story with evidence. How many bid cycles have you been through? Did you keep or grow your allocation each time? What are your service metrics, like on-time pickup and delivery, tender acceptance, and claims? How many people at the customer know your team? Are relationships held by one person or by several? This is where recruiting matters. Account teams with real depth, and retention plans for key people, protect the customer relationships. Be careful on restrictive covenants. Enforceability of non-competes and non-solicits varies by state, so have the agreements reviewed rather than assuming.
+
+Fourth, think about diversification, which is where your new branch business unit comes in. A branch that wins customers in new industries or regions reduces concentration. But the cohort tracking from last lesson applies. A buyer will count a branch's new customers as spot revenue until it proves repeat behavior. And marketing helps by building a pipeline across verticals, but only if it brings in freight that makes money.
+
+Fifth, mind the confidentiality side. In diligence, a buyer will want customer names, rates, and margins. Under many customer agreements, that information is confidential. As General Counsel, you'll want a staged process: anonymized data first, then named data to a limited clean team late in the process, and customer calls only with your control over timing. Don't let a process create the very customer anxiety it is trying to measure.
+
+How will the sponsor, board, and lenders see it? The sponsor will model concentration in the investment case and again in the exit case. They know that the buyer will discount it, so they'll want a plan, and often a timeline, to bring the top customer below a threshold they find comfortable. The board will want to know the plan if the customer leaves, not just a hope that it won't. Lenders will look at the borrowing base caps and at the downside case. All three groups should get the same concentration numbers, defined the same way. We keep coming back to this, because inconsistent definitions erode trust faster than almost anything.
+
+Let me give you three common mistakes.
+
+The first is measuring concentration on revenue alone. In a brokerage, that can badly overstate or understate the real exposure. Measure gross profit and contribution margin, and aggregate affiliates. And look at the top customer's margin trend. Large shippers use their size to push rates down, so a customer can be getting bigger and less profitable at the same time. A buyer will see that.
+
+The second is assuming a long relationship is protection. Five good years feel safe. But if there's no contract protection, if the customer rebids every year, or if the relationship sits with one person who might leave, a buyer sees a risk, not a moat. Tenure is evidence, but it isn't a legal right.
+
+The third is overcorrecting. Some teams respond to concentration by chasing any new customer to bring the percentage down. That can add low-margin, high-service-cost freight, which lowers quality while improving the ratio. Others try to cut the big customer back to look better, and give up real profit. Not all concentration is bad. A big customer that is investment grade, deeply integrated in your systems, under a multi-year agreement with real terms, and paying on time can be viewed much more favorably than the same percentage with none of those features. The goal is to make the concentration defensible, and then to diversify where it makes economic sense.
+
+Let's recap. Customer concentration is the dependence of your earnings on a few customers, and you should measure it on gross profit and contribution margin, not just revenue, with affiliates combined. Buyers discount it through lower or split multiples, earnouts and holdbacks, closing conditions, and tougher lender cases. In our example, a twenty-five percent customer cost about fifteen million dollars of enterprise value and fifteen percent of the equity. Lenders feel it too, through borrowing base concentration limits and downside covenant cases. Your job is to abstract the contracts, build one trusted concentration view, document the retention evidence, protect confidentiality in diligence, and diversify without sacrificing margin.
+
+Here's your question for today. If your largest customer cut its allocation to you in half at the next bid, what would your gross profit, liquidity, and covenant headroom look like six months later, and could you show that to your sponsor tomorrow morning?
+
+Next time, in Lesson 44, we'll look at unit economics and contribution margin.
+
+Key takeaways:
+- Buyers measure concentration on gross profit and contribution margin, not just revenue, and they combine affiliates; they discount it through lower or split multiples, earnouts and holdbacks, closing conditions, and tougher lender downside cases.
+- In our example, a customer providing a quarter of twenty million dollars of EBITDA, valued at six times instead of nine, cut enterprise value by fifteen million and equity by fifteen percent, and borrowing base concentration limits can also reduce liquidity today.
+- As COO and General Counsel, abstract the key customer contracts including termination and change of control terms, build one consistent concentration view, document retention evidence, control confidentiality in diligence, and diversify without chasing low-margin freight.
