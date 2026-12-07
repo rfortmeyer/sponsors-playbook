@@ -687,6 +687,22 @@
         "As COO and General Counsel, abstract the key customer contracts including termination and change of control terms, build one consistent concentration view, document retention evidence, control confidentiality in diligence, and diversify without chasing low-margin freight."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 43,
+      "title": "Unit economics and contribution margin",
+      "file": "lesson-44.mp3",
+      "bytes": 6077796,
+      "duration": "0:12:40",
+      "pub_date": "Mon, 07 Dec 2026 22:39:02 +0000",
+      "generated": "20261207223902",
+      "words": 2066,
+      "takeaways": [
+        "Contribution margin is gross profit minus the variable costs of each load, such as commission, claims, bad debt, and payment and financing costs. Breakeven volume is fixed cost divided by contribution per load.",
+        "Operating leverage makes small pricing changes costly. In our example, a thirteen percent drop in gross profit per load cut contribution by fifteen percent and raised breakeven volume by about eighteen percent.",
+        "Set written definitions for variable, branch-direct, and shared costs, and use one reconciled set of load, branch, and customer contribution numbers with the sponsor, board, and lenders, including when you support addbacks."
+      ],
+      "tts": "openai:default"
     }
   ]
 }

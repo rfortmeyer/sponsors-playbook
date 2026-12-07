@@ -1,0 +1,99 @@
+The Sponsor's Playbook
+Lesson 44: Unit economics and contribution margin
+
+Welcome to The Sponsor's Playbook. This is lesson 44: Unit economics and contribution margin.
+
+Picture a board meeting. Your newest branch is presenting. Revenue is up eighty percent from last quarter. Load count is up. The branch leader is proud, and the slide is green.
+
+Then the sponsor's operating partner asks one question. "What do we make on the next load, after everything that moves with that load?"
+
+The room goes quiet. Someone says gross margin is around fifteen percent. The operating partner says, "That's not what I asked."
+
+That question is today's lesson. Growth tells you the business is bigger. Unit economics tell you whether bigger is better.
+
+Let's start with terms. A unit is the smallest thing you sell repeatedly and can measure cleanly. In freight brokerage, the most common unit is the load. Sometimes it's a customer, a rep, or a branch, depending on the decision you're making.
+
+Unit economics means the revenue and cost of one unit, laid out so you can see whether each unit makes or loses money.
+
+Start at the top. Gross revenue is what you bill the shipper. Subtract purchased transportation, which is what you pay the carrier. What's left is gross profit, which many brokerages also call net revenue. Gross margin percent is that gross profit divided by gross revenue.
+
+Gross profit is not the answer, though. It's the starting line.
+
+Contribution margin is gross profit minus the variable costs that exist because the load moved. If the load doesn't happen, those costs don't happen. In a brokerage, that usually includes the commission or variable bonus paid to the rep, cargo claims and the claims-related insurance costs, bad debt and write-offs, and credit insurance. It also includes carrier quick-pay fees, payment processing, and any technology fees charged per load. And it includes the financing cost of carrying the receivable.
+
+That last one deserves a minute. You often pay the carrier in a couple of days or a couple of weeks. The shipper pays you in thirty, forty-five, or sixty. In between, you're funding that gap, usually on your revolver or a receivables facility. That's a real cost per load, and as we saw in lesson 40, when the debt is floating-rate, it moves with rates. A load that clears fine at low rates can look thin when rates rise.
+
+Contribution margin is what each load contributes toward everything else: fixed costs, interest, taxes, and profit. The word "contribution" is accurate. Each load chips in, and once enough loads chip in to cover fixed costs, the rest is profit.
+
+So the arithmetic that follows is simple. Breakeven volume equals fixed costs divided by contribution per unit. Hold that thought, because it's coming in the example.
+
+Now, the advanced part. The hard thing about contribution margin isn't the math. It's the line between variable and fixed, because real businesses have a lot of costs in between.
+
+Take the rep's pay. A pure commission plan is variable. But a rep on a salary, or on a guaranteed draw for the first six months, is fixed during ramp, even though the plan later converts to commission. Treat that carefully. If you call the draw variable, your contribution looks better than it is.
+
+Then there are step-fixed costs. One carrier-sales coordinator can support a certain number of loads. Past that, you hire another, and the cost jumps. It's fixed in the short run and variable over a longer one. Customer service, claims handling, and compliance staff behave this way too. You'll need a rule for where each cost sits, and then you apply it the same way every time.
+
+Then there's shared cost. Your legal, compliance, recruiting, marketing, and data teams serve every branch. If you allocate them by headcount in one report and by revenue in another, the branch looks profitable in one and unprofitable in the other. The honest approach is layers. First, contribution margin per load. Second, branch contribution after the costs that belong to that branch directly. Third, fully loaded profit after shared costs. Each layer answers a different question. Pricing a load uses the first layer. Judging a branch uses the second. Judging the company uses the third. Mixing them up is where bad decisions come from.
+
+Let's work an example, with simple numbers. You run a new branch.
+
+An average load bills the shipper two thousand dollars. You pay the carrier seventeen hundred. Gross profit is three hundred dollars per load. That's fifteen percent gross margin.
+
+Now the variable costs. The rep earns twenty-five percent of gross profit, which is seventy-five dollars. Claims, bad debt, and credit insurance average about twelve dollars a load. Quick-pay, payment fees, and financing cost for the receivable come to about thirteen. So other variable costs are twenty-five dollars, and total variable cost is a hundred dollars.
+
+Contribution per load: three hundred minus a hundred. Two hundred dollars. That's two-thirds of gross profit.
+
+Next, the branch's fixed costs. The branch leader, a few salaried reps still on their ramp, a carrier-sales coordinator, rent, software seats, and local marketing add up to a hundred and fifty thousand dollars a month.
+
+Breakeven: a hundred and fifty thousand divided by two hundred. Seven hundred and fifty loads a month.
+
+So here's the first useful fact. If this branch is doing four hundred loads a month, it isn't "almost there." It's losing about seventy thousand dollars a month at the branch level. Four hundred loads times two hundred is eighty thousand in contribution, against a hundred and fifty thousand in fixed cost. And if the ramp is slow, that number matters for how long the sponsor is funding it.
+
+Now stress it. Say freight softens and competition forces pricing down. Gross profit per load slips from three hundred dollars to two hundred sixty. That's a thirteen percent decline in gross profit per load.
+
+What happens to contribution? The commission is a percent of gross profit, so it falls to sixty-five dollars. The other variable costs don't fall. They're still twenty-five dollars. Contribution becomes two sixty minus sixty-five minus twenty-five. A hundred and seventy dollars.
+
+Contribution fell from two hundred to a hundred seventy. That's a fifteen percent drop, a bit larger than the thirteen percent drop in gross profit. And breakeven moves from seven hundred fifty loads to about eight hundred eighty. A thirteen percent price squeeze means you need roughly eighteen percent more volume just to break even. That's operating leverage. Fixed costs magnify small changes in per-load economics.
+
+One more twist. Suppose a rep brings in a new customer at a lower rate. The load bills two thousand, carrier cost is eighteen forty, so gross profit is a hundred sixty, which is eight percent margin. The rep earns forty. Other variable costs are still about twenty-five. Contribution is ninety-five dollars. That load contributes less than half of what your average load does. It still shows up as revenue growth. It adds to volume. But you need more than twice as many of those loads to cover the same fixed cost. And if that customer is a slow payer, the financing cost per load goes up, and it gets worse.
+
+That's the point of unit economics. It tells you which growth is real.
+
+Now, what does this mean for you as COO and General Counsel?
+
+First, you sit between the numbers and the decisions. The data team will build the load-level model, but they'll ask you what counts as variable. Cargo claims, contingent auto liability costs, compliance costs tied to carrier vetting, and bad debt all land in contribution, and you hold much of the information. If legal and claims costs aren't in the per-load picture, contribution is overstated, and that overstatement becomes the sponsor's expectation.
+
+Second, your startup branch is a unit economics test, and the sponsor will treat it that way. They'll want to see the ramp: loads per month by cohort, contribution per load, months to branch breakeven, and cumulative cash invested before payback. They'll compare your branch against the last one and against what the model promised. A sponsor deciding whether to open five more branches is really asking whether the first one's contribution per load holds when the branch leader is no longer the founder's favorite hire.
+
+Third, watch the cohorts. Lesson 42 talked about moving customers from spot to repeat to committed. Unit economics add a dimension. Track contribution per load by customer cohort, not just volume. Often the committed customers have lower per-load margin but lower claims, better payment terms, and less rep time. Sometimes the opposite. You won't know unless you measure it.
+
+Now, how do the sponsor, board, and lenders look at this?
+
+The sponsor looks at contribution to decide where to put capital: which branches, which verticals, which customers to grow. They want to know whether each additional dollar of investment earns a return. A good answer is a payback period and a sensitivity, not a revenue chart.
+
+The board looks for consistency and early warning. If contribution per load drops two quarters in a row while revenue grows, that's a story they want to hear from you, not discover.
+
+Buyers, eventually, will do the same analysis in diligence. Lesson 43 mentioned that buyers measure concentration on gross profit and contribution margin. Your biggest customer might be a quarter of revenue but a third of contribution. That's the number that gets discounted.
+
+Lenders care about this indirectly but seriously. Credit agreements often let you add back certain start-up or new-branch losses to EBITDA, usually with caps and documentation requirements. Whether that's allowed, and how large, varies by deal size, sponsor leverage, and the market cycle. Your branch contribution analysis is the evidence that supports the addback. If your numbers are vague, you'll have a harder time defending the adjustment. And as in lessons 39 and 40, lenders want one reconciled set of numbers. If the branch report, the board deck, and the compliance certificate show different branch profitability, you'll have a credibility problem before you have a covenant problem.
+
+Now, common mistakes. There are three.
+
+The first is treating gross margin percent as the whole story. Two loads at fifteen percent margin can have very different contribution, depending on the commission structure, claims exposure, payment terms, and rep time. Percent margin hides dollar economics. A low-percentage load on a large ticket can beat a high-percentage load on a small one. Look at dollars per load, then percentages.
+
+The second is using one blended average for everything. The average load hides the distribution. Spot freight, contract freight, dry van, and temperature-controlled all have different contribution profiles. Blended averages let strong lanes subsidize weak ones until the strong lanes reprice. Segment by customer, mode, and lane, and look at the bottom quartile, not just the average.
+
+The third is moving costs between layers to flatter the result. Reclassifying a cost from variable to fixed, or from branch to corporate, can make a branch look profitable without changing a dollar of cash. It also reappears as an inconsistency in diligence. Set the definitions, write them down, apply them every period, and when you change them, restate prior periods so the trend stays honest.
+
+Let's recap.
+
+A unit is the smallest repeatable thing you sell, and in brokerage it's usually the load. Contribution margin is gross profit minus the variable costs of that load: commission, claims, bad debt, payment and financing costs. Breakeven volume is fixed cost divided by contribution per load, and because of operating leverage, small changes in per-load economics move breakeven a lot. The line between variable and fixed is a judgment, so define it, document it, and use layers: per-load contribution, branch contribution, and fully loaded profit. Sponsors use it to allocate capital, boards use it as an early warning, buyers use it to discount, and lenders use it to test addbacks and downside cases.
+
+Here's your question for today. Think about your newest branch, or your most recent big customer win. Do you know its contribution per load, not gross margin, and how many loads a month it needs to cover its direct costs? If a board member asked tomorrow, could you answer in one sentence, and would the data team, finance, and the sponsor give the same answer?
+
+Next time, in lesson 45, we'll look at data, systems, and technology as value creation, and how to tell which investments actually move value.
+
+Key takeaways:
+- Contribution margin is gross profit minus the variable costs of each load, such as commission, claims, bad debt, and payment and financing costs. Breakeven volume is fixed cost divided by contribution per load.
+- Operating leverage makes small pricing changes costly. In our example, a thirteen percent drop in gross profit per load cut contribution by fifteen percent and raised breakeven volume by about eighteen percent.
+- Set written definitions for variable, branch-direct, and shared costs, and use one reconciled set of load, branch, and customer contribution numbers with the sponsor, board, and lenders, including when you support addbacks.
