@@ -1,0 +1,79 @@
+The Sponsor's Playbook
+Lesson 45: Data, systems, and technology as value creation
+
+Welcome to The Sponsor's Playbook. This is lesson 45: Data, systems, and technology as value creation.
+
+Picture a Tuesday in October. Your sponsor's operating partner sends a short email. "How many loads did the new Dallas branch handle in its sixth month, and how many were repeat customers?" Simple question. You ask three people. The data team says forty-one hundred. Finance says thirty-eight fifty. The branch manager says forty-three hundred. Each one is defensible. Each one uses a different definition of a load.
+
+Nobody is lying. But the sponsor now knows something, and it isn't about Dallas. It's that your numbers depend on who you ask. Today is about why that matters more than most technology budgets.
+
+Here is the core idea. In a private-equity-backed company, technology creates value in only a few ways, and you should be able to name which one a given project is chasing. I count four.
+
+The first is productivity. The same people handle more freight. In brokerage, that means automating quoting, tendering, check calls, tracking, and invoicing, so growth doesn't need a matching increase in headcount.
+
+The second is margin protection. This is the leakage nobody sees. Detention and accessorial charges that never get billed. Rate quotes that ignore current market data. Claims that could have been caught earlier. Small amounts per load, but they repeat on every load.
+
+The third is revenue quality. Remember lesson 42. Buyers pay more for revenue that is sticky. When a shipper is integrated with you through EDI or API, with tendering, tracking, and invoicing flowing system to system, switching away becomes real work. That doesn't make the revenue contracted. It does make it harder to lose, and you can sometimes prove it with retention data.
+
+The fourth is credibility of information. This is the Dallas problem. Reliable data lets the sponsor, the board, and the lenders trust your numbers. It also supports your addbacks, your forecasts, and eventually a buyer's diligence. Lesson 41 said buyers pay for the character of EBITDA, including data quality. This is where that gets built.
+
+There's also a fifth item, but it's defensive rather than value-creating: risk. Cyber incidents, carrier identity fraud, double brokering, data privacy. In freight, a fraudulent pickup can cost you a load, a claim, and a customer. Good systems prevent value destruction. Buyers and their insurers look closely here, and a weak answer can cost you in price, in terms, or in what gets excluded from coverage.
+
+Now the part that makes this lesson advanced. Technology spending has an accounting and a credit-agreement dimension that can quietly work against you. So let's walk through an example.
+
+Say your brokerage has twenty million dollars of EBITDA and a hundred million dollars of debt. That's five times leverage, the same setup as lesson 37. You and the sponsor approve a technology program. Over two years it costs four million dollars. Two and a half million is internal software development and integration work that qualifies for capitalization under U.S. accounting rules. The other one and a half million is expensed. Think training, data cleanup, parallel running of old and new systems, and consultants.
+
+Here's what you expect it to deliver. First, automating check calls and invoicing means you absorb about twelve percent more volume without hiring twenty people. At roughly eighty-five thousand dollars loaded cost each, that's one point seven million dollars a year of avoided cost. Second, automated detention and accessorial billing recovers about nine hundred thousand dollars a year of gross profit that used to leak. That's two point six million dollars. Third, the new platform carries a license and support cost of six hundred thousand dollars a year. Net run-rate benefit: two million dollars. Ten percent of EBITDA.
+
+At an eight times multiple, that's sixteen million dollars of enterprise value for a four million dollar program. And because debt is fixed, it all lands in equity, as in lesson 41. Sponsors love that math.
+
+Now stress it, step by step.
+
+Step one: timing. In year one you spend most of the money and capture maybe a quarter of the benefit. Say half a million. The expensed one and a half million hits reported EBITDA right now. If the credit agreement doesn't let you add it back, EBITDA goes from twenty million to eighteen and a half. Leverage goes from five times to about five point four. Nothing is wrong with the business. But you've used up covenant headroom for a project whose payoff arrives later. If you remember lesson 39, you know how thin that cushion can get in a freight downturn.
+
+Step two: the addback. Many credit agreements allow addbacks for non-recurring or one-time costs, restructuring, and sometimes integration or implementation costs. But it varies a lot. Some cap the total, often as a percentage of EBITDA, and the percentage depends on the deal and the cycle. Some require the costs to be documented, some require them to be unusual or non-recurring, and some require a plan with identified savings. So before the program starts, someone reads the definition. That someone is you.
+
+Step three: the capitalized piece. Capitalizing two and a half million dollars of development moves that cost off the income statement. EBITDA looks better. But cash left the building. The sponsor will look at EBITDA minus capitalized software and other capex, because that's closer to cash. A buyer's quality-of-earnings team will do the same, and will ask whether you've been capitalizing the work your people do every year just to keep the platform running. If they decide it's ongoing maintenance, they may treat it as an operating expense. That reduces EBITDA in their model. Capex limits in your credit agreement matter here too, and so does how your lender treats capitalized software in its own calculations.
+
+Step four: the haircut. When it's time to sell, will the buyer pay eight times the full two million? Probably not on day one. They'll credit what's proven. If you can show two or three clean quarters of volume growth with flat headcount, and recovered detention revenue on invoices, they may credit most of it. If you only have a slide deck, they may credit half. At half, the value is eight million dollars rather than sixteen. Still a good return on four million. But the gap between sixteen and eight is the gap between a plan and evidence. That gap is your job.
+
+So the example tells us three things. The economics can be excellent. The timing and accounting can strain the covenants. And the proof is what a buyer actually pays for.
+
+Let's talk about what this means for you as COO and General Counsel, because you sit at an unusual intersection. You oversee data and development, legal, compliance, recruiting, marketing, and the new branches. That's most of the places where technology either pays off or causes trouble.
+
+Start with the sponsor. They'll ask three questions about any technology program. What metric will move? By how much? And when will we see it in the reported numbers? A project described as "modernizing our stack" is hard to defend. A project described as "reduce touches per load from six to four, and hold ops headcount flat while volume grows twelve percent" is something the operating partner can track.
+
+So tie each major project to a number that finance already reports. Loads per operations employee. Gross profit per load. Days from delivery to invoice. Percentage of accessorials billed. Then set the baseline before you start, because you can't prove improvement without a before.
+
+Next, the board. Boards increasingly treat cyber and data risk as an oversight item, not an IT detail. Expect questions about incident response, backups, who has access to what, and what happens if your TMS vendor goes down. As General Counsel, you should be able to describe your incident plan, your insurance, and your notification obligations, which vary by state and by contract.
+
+Then the lenders. Their interest is narrower and sharper. Do the addbacks fit the definition? Are the savings real, and do you have support? How does capitalized software flow through the covenant calculation? Does the spending drain liquidity while the revolver is already drawn? Private credit lenders, as we discussed in lesson 40, tend to look closely and talk directly with you. So give them one reconciled set of numbers. This is where the Dallas problem comes back. If your load counts don't tie across data, finance, and the branch, every addback you propose gets more skepticism.
+
+That's why the least glamorous work may be the most valuable. Write down definitions. What is a load? What counts as a repeat customer? What is a branch-direct cost? Lesson 42 and lesson 44 both ended on this same advice, and technology is where you make it stick. Put the definition in the data layer, once, so every report pulls from the same source.
+
+Now the legal housekeeping that buyers will check. First, who owns the code? If contractors or offshore developers built parts of your platform, make sure there are signed IP assignments. Second, what do your key software contracts say? Look for assignment and change-of-control language, termination rights, data ownership, uptime commitments, and what happens to your data if the vendor fails. Third, what are you promising customers? Integration agreements and security questionnaires create obligations. If the sales team says "we're SOC 2 compliant" and you aren't, that's a problem. Fourth, any AI tools your people use, especially with customer and carrier data. Have a written policy, because someone will ask.
+
+Your recruiting and branch responsibilities connect too. A new branch that opens on the standard platform, with standard onboarding and standard reporting, ramps faster and produces cleaner evidence for the ramp story we discussed in lesson 41. A branch that runs on spreadsheets and workarounds creates numbers nobody can verify.
+
+Let me give you three common mistakes.
+
+Mistake one: claiming savings that never appear. Avoided hiring is real value, but it's invisible unless you show it. If volume rises twelve percent and headcount rises twelve percent, the buyer sees no productivity gain. So plan to show the output. Flat or slower headcount growth, rising loads per employee, and the reports that prove it. And if you promised the sponsor a savings number, track it monthly.
+
+Mistake two: using accounting to make a program look cheaper. Capitalizing aggressively can flatter EBITDA this year, but quality-of-earnings reviews tend to reverse it, and you lose credibility in the process. A conservative, consistent policy that your auditors accept is better than a clever one. Write the policy down, apply it the same way every year, and make sure finance, not just the tech team, owns it.
+
+Mistake three: a risky cutover on a weak plan. System migrations in a brokerage touch customers, carriers, and cash. Switching a TMS, a billing system, or a rate engine in peak season, without parallel running, a rollback plan, or customer communication, can cause late invoices, service failures, and angry shippers. And remember, a customer concentration problem from lesson 43 gets worse if your biggest customer's tendering breaks. Stage the rollout, test with smaller customers first, and decide in advance what failure looks like. A related risk is dependence on one or two people who understand the code. If they leave, your technology advantage goes with them. Document the system, and make sure retention agreements cover key technical staff.
+
+Let me bring it together.
+
+Technology creates value through productivity, margin protection, stickier revenue, and trustworthy data, and it protects value by reducing cyber, fraud, and compliance risk. The economics can be strong. In our example, a four million dollar program produced two million dollars of net run-rate EBITDA, worth sixteen million at eight times, or eight million if a buyer credits only half.
+
+But the accounting and credit terms matter. Expensed costs can strain covenants before benefits arrive, so read the addback language before you spend. Capitalized software lifts EBITDA but not cash, and buyers will look through it. And proof is what gets paid for, so baseline your metrics, define your terms once, and report one reconciled set of numbers to the sponsor, board, and lenders.
+
+Here's your question for today. If the sponsor asked you tomorrow for loads, gross profit per load, and repeat-customer share for your newest branch, could you give one answer that finance, data, and operations would all sign? And if not, what's the first definition you'd fix?
+
+Next time, in lesson 46, we move to platform strategy and programmatic M&A, and how a sponsor builds a larger company through repeated acquisitions.
+
+Key takeaways:
+- Technology creates value through productivity, margin protection, stickier revenue, and trustworthy data, but buyers pay only for benefits you can prove in reported numbers, so set baselines before you spend. In our example, a four million dollar program yielded two million dollars of net EBITDA, worth sixteen million at eight times, or about eight million if only half is credited.
+- Spending has accounting and covenant effects: expensed implementation costs can lift leverage from five times to about five point four before benefits arrive, and capitalized software raises EBITDA but not cash. Read the addback and capex definitions in the credit agreement before the program starts, and keep a consistent capitalization policy.
+- As COO and General Counsel, define terms like load and repeat customer once in the data layer and give the sponsor, board, and lenders one reconciled set of numbers. Confirm IP ownership, vendor and customer contract terms, and cyber readiness, and stage any system cutover with a rollback plan.

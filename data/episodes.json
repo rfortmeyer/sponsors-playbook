@@ -703,6 +703,22 @@
         "Set written definitions for variable, branch-direct, and shared costs, and use one reconciled set of load, branch, and customer contribution numbers with the sponsor, board, and lenders, including when you support addbacks."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 44,
+      "title": "Data, systems, and technology as value creation",
+      "file": "lesson-45.mp3",
+      "bytes": 6274237,
+      "duration": "0:13:04",
+      "pub_date": "Tue, 08 Dec 2026 21:16:50 +0000",
+      "generated": "20261208211650",
+      "words": 2096,
+      "takeaways": [
+        "Technology creates value through productivity, margin protection, stickier revenue, and trustworthy data, but buyers pay only for benefits you can prove in reported numbers, so set baselines before you spend. In our example, a four million dollar program yielded two million dollars of net EBITDA, worth sixteen million at eight times, or about eight million if only half is credited.",
+        "Spending has accounting and covenant effects: expensed implementation costs can lift leverage from five times to about five point four before benefits arrive, and capitalized software raises EBITDA but not cash. Read the addback and capex definitions in the credit agreement before the program starts, and keep a consistent capitalization policy.",
+        "As COO and General Counsel, define terms like load and repeat customer once in the data layer and give the sponsor, board, and lenders one reconciled set of numbers. Confirm IP ownership, vendor and customer contract terms, and cyber readiness, and stage any system cutover with a rollback plan."
+      ],
+      "tts": "openai:default"
     }
   ]
 }
