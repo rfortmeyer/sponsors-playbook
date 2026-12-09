@@ -719,6 +719,22 @@
         "As COO and General Counsel, define terms like load and repeat customer once in the data layer and give the sponsor, board, and lenders one reconciled set of numbers. Confirm IP ownership, vendor and customer contract terms, and cyber readiness, and stage any system cutover with a rollback plan."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 45,
+      "title": "Platform strategy and programmatic M&A",
+      "file": "lesson-46.mp3",
+      "bytes": 6076124,
+      "duration": "0:12:39",
+      "pub_date": "Wed, 09 Dec 2026 23:59:05 +0000",
+      "generated": "20261209235905",
+      "words": 2107,
+      "takeaways": [
+        "Programmatic M&A creates value through multiple arbitrage, real synergies, and strategic reach, but the arbitrage is only earned once the acquired earnings are fully integrated and look like the platform's, and it is highly sensitive to retention, synergy delivery, and exit multiple.",
+        "Lenders and sponsors will focus on structure: delayed draw deadlines, permitted acquisition conditions, pro forma EBITDA, and capped run-rate synergy addbacks, so read those definitions and run downside cases before each draw.",
+        "As COO and General Counsel, run a standard integration playbook and diligence each add-on on gross profit retention, key people, compliance and liability exposure, and data definitions, so the fifth deal is easier than the first."
+      ],
+      "tts": "openai:default"
     }
   ]
 }

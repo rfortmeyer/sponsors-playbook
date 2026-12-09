@@ -1,0 +1,87 @@
+The Sponsor's Playbook
+Lesson 46: Platform strategy and programmatic M&A
+
+Welcome to The Sponsor's Playbook. This is lesson 46: Platform strategy and programmatic M&A.
+
+Picture a Tuesday morning. Your sponsor calls and says there's a regional brokerage in the Southeast, about two million dollars of EBITDA, a founder who wants out, and a price around five times. Your CEO is excited. Your CFO is already modeling it. And you, as COO and General Counsel, are thinking about the fourth one this year. You're thinking about three systems that don't talk to each other, two sets of carrier onboarding rules, and a sales team in Atlanta who found out about the deal from LinkedIn.
+
+That's programmatic M&A from the inside. The sponsor sees a strategy. You see a Tuesday.
+
+Today we're going to look at both views, because the people who do this well can hold both at once.
+
+Start with the vocabulary. A platform is the initial acquisition, the company a sponsor buys with the intent of building something larger around it. An add-on, also called a bolt-on or tuck-in, is a smaller acquisition folded into the platform. Programmatic M&A means doing add-ons as a repeatable, planned program, not as one-off opportunities. Same playbook, same criteria, same integration process, done again and again.
+
+Why do sponsors like it? Three reasons.
+
+The first is multiple arbitrage. Smaller companies usually sell for lower multiples than larger ones. A two million dollar EBITDA brokerage might trade at five times, while a thirty million dollar platform might be valued at nine or ten. When you buy small and fold it into large, the acquired earnings get revalued at the bigger company's multiple. On paper, you've created value by changing the label.
+
+The second is real operating benefit. Synergies. Combined purchasing, shared back office, one technology stack, better carrier rates through more volume, a broader customer base to sell into.
+
+The third is strategic. Geography, lanes, service lines, customer verticals. Add-ons can buy you capabilities faster than building them.
+
+Now, an advanced point. Back in lesson 41, we said buy-and-build arbitrage is not the same as improvement. That still holds, and it's worth sharpening. Arbitrage is real money at exit if a buyer pays the higher multiple for the acquired earnings. But it only holds if the acquired earnings are actually integrated and look like the platform's earnings. A buyer won't pay nine times for EBITDA that's still running on a separate system, with separate customers, and a separate culture. The arbitrage isn't earned when you sign. It's earned when the acquired business becomes indistinguishable from the platform in the numbers.
+
+Let's work through an example. Keep your hands on the wheel, the numbers are simple.
+
+Say the platform has twenty million dollars of EBITDA. The sponsor's plan is to buy five add-on brokerages over three years. Each has about two million dollars of EBITDA, and each costs five times that, so ten million dollars apiece. Five deals, ten million of EBITDA acquired, fifty million dollars of purchase price.
+
+Integration isn't free. Say there's four million dollars of one-time cost across the program. Systems migration, severance, rebranding, legal and diligence work, retention bonuses. And the team delivers two million dollars a year of synergies, mostly from consolidating back office and carrier procurement.
+
+At exit, the combined company has twenty million from the platform, ten from the add-ons, and two from synergies. That's thirty-two million dollars of EBITDA. At nine times, that's two hundred eighty-eight million dollars of enterprise value.
+
+Compare that to the platform standing alone. Twenty million at nine times is one hundred eighty million. So the program added a hundred and eight million dollars of value. It cost fifty million for the deals and four million for integration, fifty-four total. Net value created, about fifty-four million dollars.
+
+Now break that down. Ten million of acquired EBITDA bought at five times and valued at nine is a forty million dollar gain. That's the arbitrage. Two million of synergies at nine times is eighteen million. Subtract the four million of integration cost, and you land at fifty-four. So roughly three-quarters of the net gain came from arbitrage and a quarter from real operating improvement, after costs.
+
+That's a good return. But look at how fragile it is.
+
+Suppose that in the real world, a quarter of the acquired gross profit walks out the door within a year. Sales reps leave, a couple of shippers re-bid the freight. The acquired EBITDA isn't ten million, it's seven and a half. At nine times, that's twenty-two and a half million dollars less value. Now suppose the synergies come in at half, one million instead of two. Another nine million gone. You've lost over thirty million of your fifty-four, and you haven't touched the multiple. And if the market multiple at exit is eight instead of nine, a whole turn on thirty million of EBITDA is another thirty million. The program can go from a great story to a mediocre one without anyone doing anything dramatic.
+
+That's the trade-off. Programmatic M&A is leveraged on execution. It rewards discipline and punishes drift.
+
+Now the part that touches your desk. How will the sponsor, the board, and the lenders look at this?
+
+The sponsor looks at it as a return engine and a capital deployment plan. They'll ask how many deals, at what multiple, with what integration cost, and how fast. They'll also be thinking about their own capacity, because every add-on consumes management attention. They'll want to know whether the platform is ready to absorb deals. Sponsors tend to say a platform has to be built before it can be a platform. If your back office, data, and compliance function can't handle the second acquisition, the fifth will be a mess.
+
+The board looks at pace and risk. Are we buying the right things, and are we integrating the last one before the next one lands? The board will care about management bandwidth, and about the quality of the pipeline, not just the quantity.
+
+Lenders look at the structure. Remember lesson 40: acquisitions are often financed through delayed draw term loans, committed in advance, drawn when a deal closes. Those draws come with conditions. Typically a permitted acquisition definition, which sets criteria like the target being in a similar line of business, no default at closing, and pro forma compliance with a leverage test. Details vary by deal size, lender, and cycle, so read your actual agreement. Also watch the delayed draw deadline. If the commitment expires before you've used it, you may owe a ticking fee and lose the capacity.
+
+And here's where it gets interesting for the General Counsel half of your job. Credit agreements often let you calculate EBITDA on a pro forma basis, as if the acquired company had been in the group for the whole period. They often also let you add run-rate synergies, the savings you expect to achieve but haven't yet. Those synergy addbacks are usually capped, often as a percentage of EBITDA, and often require the savings to be actioned within a set window. The cap and the window vary widely. This matters because you might sit in compliance on paper while your cash flow tells a different story. Lenders know this, which is why they'll scrutinize the support. Lesson 38 said to read the redline. Same here, read the definitions.
+
+Now let's translate to freight brokerage specifically, because the diligence points are particular.
+
+Start with the revenue you're buying. Per lessons 42 and 43, ask what is repeat, what is contracted, and what is concentrated. A brokerage with three shippers making up half its gross profit is a different asset than one with two hundred. And measure on gross profit and contribution margin, not on revenue, as we covered in lesson 44.
+
+Next, the people. Many brokerages are essentially their sales reps' relationships. Some are agent-based, where independent agents bring their own books. In that model, the question is who owns the customer relationship, and what the agent can do if they leave. Non-compete and non-solicit enforceability varies a lot by state, and the legal landscape has shifted in recent years, so get local counsel before you rely on one. Retention packages, earnouts tied to gross profit retention, and rollover equity are the tools that keep people aligned.
+
+Then compliance. Check operating authority, the broker surety bond or trust requirement, insurance, and carrier vetting practices. If you're buying stock, the entity and its history come with you, including claims and regulatory exposure. If you're buying assets, you may leave some liabilities behind, but authority, contracts, and licenses may need to be transferred or reissued, and some customers may have consent rights. Structure matters, and it's a legal question as much as a tax one. Look hard at claims history, cargo claims, double brokering incidents, and any negligent selection of carrier allegations. Representations and warranties insurance can help on some exposures, but it typically excludes things already known, and it won't fix a culture problem.
+
+Finally, data and systems. Lesson 45 said define terms once in the data layer. With an add-on, you inherit someone else's definition of a load, a repeat customer, and gross profit. If you consolidate numbers without reconciling those definitions first, your pro forma EBITDA is a story, not a fact. Run a quality of earnings review on every deal, and then run your own post-close reconciliation to confirm it.
+
+Your startup new branch unit also becomes a question. Add-ons and organic branches compete for the same management attention and the same capital. A sponsor may favor buying an existing office with a book of business over incubating a new one. Your job is to show, with cohort data, what the new branches are actually delivering, so the decision is made on evidence.
+
+A practical operating rhythm helps. Build an acquisition checklist and a standard integration plan before the next deal arrives. Day one, day thirty, day one hundred. Who owns payroll, who owns carrier onboarding, who owns customer communication, which systems get retired and when. Run the same plan each time and improve it each time. That's what makes it programmatic.
+
+Let me give you three common mistakes.
+
+First, mistaking deal count for strategy. Doing more deals feels like progress. But if each deal is a different shape, in a different system, with different customers, you aren't building a platform, you're collecting companies. The test is whether the fifth deal is easier than the first.
+
+Second, underwriting the synergies and the exit multiple as if they're guaranteed. Synergies take time and cost money, and the people who deliver them are the same people running the day-to-day business. And buying at five times and selling at nine is a model assumption, not a result. As competition for add-ons grows, purchase multiples creep up and the gap shrinks. A buyer may also haircut earnings that still look unintegrated.
+
+Third, letting leverage and definitions get ahead of operations. Each add-on funded with debt adds to leverage, and pro forma addbacks can make the ratio look better than the cash does. If the synergies slip, or acquired gross profit softens, covenant headroom can disappear. Run downside cases before each draw, as we discussed in lesson 40, and keep one reconciled set of numbers for sponsor, board, and lenders, as in lesson 39.
+
+Let's recap.
+
+A platform is the base company, add-ons are the pieces you attach, and programmatic M&A is doing it repeatedly with a repeatable process. The value comes from three things: multiple arbitrage, real synergies, and strategic reach. In our example, five add-ons at about five times, valued at nine, with synergies and integration costs included, created roughly fifty-four million dollars of net value, about three-quarters of it from arbitrage. But losing a quarter of the acquired earnings, or a turn of exit multiple, can erase a large part of it.
+
+For you as COO and General Counsel, the job is to make the arbitrage real. That means diligence on customers, people, and compliance. It means a standard integration plan, reconciled definitions, careful reading of the permitted acquisition and addback terms, and honest tracking of retention and synergy delivery against the plan.
+
+Here's your question for today. Think about the last acquisition, or the next one you can imagine. Ninety days after closing, what evidence would show a buyer that the acquired earnings are truly part of your platform, on one system, with one set of definitions, and customers who stayed? And if you can't point to that evidence yet, what is the first thing you'd build?
+
+Next time, in lesson 47, we turn from buying growth to building it, with organic growth playbooks sponsors trust.
+
+Key takeaways:
+- Programmatic M&A creates value through multiple arbitrage, real synergies, and strategic reach, but the arbitrage is only earned once the acquired earnings are fully integrated and look like the platform's, and it is highly sensitive to retention, synergy delivery, and exit multiple.
+- Lenders and sponsors will focus on structure: delayed draw deadlines, permitted acquisition conditions, pro forma EBITDA, and capped run-rate synergy addbacks, so read those definitions and run downside cases before each draw.
+- As COO and General Counsel, run a standard integration playbook and diligence each add-on on gross profit retention, key people, compliance and liability exposure, and data definitions, so the fifth deal is easier than the first.
