@@ -1,0 +1,97 @@
+The Sponsor's Playbook
+Lesson 47: Organic growth playbooks sponsors trust
+
+Welcome to The Sponsor's Playbook. This is lesson 47: Organic growth playbooks sponsors trust.
+
+Picture a board meeting. Management presents the plan. Twelve new branches over three years, and EBITDA up forty percent. The sponsor's operating partner listens, nods, and asks one question. "Show me the last three branches you opened. Month by month."
+
+If you have that answer, the meeting changes. If you only have a company-wide average, the plan just got haircut in the room.
+
+Today is about what separates organic growth a sponsor believes from organic growth a sponsor discounts. And since you run the new branch unit, this one is close to home.
+
+Start with the concept. Organic growth is growth from the business you already own. No acquisitions. In brokerage, it comes from four places. First, more volume from existing customers, which is share of wallet. Second, new customers. Third, new capacity, meaning new reps, new branches, new offices. Fourth, new offerings, like a new mode, a new vertical, or managed transportation.
+
+Sponsors like organic growth for a simple reason. You don't pay a purchase multiple for it. In lesson 46, we talked about buying EBITDA at one multiple and hoping to sell it at a higher one. Organic EBITDA is built, not bought. If it works, the return on the capital invested can be far higher than an acquisition. But it's slower, it's less certain, and it hurts earnings before it helps them.
+
+That last part is the key tension. Organic growth is an investment, and investments have a J-curve. Cash and EBITDA go down first, then up. The sponsor's question is never "can you grow?" It's "is this a repeatable machine, and what does it cost while it warms up?"
+
+A playbook sponsors trust has four features.
+
+One, a template. The same branch model, the same hiring plan, the same leadership profile, the same customer targets, applied repeatedly.
+
+Two, cohort tracking. Each branch or each hiring class is tracked from its start date, so you see ramp curves instead of blended averages. This is the same idea as the spot-to-repeat-to-committed cohorts from lesson 42, applied to capacity.
+
+Three, stage gates. You commit capital in steps, and you set in advance what results unlock the next step, and what results stop it.
+
+Four, clean attribution. You can separate real share gain from the market. This matters a lot in freight. If rates rise and your gross profit grows, that isn't a playbook. That's the cycle. Buyers know it, and lesson 41 told us they treat market-driven gains as upside, not proof of skill.
+
+Now a worked example. We'll keep it simple.
+
+A new branch opens with ten reps hired at the start. A mature rep, after commissions and other variable costs, contributes about two hundred thousand dollars a year. That's contribution margin, the concept from lesson 44. So a fully ramped branch contributes about two million dollars a year.
+
+The branch also has fixed costs: the branch leader, base salaries, rent, systems, and local marketing. Call that one point two million dollars a year.
+
+Now the ramp. In year one, reps average twenty-five percent of mature productivity. In year two, sixty percent. In year three, ninety percent. In year four, one hundred percent.
+
+Year one contribution is twenty-five percent of two million, so five hundred thousand. Subtract one point two million of fixed cost. The branch loses seven hundred thousand dollars.
+
+Year two is sixty percent, so one point two million of contribution. That exactly covers the fixed cost. The branch breaks even on EBITDA, but it hasn't paid back anything.
+
+Year three is ninety percent, so one point eight million. Minus one point two, the branch earns six hundred thousand.
+
+Year four is the full two million. Minus one point two, it earns eight hundred thousand.
+
+So the cumulative picture is this. The branch is down seven hundred thousand after year one. Still down seven hundred thousand after year two. Down about one hundred thousand after year three. And it pays back sometime in year four. Peak investment is seven hundred thousand dollars, and it produces eight hundred thousand dollars of annual EBITDA at maturity.
+
+Compare that with buying. Eight hundred thousand of EBITDA at seven times costs five point six million dollars. The branch cost seven hundred thousand of cumulative losses. That's why sponsors love a proven organic playbook. But notice what you paid instead. You paid time, execution risk, and a few years of drag.
+
+Now scale it. Suppose the plan is to open four branches in the first year. The drag is four times seven hundred thousand, or two point eight million dollars. If the rest of the business earns twenty-five million, reported EBITDA falls to about twenty-two point two. At five times leverage, you have one hundred twenty-five million of debt. That's five times twenty-five. On twenty-two point two, leverage is about five point six times. Your growth plan just moved your leverage ratio nearly a full half-turn, before a single branch has matured.
+
+That ties back to lesson 39. If you're near a financial covenant, a growth plan can create the breach all by itself. And it ties to lesson 45, where we saw the same pattern with technology spend.
+
+Now the sensitivity, because this is what the sponsor will actually run. Say every rep ramps twenty percent slower than plan. Contribution in each year is twenty percent lower. Year one loses about eight hundred thousand. Year two loses about two hundred forty thousand. Year three earns about two hundred forty thousand. Year four earns about four hundred thousand. The peak investment rises from seven hundred thousand to about one million. And payback slips from year four to roughly year five.
+
+That's one assumption, twenty percent slower, and payback slips a full year. Now add rep turnover. Freight sales has meaningful turnover, especially early. If a quarter of your hires leave in the first year, you lose their ramp and you pay to replace them. Sponsors know that. So they won't underwrite your plan. They'll underwrite a haircut version of it, maybe a seventy or eighty percent version. The exact haircut depends on the sponsor, the sector, and how much proof you've shown them. Your job is to shrink the haircut with evidence.
+
+Let's talk about what the sponsor, board, and lenders each do with this.
+
+The sponsor thinks in terms of capital allocation. Each branch is a small investment with a payback and a return. They'll compare it to other uses of cash: paying down debt, funding an add-on, or doing nothing. If your branch payback is four years and an acquisition pays back faster on a risk-adjusted basis, the acquisition wins the budget. So you need to show the branch return clearly, and show the leading indicators that predict it. Those are hiring pace, rep productivity by month, loads per rep, customers with repeat loads, and gross profit per load.
+
+The board wants governance. Who approves each cohort? What are the stage gates? What happens to a branch that misses its month-eighteen target? Boards trust playbooks that have kill criteria written down before the emotions arrive. A branch leader whose branch is struggling will always say it's about to turn. A pre-agreed trigger takes the argument out of the room.
+
+Lenders care about two things: liquidity and definitions. On liquidity, new branches consume cash through losses and working capital. In brokerage you pay carriers faster than customers pay you, so every new dollar of revenue ties up cash. A branch growing quickly can need more working capital than its EBITDA suggests. That affects revolver availability, and borrowing base limits if you have a receivables-based facility.
+
+On definitions, read what your credit agreement says about start-up losses. Some agreements allow an addback for the losses of new locations or initiatives, often with a cap, and often with conditions or a time limit. Some allow none. The market varies by deal size, lender type, and where we are in the credit cycle. Private credit lenders, which we covered in lesson 40, may be more flexible on this, but they may also scrutinize the support more closely. If you can't show the branch as a distinct cohort with clean costs, you'll struggle to defend any addback, and you'll struggle at exit.
+
+And at exit, a buyer will do what the sponsor does, just more skeptically. They'll ask for branch-level cohorts, rep retention, customer concentration by branch, and proof that growth is share gain, not rate inflation. That's the character of EBITDA again. A branch that is eighteen months old and growing is worth more if the buyer believes the next one will work too. A repeatable playbook is a valuation argument.
+
+Now, what does this mean for you as COO and General Counsel?
+
+First, own the template. Write down the branch model: the hiring plan, the leader profile, the cost structure, the ramp assumptions, the stage gates. Keep it as a one-page document the board has seen.
+
+Second, make the cohort data real. Work with your data team, using the lesson 45 principle of defining terms once. What counts as a branch start date? What counts as a ramped rep? What is a repeat customer in a branch? If the definitions shift, the cohort curves become arguments instead of evidence.
+
+Third, handle the legal side of growth early. Branch growth in freight often means hiring reps from competitors. That creates exposure around non-competes, non-solicits, trade secrets, and customer lists. Enforceability of restrictive covenants varies a lot by state, and the rules have been shifting, so check the state where each branch sits. Build a clean onboarding protocol: no confidential files from the prior employer, clear written acknowledgments, and a response plan if a demand letter arrives. A single lawsuit can distract a new branch and hurt the story you're trying to tell. Also check licensing, bond, and insurance requirements for any new modes or new services, since a new vertical or cross-border offering can bring different compliance obligations.
+
+Fourth, keep one reconciled set of numbers. Branch contribution, branch-direct costs, and shared cost allocations should be defined the same way for the sponsor, the board, and the lenders. Lesson 44 made that point, and it matters even more when you're asking someone to believe a ramp.
+
+Now three common mistakes.
+
+Mistake one: blending everything. If you report company-wide productivity per rep, mature branches hide the new ones, and new ones hide the mature ones. You can't see whether the playbook is working. Report by cohort, from the start date, or the sponsor will assume the worst.
+
+Mistake two: calling market lift a playbook. In a rising rate environment, gross profit and revenue can grow with no change in share. When the cycle turns, the same branches look worse. Separate volume, price, and mix. Show growth in loads, in customers, and in share of wallet, not just dollars.
+
+Mistake three: scaling before the template is proven. Opening four branches at once feels ambitious. But if your leader bench is thin, or your onboarding is weak, you can copy a flawed model four times. Sponsors often prefer a staged approach: prove the first two or three, then accelerate. It's slower on paper and usually better in outcome. And don't forget the covenant math we ran. Even a good plan can get you into trouble if you ignore leverage and liquidity while it ramps.
+
+Let me recap.
+
+Organic growth is built, not bought, and it follows a J-curve. Losses come first, so your reported EBITDA and leverage can look worse before they improve. Sponsors trust it when it's a repeatable template, tracked by cohort, released in stage gates, and separated from the market cycle. In our example, a branch needed about seven hundred thousand dollars of peak investment and paid back in year four, but a twenty percent slower ramp pushed payback out about a year. Sponsors will haircut your plan, lenders will test definitions and liquidity, and buyers will ask for the cohort evidence at exit. Your job is to own the template, the data, the legal hygiene, and one consistent set of numbers.
+
+Here's your question for today. If your sponsor asked you right now to show the last three branches you opened, month by month, against the plan you made at the time, could you? And if not, what's the one definition or data gap you would fix first?
+
+Next time, in lesson 48, we'll look at the KPIs buyers pay a premium for.
+
+Key takeaways:
+- Organic growth is an investment with a J-curve: in our example a new branch peaked at about seven hundred thousand dollars of cumulative losses and paid back in year four, while a twenty percent slower ramp pushed payback out roughly a year and could raise leverage along the way.
+- Sponsors trust organic playbooks that are a repeatable template, tracked by branch cohort from the start date, released in stage gates with written kill criteria, and separated from freight-cycle price effects; they haircut anything else.
+- As COO and General Counsel, define branch and ramp terms once, read the credit agreement's start-up loss addback and liquidity terms before scaling, manage hiring-related legal risk by state, and give the sponsor, board, and lenders one reconciled set of numbers.

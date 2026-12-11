@@ -735,6 +735,22 @@
         "As COO and General Counsel, run a standard integration playbook and diligence each add-on on gross profit retention, key people, compliance and liability exposure, and data definitions, so the fifth deal is easier than the first."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 46,
+      "title": "Organic growth playbooks sponsors trust",
+      "file": "lesson-47.mp3",
+      "bytes": 5944885,
+      "duration": "0:12:23",
+      "pub_date": "Fri, 11 Dec 2026 02:27:02 +0000",
+      "generated": "20261211022702",
+      "words": 2084,
+      "takeaways": [
+        "Organic growth is an investment with a J-curve: in our example a new branch peaked at about seven hundred thousand dollars of cumulative losses and paid back in year four, while a twenty percent slower ramp pushed payback out roughly a year and could raise leverage along the way.",
+        "Sponsors trust organic playbooks that are a repeatable template, tracked by branch cohort from the start date, released in stage gates with written kill criteria, and separated from freight-cycle price effects; they haircut anything else.",
+        "As COO and General Counsel, define branch and ramp terms once, read the credit agreement's start-up loss addback and liquidity terms before scaling, manage hiring-related legal risk by state, and give the sponsor, board, and lenders one reconciled set of numbers."
+      ],
+      "tts": "openai:default"
     }
   ]
 }
