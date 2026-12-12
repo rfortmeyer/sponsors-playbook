@@ -1,0 +1,81 @@
+The Sponsor's Playbook
+Lesson 48: The KPIs buyers pay a premium for
+
+Welcome to The Sponsor's Playbook. This is lesson 48: The KPIs buyers pay a premium for.
+
+Picture this. It's the second week of diligence on a sale of your company. On Thursday afternoon, the buyer's associate sends a short email. It asks for gross profit retention by customer cohort for the last thirty-six months, reconciled to the general ledger, with definitions.
+
+Sales sends you a number. Finance sends you a different one. The data team sends a third. Each is defensible, and each uses a different definition of "customer." Now you have forty-eight hours, a buyer who is watching how you respond, and a premium on the line.
+
+That's today's lesson. Buyers don't pay for KPIs. They pay for the confidence a KPI gives them about future earnings. A KPI earns a premium when it does three things. It predicts future gross profit. It ties back to the financial statements. And it holds up when someone else recuts the data.
+
+Let's start with the first idea. A key performance indicator is a metric buyers use to judge the quality of EBITDA, not its size. Lesson 41 laid out the character of earnings: durability, growth, concentration, cash conversion, and data quality. Each of those has a KPI behind it. If you can show the KPI cleanly, the buyer needs fewer cushions in the price.
+
+In a freight brokerage, a handful of KPIs carry most of the weight. I'll group them by the question the buyer is really asking.
+
+Question one: will the earnings repeat? The lead KPI here is gross profit retention. You take the customers who generated gross profit in a prior twelve-month period. Then you ask how much gross profit that same group generated in the next twelve months. Buyers look at two versions. Net retention includes growth from existing customers. Gross retention caps each customer at its prior level, so it shows only what you kept, not what you expanded. Lesson 42 gave us the revenue stages of spot, repeat, and committed. A good buyer will cut retention by those stages too.
+
+Question two: is the margin real? The KPIs are gross profit per load and contribution margin per load, from Lesson 44. Buyers want to see them by customer, by lane type, by branch, and by mode. They also want to see how they behaved through the cycle. A broker whose margin per load barely moves when spot rates swing is more credible than one whose margin doubled in a tight market and is now calling it normal.
+
+Question three: does growth come from a machine or from heroes? The KPIs are gross profit per sales rep by tenure, ramp time for new reps, rep turnover, and branch cohort payback, which you saw in Lesson 47. If a handful of top producers carry the book, the buyer sees a people risk, not a platform.
+
+Question four: is the service sticky? Here you see carrier-side and shipper-side KPIs. On the shipper side, think on-time pickup and delivery, tender acceptance on routing-guide freight, and claims as a percentage of revenue. On the carrier side, think repeat carrier usage and share of loads covered by carriers you've used before. A broker that always finds capacity, at a margin it chose, has something. One that is renting capacity at the spot rate every time doesn't.
+
+Question five: does EBITDA turn into cash? The KPIs are days sales outstanding, bad debt as a percentage of revenue, and cash conversion, meaning how much of EBITDA ends up as free cash flow. In brokerage, you often pay carriers faster than customers pay you. So growth consumes working capital. A buyer who sees EBITDA climbing and cash flat will ask why.
+
+Notice what's missing from that list. Total loads and total revenue are not on it. Those measure size. Buyers pay premiums for quality, and quality shows up in the ratios.
+
+Now the worked example. I'll keep the numbers simple so you can follow them in the car.
+
+Two brokerages. Each has twenty million dollars of EBITDA. Each looks identical on the income statement. Call them Company A and Company B.
+
+Start with all the customers who generated gross profit last year. For both companies, that group produced one hundred million dollars of gross profit.
+
+This year, Company A lost some customers entirely, and that cost ten million. Other customers stayed but shipped less or negotiated lower margins, and that cost another six million. Meanwhile, some customers grew, adding eight million. So the same group now produces one hundred, minus ten, minus six, plus eight. That's ninety-two million. Net gross profit retention is ninety-two percent. Gross retention, which ignores the growth, is one hundred minus sixteen, or eighty-four percent.
+
+Company B lost four million to departed customers, four million to shrinkage, and gained eight million from growth. Net retention is one hundred percent. Gross retention is ninety-two percent.
+
+Same size. Same EBITDA. Now look at what each needs to do to grow ten percent next year. Company B's existing book holds at one hundred million, so it needs ten million of new gross profit from new customers. Company A's book shrinks to ninety-two, so it needs eighteen million of new customer gross profit to reach one hundred ten. That's nearly double the sales effort. And that new business costs money: commissions, ramp time, and the early low-margin freight of a customer who isn't yet repeat revenue.
+
+Now the buyer's view. Company B's earnings behave more like an annuity with some growth on top. Company A's behave like a treadmill. As an illustration, not a formula, a buyer might pay nine times for B and eight times for A. On twenty million of EBITDA, one turn is twenty million dollars. Same EBITDA, with a twenty-million-dollar gap in value. And if the sale is financed with a sponsor's equity check, that gap lands almost entirely on the equity, as we saw in Lesson 41.
+
+Now the edge case, because a sharp buyer will go there. Suppose Company B's growth of eight million came mostly from a spike in spot rates, not from more loads. Then the buyer will split the change into volume and price. How many loads, and what gross profit per load? If the retention number was flattered by a tight market, the buyer will haircut it. If it was driven by more loads from the same customers, the buyer will credit it. So the best KPI packages show retention in loads and in gross profit, side by side. That separates the freight cycle from your performance, which is exactly the separation we talked about in Lesson 47.
+
+A second edge case is concentration. Lesson 43 covered how buyers combine affiliated customers and look at gross profit, not revenue. If one customer is a quarter of your gross profit, the retention number is mostly a statement about that one customer. Buyers will compute retention with and without your largest accounts. Be ready for that cut before they ask.
+
+Now what does this mean for you as COO and General Counsel? You sit at the point where data, contracts, and legal exposure meet, and that's where a KPI premium is made or lost.
+
+First, own the definitions. Write one KPI dictionary. It defines customer, load, repeat customer, retained gross profit, branch, ramp period, and claim. It says which system is the source, who owns each number, and how changes are approved. Lesson 45 told you to define terms once in the data layer. This is why. When the associate asks for retention, you want one answer with one footnote, not three answers and a debate.
+
+Second, make every KPI reconcile. A buyer's accounting advisors, often called the quality of earnings team, will try to tie your KPIs to the general ledger. If gross profit by customer doesn't sum to reported gross profit, you'll have a reconciling item that someone has to explain. The best-run companies reconcile monthly, not during diligence. Keep the bridge and keep the history.
+
+Third, think about who looks at these numbers and how. The sponsor wants KPIs to predict exit value, so expect questions on retention, rep productivity, and branch cohorts. The board wants a short dashboard with trends, not a hundred metrics. Lenders care about a narrower set. They look at the KPIs that go into the compliance certificate, the borrowing base if you have one, and the downside cases we discussed in Lesson 40. The numbers must match across all three. If the lender package says one thing about customer concentration and the sponsor deck says another, you've created a credibility problem that costs more than any single metric is worth.
+
+Fourth, and this is the lawyer's part: a KPI is a statement. When you put it in a management presentation or a confidential information memorandum, a buyer relies on it. In a sale, representations and warranties typically cover the financial statements. But buyers often also seek specific representations on top customers and suppliers, on data accuracy, and on absence of undisclosed changes. How far that goes depends on deal size, on whether there's representations and warranties insurance, and on how aggressive the buyer is. Even if the contract doesn't cover a KPI, misleading statements can still create exposure. So treat KPI disclosures like any other disclosure. Document the methodology, keep the support, and have a review process. And remember Lesson 43: control confidentiality. Customer-level data should go to the buyer in stages, often through a clean team, and only as far as the process requires.
+
+Fifth, watch the incentives. Whatever you measure, people will optimize. If sales is paid on revenue, you'll get low-margin loads. If branch managers are judged on loads covered, you may get more claims. If you celebrate retention but define a customer who ships one load a quarter as retained, you've built a flattering number that a buyer will rip apart. Tie compensation to the same definitions you'll show a buyer.
+
+Now, common mistakes. There are three I'd flag.
+
+The first is showing too many KPIs. A forty-page KPI appendix says you don't know which ones matter. Pick eight to twelve. Know the story each one tells. Know which ones are weak, and know why.
+
+The second is changing definitions midstream. Say you redefine "repeat customer" during the sale process because the new definition looks better. The buyer will ask for the old definition, and then they'll ask what else changed. If a definition must change, restate the full history under the new definition, show the old one next to it, and explain why. Better still, make those decisions well before a process starts.
+
+The third is selecting a favorable window or cohort. Choosing the best twelve months, or including only customers who survived, is survivorship bias. Buyers have seen it many times. They'll ask for every cohort from every start date, including the bad ones. Show the full picture and explain the weak spots before they find them. A weak cohort you've already diagnosed, with action taken, is credible. One they uncover is a discount.
+
+Let me recap.
+
+Buyers pay premiums for KPIs that predict future gross profit, tie to the financials, and survive a recut. In brokerage, the high-value ones are gross profit retention, gross profit and contribution per load, rep productivity and branch cohort performance, service and carrier stickiness, and cash conversion.
+
+In our example, two companies with the same twenty million of EBITDA, one retaining ninety-two percent of gross profit and the other a hundred percent, could plausibly be valued a full turn apart. That's twenty million dollars, driven by the character of the earnings, not their size.
+
+Your job is to own the definitions, reconcile the numbers monthly, give the sponsor, board, and lenders one consistent set, separate cycle from performance, and treat every KPI you publish as a statement you may have to defend.
+
+Here's your question for today. If a buyer asked tomorrow for gross profit retention by cohort, reconciled to the ledger, how many different answers would your company give, and who would decide which one is right?
+
+Next time, in Lesson 49, we'll look at risk, compliance, and ESG as valuation factors, and how a buyer prices what could go wrong.
+
+Key takeaways:
+- Buyers pay premiums for KPIs that show the character of EBITDA, especially gross profit retention, margin per load, rep and branch productivity, service stickiness, and cash conversion. Two companies with the same EBITDA can be valued a full turn apart.
+- A KPI earns its premium only if it ties to the general ledger, uses one written definition, and survives a buyer's recut by volume versus price, by cohort, and with and without top customers. Showing all cohorts and explaining the weak ones beats having a buyer find them.
+- As COO and General Counsel, keep one KPI dictionary, reconcile monthly, give the sponsor, board, and lenders the same numbers, align incentives to those definitions, and treat every KPI disclosure as a statement you may need to support.

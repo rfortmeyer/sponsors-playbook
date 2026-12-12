@@ -751,6 +751,22 @@
         "As COO and General Counsel, define branch and ramp terms once, read the credit agreement's start-up loss addback and liquidity terms before scaling, manage hiring-related legal risk by state, and give the sponsor, board, and lenders one reconciled set of numbers."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 47,
+      "title": "The KPIs buyers pay a premium for",
+      "file": "lesson-48.mp3",
+      "bytes": 5842694,
+      "duration": "0:12:10",
+      "pub_date": "Sat, 12 Dec 2026 02:18:17 +0000",
+      "generated": "20261212021817",
+      "words": 2035,
+      "takeaways": [
+        "Buyers pay premiums for KPIs that show the character of EBITDA, especially gross profit retention, margin per load, rep and branch productivity, service stickiness, and cash conversion. Two companies with the same EBITDA can be valued a full turn apart.",
+        "A KPI earns its premium only if it ties to the general ledger, uses one written definition, and survives a buyer's recut by volume versus price, by cohort, and with and without top customers. Showing all cohorts and explaining the weak ones beats having a buyer find them.",
+        "As COO and General Counsel, keep one KPI dictionary, reconcile monthly, give the sponsor, board, and lenders the same numbers, align incentives to those definitions, and treat every KPI disclosure as a statement you may need to support."
+      ],
+      "tts": "openai:default"
     }
   ]
 }
