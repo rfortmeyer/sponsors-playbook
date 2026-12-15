@@ -767,6 +767,22 @@
         "As COO and General Counsel, keep one KPI dictionary, reconcile monthly, give the sponsor, board, and lenders the same numbers, align incentives to those definitions, and treat every KPI disclosure as a statement you may need to support."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 48,
+      "title": "Risk, compliance, and ESG as valuation factors",
+      "file": "lesson-49.mp3",
+      "bytes": 6301613,
+      "duration": "0:13:08",
+      "pub_date": "Tue, 15 Dec 2026 06:19:27 +0000",
+      "generated": "20261215061927",
+      "words": 2181,
+      "takeaways": [
+        "Buyers price risk three ways: quantified exposures come off the price dollar for dollar, known but uncertain issues become indemnities and escrows, and unquantifiable weakness lowers the multiple, which is the most expensive because it flows entirely to equity.",
+        "In a brokerage, the key exposures are carrier-selection liability, fraud, worker classification and pay, regulatory standing, and cyber, and ESG matters mainly through governance and customer data requests.",
+        "Compliance value depends on proof over time: privileged self-diligence, accurate disclosure schedules, one reconciled set of facts, and several quarters of clean audit evidence beat a late fix that looks like discovery."
+      ],
+      "tts": "openai:default"
     }
   ]
 }
