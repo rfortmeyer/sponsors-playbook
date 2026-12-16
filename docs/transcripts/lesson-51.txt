@@ -1,0 +1,69 @@
+The Sponsor's Playbook
+Lesson 51: Exit routes: strategic sale, secondary buyout, and IPO
+
+Welcome to The Sponsor's Playbook. This is lesson 51: Exit routes: strategic sale, secondary buyout, and IPO.
+
+Picture this. Your sponsor calls on a Tuesday. Three things have happened in one week. A larger competitor's CEO asked your chairman to dinner. An investment banker pitched a sale to another private equity firm. And a different banker floated the idea of going public. Same company, same EBITDA, three completely different futures. Each one changes what the next twelve months look like for you.
+
+Today we're talking about those three exit routes. You already know the basics of why sponsors exit. This lesson is about how the routes differ in structure, who holds the leverage, and what lands on your desk.
+
+Start with the strategic sale. A strategic buyer is an operating company. In your world, that could be a larger broker, an asset-based carrier with a brokerage arm, or a logistics technology company that wants freight volume. The strategic can often pay more, because it can underwrite synergies. It may cut duplicate overhead, move your loads onto its carrier network, or sell its services to your customers. Lesson 46 talked about the multiple arbitrage a platform earns on add-ons. A strategic is often doing that same math with you as the add-on, and it will share some of the benefit with the seller to win.
+
+The costs of a strategic sale are real. First, the buyer pool is narrow. Second, the buyer may be your competitor, so diligence gets sensitive. Customer-level gross profit, carrier rates, and pricing logic are exactly what a competitor would love to see. Third, antitrust. Larger deals require a Hart-Scott-Rodino filing, with an initial waiting period of about thirty days. Most deals clear, but a second request can add months, and a competitor buyer raises the odds of scrutiny. Fourth, a strategic buyer usually wants a full exit. The sponsor sells everything, management gets cashed out, and often a few leaders stay on contract. Fifth, your customers may not like it. If a key shipper competes with the buyer's parent, or just dislikes the buyer, you have a retention problem. That's Lesson 43 again.
+
+Now the secondary buyout. That's a sale from one private equity sponsor to another. The buyer is a financial buyer. It has no synergies to pay for, so its price comes from a return model. It asks: what can we pay, given the debt we can raise, the growth we can underwrite, and the exit we can imagine in five years? That means the price depends heavily on the financing market. When lenders are open and spreads are tight, secondary buyers can stretch. When credit tightens, bids move down fast, and sometimes deals die.
+
+Secondary buyouts have some distinct features. Management is usually central. The new sponsor is buying a team, so you'll often be asked to roll over part of your equity into the new structure. That means you get some cash and keep skin in the game. Processes tend to be well-organized and familiar, since both sides speak the same language of quality of earnings, net debt, and add-backs. Sellers also like them because they often come with less post-closing exposure. Representation and warranty insurance is common in sponsor deals, though how much it covers, and what it excludes, varies by deal size and the insurance market of the moment.
+
+There's a related option worth knowing: the continuation fund. Here the sponsor sells the company from one of its older funds into a new vehicle that it also manages, with outside investors pricing the deal. It's a sponsor-led secondary. It can make sense when the sponsor believes the company has more growth left but the old fund is near the end of its life. It carries conflict-of-interest issues, so a fairness process matters. You may see it in the market. It's not the main route for most companies.
+
+Now the IPO. In an initial public offering, the company sells shares to public investors, and it usually lists on an exchange. Here the sponsor often does not fully exit. It sells some shares, perhaps raises primary capital for the company to repay debt, and then sells down over time. Lockup agreements usually restrict insider sales for about a hundred eighty days after the IPO, though terms vary.
+
+An IPO gives you a public currency for acquisitions, a brand boost, and potentially a higher valuation if the market loves your story. But the hurdles are high. Public investors typically want meaningful scale, a growth story, and a trading float large enough to be liquid. Where the bar sits changes with market conditions, but a business with twenty million dollars of EBITDA is generally too small for a standard IPO. Then there's the cost. Underwriting fees, legal, audit, and the ongoing burden of quarterly reporting, internal controls under Sarbanes-Oxley, insider trading policies, and earnings guidance. Freight brokerage also has a particular problem. Public investors watch earnings closely, and brokerage earnings swing with the freight cycle. A company can price an IPO at the wrong point in the cycle and spend years explaining volatility.
+
+Because IPOs are uncertain, sponsors often run a dual track. They prepare for an IPO and run a sale process at the same time. The IPO preparation creates pricing tension for the sale bids. It also costs money and management time, so it only makes sense when the IPO is plausible.
+
+Let's put numbers on it. Keep it simple. Your company has twenty million dollars of EBITDA and ninety million dollars of net debt. That's four and a half times leverage. Transaction costs for any sale are about four million dollars, covering bankers, lawyers, and so on.
+
+A strategic bids ten times EBITDA. That's an enterprise value of two hundred million. Subtract ninety million of debt and four million of costs. That leaves one hundred six million to the equity holders. But the strategic wants a ten million dollar escrow held for eighteen months to cover indemnity claims. So at closing, equity gets ninety-six million, and up to ten more later.
+
+A secondary buyer bids nine times. That's an enterprise value of one hundred eighty million. Subtract ninety million of debt and four million of costs, and equity gets eighty-six million. Say it uses representation and warranty insurance, so there's little or no escrow. That's eighty-six million, nearly all at closing.
+
+So the headline gap is twenty million dollars of enterprise value. But because the debt is fixed, that twenty million goes entirely to equity. Equity proceeds are about twenty-three percent higher on the strategic bid, one hundred six versus eighty-six. Even at closing, the strategic bid is ten million higher, ninety-six versus eighty-six.
+
+So why would a sponsor ever take the secondary? Three reasons, and they're about risk-adjusting the headline. One: certainty. If the strategic deal needs an antitrust review, a key customer consent, or a financing-free but lengthy process, and it fails, the company is left damaged. Competitors know it was for sale, customers got nervous, and employees updated their résumés. Two: timing. If the strategic takes eight months longer, that can cost interest, management distraction, and fund-life pressure. Three: the sponsor's fund timeline. A sponsor close to the end of a fund's life cares about when cash gets back to investors, sometimes more than the last dollar of price. Sponsors call that distributions to paid-in capital, or DPI.
+
+What would flip the decision? If the strategic is a true competitor and would require a long review, the sponsor might accept a lower, safer bid. If the strategic comes with a reverse termination fee, a payment the buyer owes if the deal fails for regulatory reasons, the math changes. And if the secondary buyer's financing is shaky, that nine-times bid deserves a discount too. The lesson: compare bids on net proceeds, timing, and probability of closing, not on the multiple.
+
+Now, what does this mean for you as COO and General Counsel?
+
+First, your preparation work is the same for all three routes, but the emphasis differs. For a strategic, your focus is confidentiality. Build a clean team process. That means a small group of outside advisors or restricted buyer personnel see the most sensitive information, like customer-level margin and carrier pricing, while the buyer's commercial people see only aggregates until the deal is signed. Stage the disclosure. Customer names often come late. And get a strong non-disclosure agreement with non-solicit terms for customers and employees.
+
+For a secondary buyout, the emphasis is the management story and the numbers. A sponsor buyer's quality of earnings team will recut your KPIs, as we discussed in Lesson 48. Your one KPI dictionary and your reconciled monthly numbers matter more here than almost anywhere. And be ready for rollover conversations, which are personal. As a leader, you may be negotiating your own equity and your own employment agreement while managing the company. Get your own counsel.
+
+For an IPO, the emphasis is public-company readiness. That means a board with independent directors and audit committee, audited financials that meet public standards, internal controls that actually work, a registration rights agreement, and a clean cap table. Many of those take a year or more. As General Counsel, you would carry much of this load.
+
+Second, there are documents that behave differently by route. Read your credit agreement for change-of-control provisions and prepayment premiums. In a sale, the existing debt is usually repaid at closing, and call protection can add cost. In an IPO, the debt may stay or be refinanced. Check the management equity plans. How does vesting work on a sale? Is there acceleration, and is it single-trigger or double-trigger? Check the Section 280G rules. A sale can trigger golden parachute excise taxes for some executives, and private companies can often address them with a shareholder vote. An IPO generally doesn't raise the same issue. Also check customer contracts for change-of-control and assignment clauses. In a freight brokerage, those can matter for key shippers, and also for surety bonds, insurance, and your broker authority and bond requirements. Know which consents you need before a buyer finds out.
+
+Third, understand how each audience sees this. The sponsor sees returns, timing, and certainty. The board, which includes the sponsor, also includes independent voices and must manage conflicts, especially in continuation funds or when management is rolling equity. Lenders see a change of control. They'll be repaid or consent to a transfer. They care about the process because it can change their covenants, their liquidity, and their relationship. Keep them informed at the level your credit agreement requires, and don't surprise them.
+
+Now, common mistakes.
+
+Mistake one: running a process with only one real route. Sponsors get the best price when buyers believe there's an alternative. If your sale process has only one credible bidder type, the pricing tension disappears. As an operator, you can help by keeping your data room consistent and complete, so no buyer group has an information advantage.
+
+Mistake two: choosing based on the headline multiple. We just walked through it. The multiple is one input. Compare net proceeds at closing, escrows, timing, probability of closing, rollover terms, and employment terms.
+
+Mistake three: leaking sensitive information to a strategic before it earns the right to see it, or failing to track what was shared. Once a competitor has your customer margins, you can't take them back. Keep a log of what each bidder saw, and who at the bidder saw it. If a deal falls through, that log is protection.
+
+One more small mistake worth mentioning: treating a secondary buyout as an easy handoff. The new sponsor will underwrite a new plan, and the new plan may be more aggressive than the last. If you're staying on, ask yourself whether you believe it.
+
+Let me recap. A strategic sale can pay the most, because of synergies, but it brings antitrust, confidentiality, and customer risk. A secondary buyout offers speed and familiarity, but the price depends on the debt markets. An IPO offers a public currency and a partial exit, but demands scale and public-company discipline, and it's out of reach for many mid-sized brokerages. Compare bids on net proceeds, timing, and certainty. And your role is to keep the company clean, consistent, and ready for any of the three.
+
+Here's your question for today. If a competitor knocked on your door tomorrow with a strong offer, which three pieces of information would you be most nervous to put in their hands, and do you have a clean-team process that would protect them?
+
+Next time, in lesson 52, we'll talk about preparing for exit eighteen to twenty-four months out.
+
+Key takeaways:
+- A strategic buyer can pay more because of synergies, but brings antitrust review, competitor-diligence risk, and customer-retention risk; a secondary buyout offers speed and certainty but its price depends on debt markets; an IPO needs scale and public-company discipline and is usually a partial exit.
+- Compare bids on net proceeds to equity, escrows, timing, and probability of closing, not on the headline multiple, because fixed debt means any difference in enterprise value flows entirely to equity.
+- As COO and General Counsel, prepare for all three routes: set up clean-team and disclosure controls, keep one reconciled KPI dictionary, and review change-of-control, consent, equity plan, 280G, and credit agreement terms before a buyer finds them.

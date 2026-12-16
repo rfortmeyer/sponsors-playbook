@@ -799,6 +799,22 @@
         "Credibility is the currency: report early, give one reconciled set of numbers, make sure certificates and notices are accurate, and use a base-case forecast you can actually hit."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 50,
+      "title": "Exit routes: strategic sale, secondary buyout, and IPO",
+      "file": "lesson-51.mp3",
+      "bytes": 6253757,
+      "duration": "0:13:02",
+      "pub_date": "Wed, 16 Dec 2026 19:23:56 +0000",
+      "generated": "20261216192356",
+      "words": 2106,
+      "takeaways": [
+        "A strategic buyer can pay more because of synergies, but brings antitrust review, competitor-diligence risk, and customer-retention risk; a secondary buyout offers speed and certainty but its price depends on debt markets; an IPO needs scale and public-company discipline and is usually a partial exit.",
+        "Compare bids on net proceeds to equity, escrows, timing, and probability of closing, not on the headline multiple, because fixed debt means any difference in enterprise value flows entirely to equity.",
+        "As COO and General Counsel, prepare for all three routes: set up clean-team and disclosure controls, keep one reconciled KPI dictionary, and review change-of-control, consent, equity plan, 280G, and credit agreement terms before a buyer finds them."
+      ],
+      "tts": "openai:default"
     }
   ]
 }
