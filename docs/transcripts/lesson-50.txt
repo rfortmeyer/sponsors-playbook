@@ -1,0 +1,95 @@
+The Sponsor's Playbook
+Lesson 50: Turnarounds and underperforming portfolio companies
+
+Welcome to The Sponsor's Playbook. This is lesson 50: Turnarounds and underperforming portfolio companies.
+
+Picture this. It's the second week after quarter end. Freight rates have been soft for six quarters, your largest shipper just moved a third of its volume to a competitor, and the CFO walks into your office with the compliance certificate. Trailing twelve-month EBITDA is down by a quarter. The leverage covenant is going to be breached, and nobody has told the lenders yet.
+
+What happens in the next thirty days has less to do with the covenant than with whether the people holding the money still believe you.
+
+Today is about that moment. Not the finance mechanics alone, but how sponsors, boards, and lenders behave when a company underperforms, and what you do as COO and General Counsel while it's happening.
+
+Start with vocabulary, because the words matter legally.
+
+Underperformance means missing the plan. A covenant default means breaching a financial test in the credit agreement. A payment default means missing interest or principal, which is much more serious. Distress usually means that liquidity, not just earnings, is under pressure. A turnaround is the organized effort to restore performance and liquidity, and it often runs alongside a negotiation with lenders.
+
+Before you do anything, you have to diagnose which problem you have. There are three, and they need different medicine.
+
+The first is a cycle problem. In brokerage, that's the spread between what shippers pay and what carriers cost getting squeezed when the market turns. Gross profit per load drops while your fixed costs stay put. Lesson 44 showed how fast operating leverage punishes you here.
+
+The second is a company-specific operating problem. You lost a key customer, a branch cohort is not ramping, an acquisition didn't integrate, or a system cutover disrupted service.
+
+The third is a capital structure problem. The business may be fine, but the debt was sized for a better year.
+
+Most real situations are a blend. But if you can't say which one dominates, you can't tell the lenders what you need from them. A cycle problem needs runway. An operating problem needs a plan and proof. A structure problem needs a restructuring conversation. Lenders often show more patience for a cycle problem with good liquidity than for an operating problem with a vague plan.
+
+Now the mechanics of the lender conversation. When a covenant is going to be missed, you generally have four paths.
+
+One is a waiver, where lenders agree not to exercise remedies for that breach. Two is an amendment, where the covenant itself is reset, usually for a price. Three is an equity cure, where the sponsor injects money that is treated as EBITDA, or sometimes as debt paydown, for the covenant test. Four is a forbearance agreement, where lenders agree to hold off for a defined period while you work something out, typically after a default has already happened and usually with tight conditions.
+
+One caution. Many large sponsor-backed term loans are covenant-lite, with a financial covenant only on the revolver, and only when it's drawn past a threshold. Smaller deals often have full maintenance covenants. Know which one you're in, because it changes who has leverage and when.
+
+Let me run an example with simple numbers.
+
+Your company has one hundred million dollars of net debt. A year ago, EBITDA was twenty million, so leverage was five times. The covenant says leverage can't exceed six times. Plenty of room.
+
+Now EBITDA has fallen to fifteen million. One hundred divided by fifteen is six point seven times. You're over six.
+
+First option: the equity cure. To get to six times on a hundred million of debt, you need EBITDA of about sixteen point seven million. You're at fifteen. So the sponsor needs to put in roughly one point seven million, and it counts as EBITDA for the test. That looks cheap. But notice what it did and didn't do. It fixed one quarter's test. The business is exactly as weak as before. And cure rights are limited. Typical agreements cap how many times you can use them over the life of the loan, restrict using them in consecutive quarters, and limit the amount to what's needed. Exact limits vary by deal, so read yours. A cure is a bridge, not a plan.
+
+Second option: the amendment. Lenders will probably say yes, but they'll want something. Suppose they ask for a half-point fee, which is five hundred thousand dollars, and a one-point increase in the interest margin, which on a hundred million is about one million dollars a year. They'll want the covenant reset, say to seven and a half times, stepping down over time. They'll want a minimum liquidity requirement, monthly reporting, and a weekly or monthly thirteen-week cash flow forecast. They may want a sponsor equity contribution, and they may ask you to hire an outside restructuring advisor or a chief restructuring officer. Whether they get all of that depends on how much they trust the numbers and how much cushion they have.
+
+Third, the plan itself. Say you identify three million dollars of annual run-rate savings: closing two branches that failed their kill criteria, which is the idea we covered in lesson 47, and trimming overhead. To get there costs one and a half million dollars in severance and lease exits, paid now. EBITDA at fifteen plus three would be eighteen. One hundred divided by eighteen is five point six times. That looks healthy again.
+
+But lenders won't credit the savings until they show up in results, or they'll count them only as a capped addback. Those caps vary across deals, and they're often defined as a percentage of EBITDA. Also, the one and a half million of cost is cash out the door today. So during the dangerous months, your liquidity goes down before your leverage goes down. That's the trap of every turnaround.
+
+Now the sponsor's math. At seven times, fifteen million of EBITDA is worth one hundred and five million. Less one hundred of debt, equity is worth about five million. If the plan works and EBITDA gets to eighteen, at seven times that's one hundred and twenty-six million. Less one hundred, equity is worth about twenty-six.
+
+So the question in the sponsor's investment committee is not "how much have we already lost." That's gone. It's "if we put in another five million, what are the odds we turn five million of equity into twenty-six?" Roughly, the new money has to be at least one-in-four likely to work to justify itself, before considering the funds' reputation, other portfolio effects, and the lenders' demands. A sponsor that believes you will get a yes. A sponsor that has heard three optimistic forecasts already may let the lenders take the keys.
+
+That brings us to the board. A turnaround is where board dynamics change. Meetings get more frequent. Information requests multiply. You may add a restructuring-experienced independent director. Directors also start thinking harder about their duties. In Delaware, directors' fiduciary duties run to the corporation and its stockholders, and when a company is insolvent, creditors gain standing to bring derivative claims on the company's behalf. The practical lesson is that, near distress, decisions should be made carefully, informed by advisors, and documented. Rules vary by state and entity type, so your counsel should guide the specifics.
+
+Now, what do you do? Let me give you the operating executive's checklist, in the order I'd think about it.
+
+First, liquidity before earnings. Build the thirteen-week cash flow forecast and update it weekly. In brokerage, this is especially important because you pay carriers on terms, often quickly, and collect from shippers more slowly. If your revolver is an asset-based facility, shrinking volume shrinks receivables, and your borrowing base shrinks with it. Aged receivables become ineligible. A concentrated customer may be capped, which echoes lesson 43. So liquidity can drop faster than earnings. Know your borrowing base weekly.
+
+Second, protect carriers. The worst move in a freight company is to quietly stretch carrier payments. Carriers talk, they stop picking up your loads, service falls, shippers leave, and you've created a spiral. In some situations, unpaid carriers may go after shippers directly, which damages your customer relationships and puts your contracts at risk. If you must manage payment timing, do it deliberately, with the board's knowledge and legal advice, not by default.
+
+Third, be precise in what you tell the lenders. This is where you as General Counsel matter most. A covenant miss is a problem. A misstated compliance certificate, a wrong borrowing base report, or a late default notice can be a separate default, and it can be the one that costs you the relationship. Check the credit agreement's notice requirements. Many require prompt notice when you become aware of a default. Don't let the first lender call be a surprise from the monthly package. And apply lesson 48 here: one reconciled set of numbers across the sponsor, board, and lenders. In a turnaround, every inconsistency looks like concealment.
+
+Fourth, understand the restrictions that a default triggers. Once an event of default is outstanding, you may be blocked from paying dividends, sponsor management fees, and certain subordinated payments, and borrowing conditions may fail. Check which payments are about to be prohibited before you make them. Paying a sponsor fee while in default is a quick way to anger lenders.
+
+Fifth, handle the people issues. Plan for retention of the people who actually carry the customer relationships. Think about retention bonuses, with counsel reviewing how they interact with the credit agreement. If you close branches or cut headcount, look at the federal WARN Act, which applies to larger employers and mass layoffs or plant closings, and at state versions, which can be broader. Also check reps' non-compete and non-solicit situations, which vary a lot by state. If you lose a branch team, you want to know what you can enforce and what you can't.
+
+Sixth, keep your privileges clean. Run sensitive restructuring analysis through counsel where appropriate, limit distribution lists, and be careful in email. Remember the lesson 49 point: documents created in a crisis get read later, by lenders, by buyers, and sometimes by plaintiffs.
+
+Seventh, use your own tools. The contribution margin view from lesson 44 tells you which loads, customers, and branches to cut or reprice. The contract abstracts from lessons 42 and 43 tell you which customer agreements have termination rights, going-concern language, or change-of-control triggers that could convert a bad quarter into a lost account.
+
+Now, how will each party look at you?
+
+The sponsor will ask whether this is fixable, whether you're the right team to fix it, and whether more capital earns a return. Expect questions about management, and be ready for the possibility that the sponsor brings in an interim executive. That's not always personal. It often signals that the lenders want an independent voice.
+
+The board will want a credible plan, milestones, and early warning, and they'll want to see that you're managing the downside as carefully as the recovery.
+
+The lenders will ask about liquidity, collateral, and trust. They're not trying to own a freight brokerage. In most cases they prefer an amended loan to an enforcement process, but they'll protect their position, and they respond to transparency, a credible sponsor commitment, and plans with milestones they can verify.
+
+Now, mistakes.
+
+The first mistake is waiting. Executives hope the next quarter will fix it. But the best amendment terms are available while liquidity is still decent and lenders are not yet worried. Waiting until the cash is almost gone makes every term worse. Going early feels like admitting failure, but it's really buying time at a lower price.
+
+The second mistake is the repeating hockey stick. If you present a recovery forecast, miss it, and present another, your credibility is gone, and credibility is the real currency. Build the forecast on a base case you can hit, show a downside, and explain what you'd do if the downside arrives. Lenders and sponsors forgive a miss more easily than they forgive a surprise.
+
+The third mistake is cutting the wrong costs. It's tempting to cut the things that don't show up in this month's EBITDA: compliance, carrier vetting, data quality, or your best-performing sales reps' support. Those cuts often create the claims, fraud losses, or service failures that come due later. Cut based on contribution, not on convenience.
+
+Let me recap.
+
+A turnaround starts with diagnosis: cycle, operations, or structure. Covenant breaches can be handled with waivers, amendments, equity cures, or forbearance, but a cure fixes a test, not a business. Liquidity moves before earnings, and turnaround costs hit cash before savings show up. The sponsor's decision is forward-looking, whether new money can earn a return, while the lenders' decision is about trust. As COO and General Counsel, your leverage is accuracy, speed, and discipline: one set of numbers, timely notices, protected carriers, careful documents, and legal review of every people and payment decision.
+
+Here's your question for today. If your largest customer left next quarter, or freight margins dropped another ten percent, how many weeks until your lenders would hear about it from you rather than from your reporting package, and do you have the thirteen-week cash flow ready to show them?
+
+Next lesson: Exit routes, where we compare a strategic sale, a secondary buyout, and an IPO.
+
+Key takeaways:
+- A cure fixes a covenant test, not the business: diagnose whether the problem is cycle, operations, or capital structure, then ask lenders for the right help, whether runway, proof, or restructuring.
+- Liquidity moves before earnings: restructuring costs and a shrinking borrowing base hit cash first, so run a weekly thirteen-week cash flow, and never quietly stretch carrier payments.
+- Credibility is the currency: report early, give one reconciled set of numbers, make sure certificates and notices are accurate, and use a base-case forecast you can actually hit.
