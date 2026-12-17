@@ -1,0 +1,77 @@
+The Sponsor's Playbook
+Lesson 52: Preparing for exit eighteen to twenty-four months out
+
+Welcome to The Sponsor's Playbook. This is lesson 52: Preparing for exit eighteen to twenty-four months out.
+
+Picture a Tuesday morning. Your sponsor's deal partner calls and says, "We're thinking of launching a sale process in about a year and a half. Can you walk me through where we stand?"
+
+You pause, because you know the honest answer. Your largest customer has a contract that lets it terminate on a change of control. Two of your best branch managers have no non-solicit. The month-end close still takes fifteen days. And the line in your EBITDA reconciliation called "one-time legal and restructuring costs" has now appeared three years in a row.
+
+None of that is fatal. All of it is fixable in eighteen months. Almost none of it is fixable in six weeks. That gap is the whole point of today's lesson.
+
+Start with the core idea. Buyers do not pay for the company you describe. They pay a multiple of the earnings they can verify, over a period they choose to look at. That period is almost always the trailing twelve months, called LTM, ending at the most recent month-end before signing.
+
+So work backward. A sale process typically takes four to six months from kickoff to a signed agreement. Then comes a gap to closing, often two to four months, longer if there is a antitrust filing or heavy consent work. Those ranges vary a lot by deal size and buyer type. But suppose you launch eighteen months from now. Signing lands about two years from now, and the twelve months a buyer scrutinizes start roughly a year before signing.
+
+That means anything you want a buyer to credit has to be in your reported numbers soon, and has to stay there. A pricing improvement you finish in the launch quarter is a promise. One that's been in the numbers for four quarters is a fact. Buyers pay for facts and discount promises, as we saw in lesson 45 on technology benefits.
+
+So what does a good eighteen to twenty-four month program cover? Think of five workstreams.
+
+First, the earnings. Your reported EBITDA, your adjusted EBITDA, and the bridge between them. Every addback should have documentation, a clear one-time or non-recurring rationale, and a fair test: would a neutral buyer agree this cost goes away after closing? Start-up branch losses, integration costs, system implementation, sponsor fees, and legal settlements are the usual candidates. Lesson 44 matters here, because contribution margin definitions are what let you defend branch-level addbacks.
+
+Second, the quality of those earnings. This is the KPI work from lesson 48. Gross profit retention, margin per load, rep productivity, cash conversion. Everything should tie to the general ledger and use one written definition. In freight there is an extra layer: buyers will try to separate what you earned from the freight cycle from what you earned through execution. If the market is tight and spreads are wide, they will ask what earnings look like at mid-cycle. If the market is soft, they'll ask whether you've found the bottom. Either way, have your own through-cycle view ready, built on volume versus price, before they build theirs.
+
+Third, the legal and compliance record. This is lesson 49, put on a calendar. Broker authority, the surety bond or trust requirements, contingent auto liability insurance, carrier vetting records, worker classification, state employment issues, privacy and cyber. A buyer is looking for several quarters of clean evidence, not a late fix.
+
+Fourth, the people. Buyers in brokerage are really buying relationships held by employees. They'll ask who owns the customer, who owns the carrier network, and what happens if the top ten reps leave. That means a management team with depth below it, retention and incentive plans in place, and restrictive covenants that fit each state's law. Enforceability of non-competes and non-solicits varies widely by state, so this needs a state-by-state look, not one template.
+
+Fifth, the machinery of the deal itself. Corporate records, cap table, equity plan, change-of-control and consent provisions, 280G analysis, and the credit agreement terms we covered in lesson 51. Plus a data room that is organized before anyone asks for it.
+
+Now let me make the first workstream concrete with a worked example.
+
+Say your company reports EBITDA of twenty million dollars for the trailing twelve months. Management's adjusted EBITDA is twenty-five million. The five-million-dollar bridge has four pieces. Two million is start-up losses from new branches. One and a half million is legal and restructuring costs. One million is a system implementation. And half a million is a mix of smaller items.
+
+Now put yourself in the buyer's accountants' seat. Start-up losses: acceptable if you can show cohort data, a defined ramp, and that the losses are shrinking. But they may credit only part of it if some branches are not ramping on plan. Legal and restructuring: they notice it appears every year. A cost that recurs three years running looks like a cost of doing business. System implementation: acceptable if there's a project budget and an end date. The small items: they'll probably haggle over a few.
+
+Suppose the buyer accepts three million of the five. Adjusted EBITDA becomes twenty-three million, not twenty-five. At nine times, which is just an illustrative multiple, that's an enterprise value of two hundred seven million versus two hundred twenty-five. An eighteen-million-dollar gap.
+
+Now bring in lesson 51. Suppose net debt is one hundred million. Equity proceeds are one hundred twenty-five million in your version and one hundred seven in theirs. The enterprise value difference is eight percent. The equity difference is about fourteen percent. Fixed debt makes every dollar of disputed EBITDA hit equity harder.
+
+Now rewind to twenty-four months out. What could you do? Look at the legal and restructuring line. Either it's genuinely one-time, in which case document it and prevent repeats, or it's really a recurring cost and you should stop calling it an addback. Look at the start-up losses. Show cohort tracking from the start date, with written stage gates and kill criteria, as we discussed in lesson 47. Look at the system implementation. Finish it, then show the benefit in reported numbers.
+
+If, a year and a half later, the disputed amount has shrunk from two million to half a million, you've protected roughly thirteen million dollars of enterprise value, and a good portion of that goes straight to equity holders, which includes you and your team. No new customer, no new branch. Just a better-prepared set of numbers.
+
+So what does all this mean for you as COO and General Counsel?
+
+You are probably the person who holds the most workstreams. Legal and compliance are yours, and so is recruiting, which owns the bench-strength question. Data and development own the KPI definitions. Marketing is part of the equity story, because buyers will look at how customers find you and whether your brand carries weight. And your new branch business unit sits right in the middle of the addback conversation.
+
+Here's how the three groups will look at your work.
+
+The sponsor wants a written readiness plan with owners and dates, and wants no surprises. Often they'll want a gap list, ranked by dollar impact, within the first month or two. They also care about timing. Fund life, the freight market, and debt markets all drive the launch date, and those are largely outside your control. Your job is to be ready to go before the window opens, not after.
+
+The board wants to see governance: a decision on advisors, a process for deciding which addbacks and KPIs get shown to buyers, and confidence that the numbers going to lenders, the board, and buyers are the same numbers. Lesson 48's one-KPI-dictionary rule matters even more now. A buyer will compare the lender compliance certificates to the sell-side materials. Any difference becomes a question.
+
+Lenders care about the mechanics of the exit itself. Does the credit agreement treat a change of control as a default? Are there prepayment premiums or soft call protection that make timing matter? Will the buyer assume the debt, or will it be repaid at closing? And along the way, your compliance certificates and addback definitions need to hold together, because a sloppy certificate during an exit process is a credibility problem at the worst possible moment.
+
+Let me close the middle of the lesson with a practical sequence. In the first sixty to ninety days, build the gap list. Walk through the addback bridge, the KPI dictionary, the contract and consent review, the people risks, and the compliance file. Rank each item by what it could cost in value or in deal certainty. In months three to twelve, fix the highest-value ones and document them. In months twelve to eighteen, let the fixes season so the numbers show a clear trend. Then, just before launch, assemble the data room and rehearse the management presentation with the same numbers you've been reporting all along.
+
+Now, three common mistakes.
+
+The first is treating exit preparation as a launch-time project. If you start when the bankers arrive, you can only describe problems, not fix them. And buyers can tell the difference between a problem fixed eighteen months ago and one fixed last month. The first looks like management. The second looks like a discovery.
+
+The second is aggressive adjusted EBITDA. It's tempting to build the biggest bridge you can, on the theory that you can negotiate down. But every rejected addback costs credibility, and the buyer starts to wonder what else is stretched. A smaller, well-documented bridge usually beats a bigger one that falls apart under questions. And remember that these numbers have been shared with lenders. If you present one view to lenders and a different, friendlier one to buyers, expect someone to notice.
+
+The third is managing the numbers at the expense of the business. Cutting recruiting, deferring maintenance on systems, squeezing carriers by stretching payables, or pulling revenue forward to flatter the LTM. Buyers test for this. Working capital gets reviewed against a normal level, hiring gaps show up in productivity trends, and lesson 50's warning applies: never quietly stretch carrier payments. A temporarily better number that is later reversed in a working capital adjustment or a failed diligence is worse than no number at all.
+
+A short recap.
+
+Buyers pay a multiple of verified, LTM earnings. So the work that moves value has to be in the numbers well before launch, which is why eighteen to twenty-four months is the right horizon. Build the plan around five workstreams: the earnings bridge, the quality of earnings, legal and compliance, people, and deal mechanics. Use a gap list, rank by dollars, fix the big ones early, and let them season. Keep one reconciled set of numbers for sponsor, board, lenders, and buyers. And avoid the three traps: starting late, overreaching on addbacks, and managing the numbers instead of the business.
+
+Here's your question for today. Look at your current EBITDA reconciliation. Which single adjustment has appeared in more than two consecutive years, and if a buyer's accountant challenged it, what is your evidence that it won't recur?
+
+Next time, in lesson 53, we'll look at sell-side quality of earnings and vendor due diligence, and how to use independent work to test your numbers before a buyer does.
+
+Key takeaways:
+- Buyers pay a multiple of verified trailing twelve month earnings, so improvements must show up in reported numbers well before launch; that is why preparation starts eighteen to twenty-four months out.
+- Build a ranked gap list across earnings addbacks, KPIs, legal and compliance, people, and deal mechanics, fix the biggest dollar items early, and let the results season for several quarters.
+- Keep one reconciled set of numbers across sponsor, board, lenders, and buyers, document every addback, and avoid managing the numbers at the expense of the business.

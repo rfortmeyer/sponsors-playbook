@@ -815,6 +815,22 @@
         "As COO and General Counsel, prepare for all three routes: set up clean-team and disclosure controls, keep one reconciled KPI dictionary, and review change-of-control, consent, equity plan, 280G, and credit agreement terms before a buyer finds them."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 51,
+      "title": "Preparing for exit eighteen to twenty-four months out",
+      "file": "lesson-52.mp3",
+      "bytes": 5305825,
+      "duration": "0:11:03",
+      "pub_date": "Thu, 17 Dec 2026 15:42:44 +0000",
+      "generated": "20261217154244",
+      "words": 1885,
+      "takeaways": [
+        "Buyers pay a multiple of verified trailing twelve month earnings, so improvements must show up in reported numbers well before launch; that is why preparation starts eighteen to twenty-four months out.",
+        "Build a ranked gap list across earnings addbacks, KPIs, legal and compliance, people, and deal mechanics, fix the biggest dollar items early, and let the results season for several quarters.",
+        "Keep one reconciled set of numbers across sponsor, board, lenders, and buyers, document every addback, and avoid managing the numbers at the expense of the business."
+      ],
+      "tts": "openai:default"
     }
   ]
 }
