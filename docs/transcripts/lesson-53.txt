@@ -1,0 +1,89 @@
+The Sponsor's Playbook
+Lesson 53: Sell-side quality of earnings and vendor due diligence
+
+Welcome to The Sponsor's Playbook. This is lesson 53: Sell-side quality of earnings and vendor due diligence.
+
+Picture this. Your sponsor signs a letter of intent for the brokerage at nine times adjusted EBITDA of twenty-four million dollars. That's a headline price of two hundred sixteen million. Everyone is happy. Three weeks later, the buyer's accounting team calls your CFO. They've rebuilt the numbers, and they get twenty-one million.
+
+Three million dollars of EBITDA, times nine, is twenty-seven million dollars of value. Now the buyer is also asking about working capital, your carrier accruals, and every addback on the page. The deal isn't dead, but you are negotiating from behind. This is called a retrade, and today's lesson is about how to avoid one.
+
+The tool is the sell-side quality of earnings report, often paired with a broader package called vendor due diligence. You commission it before the buyer does. You see the problems first.
+
+Let's get the terms straight. A quality of earnings report, or QoE, is an accounting firm's analysis of how much of your reported earnings are real, recurring, and cash-backed. It starts with reported EBITDA, usually for the trailing twelve months plus prior years. Then it adjusts. A sell-side QoE is paid for by the seller, which is you and the sponsor. A buy-side QoE is paid for by the buyer. Buyers will still do their own work in most deals, but a good sell-side report narrows what they look at and anchors the discussion.
+
+Vendor due diligence is the wider family. "Vendor" here just means the seller. It can include financial, tax, legal, commercial, IT and cyber, and HR reports, all prepared for the seller and shared with bidders.
+
+A QoE has four parts you should know.
+
+First, the EBITDA bridge. This walks from reported EBITDA to adjusted EBITDA. The bridge has two kinds of adjustments. Management adjustments are the ones you propose, like a one-time legal settlement or sponsor fees. Diligence adjustments are the ones the accountants find, and they can go up or down. Buyers care a great deal about which is which.
+
+Second, net working capital. The purchase agreement will usually set a target level of working capital, called the peg. If delivered working capital at closing is below the peg, the price drops dollar for dollar. The QoE builds the monthly working capital history, strips out unusual items, and proposes the peg. Sellers want a low peg and buyers want a high one. In a brokerage, that fight centers on receivables, unbilled loads, and accrued carrier payables.
+
+Third, net debt and debt-like items. The price is for the enterprise, then you subtract debt to get to equity proceeds. Buyers will try to define debt broadly. Accrued bonuses, deferred compensation, unpaid taxes, earnouts from prior add-ons, transaction bonuses, and aged carrier payables can all be argued into it. Remember from lesson 50 that stretching carrier payments is a trap. In a sale it becomes a debt-like item the buyer deducts, so the stretch gets reversed at your expense.
+
+Fourth, proof of cash and revenue quality. Proof of cash ties the income statement to actual bank movements. Revenue quality covers customer concentration, gross profit by customer and by cohort, price versus volume, and contract versus spot. This is where lesson 48's KPIs get tested. If your gross profit retention number doesn't tie to the ledger, this is where a buyer's accountant finds out.
+
+Now the structure and the trade-offs, because this is an advanced lesson and there are real choices here.
+
+The first choice is reliance. The report is written for you, but the buyer wants to rely on it. Accounting firms usually issue it on a non-reliance basis. The buyer signs an access letter acknowledging they can't sue the firm over it. Some firms will give a limited reliance letter, often with a liability cap tied to their fee. Whether buyers accept a sell-side report depends on deal size, competition, and the market. In a hot auction, a strong sell-side report often substitutes for much of the buy-side work. In a softer market, or for a large deal, buyers redo it. Don't assume either. Ask your bankers what the likely bidders have done in recent processes.
+
+The second choice is independence and scope. Many sponsors use a firm other than the company's auditor. Auditor independence rules limit what an audit firm can do for an audit client, and some buyers want a view from a firm with no stake in the historical numbers. Ask counsel and the audit committee early, before you engage anyone.
+
+The third choice is staging. A common approach is a private first pass, where the firm tells management and the sponsor what it finds, before anything is written for bidders. You fix what can be fixed, decide how to present what can't, and only then issue the shareable version. This is why timing matters. A first pass six to nine months before launch lets you season the fixes, as lesson 52 said. A first pass in the middle of a process lets you only disclose.
+
+The fourth choice is cost and bandwidth. Costs vary widely by size and scope. Think low to mid six figures for a focused report at a mid-size company, and more for a complex one with add-ons and multiple entities. It's usually a six to ten week effort, and your finance team carries it on top of month-end close. Plan for that.
+
+Now a worked example. Keep your calculator in your head and the numbers simple.
+
+Your brokerage has reported EBITDA of eighteen million dollars for the trailing twelve months. Management presents five addbacks totaling six million, which gets to the twenty-four million headline.
+
+Here are the five. One million for a legal settlement. Half a million for sponsor management fees. Half a million for severance in a restructured sales team. Two million for losses at new branches. And one and a half million for run-rate pricing on a big customer contract that was signed in month ten, adjusted as if it ran all twelve months.
+
+Now the accountants test each one.
+
+The legal settlement is supported. It's documented, it's non-recurring, and it ties to the ledger. That's one million accepted. Sponsor fees go away at closing, so they're accepted. Severance is supported with documentation. That's two million accepted so far.
+
+Branch losses are partially supported. Under lesson 47's cohort approach, only branches under twenty-four months old qualify as start-up losses. One of your branches is thirty months old and still losing money. That's a performance problem, not a start-up loss. The accountants accept one and a half million of the two. Total accepted is three and a half. Hold that.
+
+Now the pricing adjustment. The contract is real and signed, but the extra margin isn't in any reported period. Many buyers will give credit for contracted run-rate items on a pro forma basis, but they want evidence the customer is actually paying the new rate, and usually they haircut it. The accountants don't accept it in the QoE bridge. They show it separately as a pro forma item for buyers to consider. So zero in the base number.
+
+That brings the accepted addbacks to three and a half million. I said four earlier, so let me fix that. Take the legal one million, the fees half a million, severance half a million, and branch losses one and a half. That's three and a half million, which makes adjusted EBITDA twenty-one and a half million. Now the downward diligence adjustment.
+
+The firm finds that the company books revenue when a load is delivered, but books the carrier cost when the carrier's invoice arrives. As the business has grown, the lag has grown. Properly accrued, carrier costs in the period are one million higher. So adjusted EBITDA is eighteen plus three and a half minus one, which is twenty point five million.
+
+Compare the numbers. Headline twenty-four million at nine times is two hundred sixteen million. The supportable number, twenty point five, at nine times is about one hundred eighty-five million. The gap is about thirty-one million dollars of enterprise value. Fixed debt means that flows to equity.
+
+But that's not the whole bill. That same missing carrier accrual is a liability. It shows up in working capital, and it moves the peg and the closing adjustment. One error hits you twice: once at nine times, and again in the cash true-up.
+
+Now the better outcome. You found this in a private first pass, nine months before launch. You fix the accrual policy, and the next several quarters show it applied consistently. You drop the pricing item from the base, but you hold the contract evidence ready as a pro forma. You move the thirty-month-old branch to the performance conversation. When bidders come, the report says twenty point five, and your numbers are clean and consistent. You sell a smaller number that holds, instead of a bigger one that doesn't.
+
+Now, what does this mean for you as COO and General Counsel?
+
+You own more of this than it seems. First, the legal side. Reports shared with bidders are generally not privileged. Anything the firm writes can be read, relied on, and later cited against you. So separate the work. Counsel should direct privileged self-diligence on legal and compliance issues, as we covered in lesson 49, and the shareable QoE should contain facts, not legal conclusions. Review every sentence that characterizes a contingency, a classification issue, or a claim.
+
+Second, consistency. The QoE, the confidential information memorandum, the management presentation, the model, the data room, and the disclosure schedules all make statements about the company. If they differ, a buyer will find it, and the purchase agreement's representations make it a legal problem as well as a pricing one. And remember the credit agreement. Your covenant EBITDA, with its own capped addbacks, will not equal QoE EBITDA. Prepare a clean reconciliation between them, because lenders, and the buyer's lenders, will ask.
+
+Third, representations and warranties insurance. If the buyer buys an R&W policy, the insurer reads the QoE closely. A thorough, credible report supports underwriting. Known issues are typically excluded from coverage, so anything the report reveals may end up as a specific indemnity or price item instead.
+
+Now how each group looks at it. The sponsor wants speed, price, and certainty, and often wants the report as a marketing document. Your job is to keep it defensible. The board wants to know the number holds and that management isn't over-promising. Current lenders care that exit diligence doesn't expose a past compliance certificate that was wrong. If the report shows an EBITDA definition or accrual problem, ask counsel whether any past certificate needs correcting. Better you ask than a buyer. Buyer-side lenders will underwrite to the buyer's number, not your headline.
+
+Also, run the people side. A QoE requires hundreds of data requests. Appoint one project lead, keep a request log, and limit who knows. Rumors of a sale spread fast, especially among sales reps, and your carrier and shipper relationships are sensitive.
+
+Three common mistakes.
+
+First, treating the report as a marketing piece. Aggressive addbacks that the firm won't support get dropped by the firm, or worse, included and then picked apart by buyers. Each rejected addback costs you credibility on the next one. Fewer, better-documented addbacks win.
+
+Second, focusing on EBITDA and ignoring working capital and debt-like items. In many deals the post-closing price adjustments and definition fights are worth millions. Run the peg analysis and the debt-like list with the same care as the bridge. Agree internally on positions before a buyer proposes theirs.
+
+Third, running it too late. A report issued at launch can only disclose. It can't season. If the first pass finds something, you want quarters of clean evidence, not weeks.
+
+A quick recap. A sell-side QoE gives you the buyer's view of your earnings before the buyer has one. Bridge, working capital, debt-like items, and revenue quality are the four pieces. Reliance, independence, staging, and bandwidth are the choices. In our example, a twenty-four million dollar headline became twenty point five once unsupported items came out and the missing accrual came in, and the working capital effect piled on top. As COO and General Counsel, keep privileged work separate, keep every document consistent, and reconcile deal EBITDA to covenant EBITDA before anyone asks.
+
+Here's your question for today. If a buyer's accountants rebuilt your EBITDA from the ledger this week, which single addback or accounting policy would you least want to defend, and what would it take to fix it before launch?
+
+Next time, we'll look at continuation vehicles and GP-led secondaries, where the sponsor itself becomes both the seller and a buyer.
+
+Key takeaways:
+- A sell-side QoE shows you what a buyer's accountants will find first; it bridges reported to adjusted EBITDA, sets the working capital peg, and flags debt-like items, so unsupported addbacks come out on your timeline, not theirs.
+- One accounting error can hit twice, through the multiple on EBITDA and again through working capital and closing adjustments, so test policies like carrier-cost accruals and start-up loss definitions early and let fixes season for several quarters.
+- As COO and General Counsel, keep privileged legal work separate from the shareable report, keep the QoE, CIM, data room, and disclosure schedules consistent, and reconcile deal EBITDA to covenant EBITDA before buyers or lenders ask.
