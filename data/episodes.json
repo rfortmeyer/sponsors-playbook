@@ -847,6 +847,22 @@
         "As COO and General Counsel, keep privileged legal work separate from the shareable report, keep the QoE, CIM, data room, and disclosure schedules consistent, and reconcile deal EBITDA to covenant EBITDA before buyers or lenders ask."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 53,
+      "title": "Continuation vehicles and GP-led secondaries",
+      "file": "lesson-54.mp3",
+      "bytes": 5949065,
+      "duration": "0:12:24",
+      "pub_date": "Mon, 21 Dec 2026 18:45:30 +0000",
+      "generated": "20261221184530",
+      "words": 2135,
+      "takeaways": [
+        "A continuation vehicle moves a company from an aging fund into a new GP-managed vehicle; outside investors set the price, existing LPs choose to sell or roll, and the conflict is managed through a competitive process, a fairness opinion, LPAC review, and disclosure.",
+        "The price is a bet on your plan: with flat multiples, buyers need real earnings growth to earn their return, so build a base case you can hit and run downside cases, because the first missed quarter will be expensive.",
+        "As COO and General Counsel, prepare as if selling to a stranger: tie KPIs to the ledger, review change-of-control, lender consent, customer contract, equity plan, and 280G terms early, and control communications to protect your people."
+      ],
+      "tts": "openai:default"
     }
   ]
 }

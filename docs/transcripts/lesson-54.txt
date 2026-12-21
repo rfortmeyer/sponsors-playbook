@@ -1,0 +1,81 @@
+The Sponsor's Playbook
+Lesson 54: Continuation vehicles and GP-led secondaries
+
+Welcome to The Sponsor's Playbook. This is lesson 54: Continuation vehicles and GP-led secondaries.
+
+Picture this. It's a Tuesday morning, and your sponsor's deal partner asks for thirty minutes. No agenda. You're the COO and General Counsel of a freight brokerage the fund bought about six years ago. The business has roughly doubled. The new branches are paying back. You assume the call is about the exit.
+
+It is, sort of. The partner says the fund is in its ninth year. Its life is ending, but the sponsor believes your company has three or four more good years in it. So instead of selling to a strategic buyer or another sponsor, they want to sell the company to a new vehicle that the same firm will manage. Outside investors would price it. Your sponsor stays in the seat.
+
+That's a continuation vehicle. Today we'll cover how it works, who sits on which side, what it means for you, and where executives get hurt.
+
+Start with the problem it solves. A traditional private equity fund has a finite life, often ten years, with extensions of a year or two. The fund's limited partners, the LPs, expect cash back by the end. But sometimes the best asset in the fund isn't ready to sell. The plan has more runway, and a sale now would leave value on the table.
+
+A GP-led secondary is the family of solutions. The general partner, the GP, arranges for one or more assets to be sold out of the old fund. Usually the buyer is a new entity the GP creates, called a continuation vehicle, or CV. The word "secondary" means existing fund interests, or the assets behind them, are being sold rather than new companies bought. The "GP-led" part means the sponsor initiates it, as opposed to an LP selling its stake on its own.
+
+There are two common shapes. A single-asset CV holds one company, usually the crown jewel. A multi-asset CV holds a handful of assets, often to spread risk for buyers. Single-asset deals are the ones you'll hear about in headlines, but the mechanics are similar.
+
+Now the mechanics, which is where this gets interesting. There are three groups of parties.
+
+First, the existing LPs. They get a choice, and the choice is the heart of the structure. They can sell, taking cash at the CV price. Or they can roll, moving their interest into the new vehicle and staying in the company. Many deals also let LPs stay in the old fund and take whatever the legacy terms provide, but the headline choice is cash or roll.
+
+Second, the new investors. These are secondary funds and large institutions. One of them, the lead investor, typically negotiates the price and terms, which matters a great deal for credibility. The new money funds the purchase from the sellers, and often some fresh capital goes into the company for growth.
+
+Third, the GP itself. The GP's carried interest, its profit share, is crystallized at the sale price. Market practice is for the GP to roll a meaningful part of that carry into the CV and to commit real cash alongside the new investors. The new vehicle often has its own carry structure, frequently tiered, where the GP earns a standard share once investors reach a set return, and a higher share if returns climb further. Terms vary by deal size and by how much the buyers need to be convinced.
+
+Now the obvious problem. The GP is on both sides of the table. It's the seller, because it's selling out of the old fund. It's also the buyer, because it manages the new one. That is a conflict of interest, and the whole architecture exists to manage it.
+
+The tools are fairly standard. A competitive process, where the GP's banker shops the deal to several secondary buyers, so price is set by outsiders. A lead investor who negotiates at arm's length. A fairness opinion, or similar valuation support, from an independent adviser. Review by the fund's limited partner advisory committee, the LPAC, which usually has to waive or approve the conflict. And full disclosure to LPs, with a real window to decide. Industry guidance has pushed toward longer election periods and more disclosure, and the details vary by fund documents and jurisdiction.
+
+Let's put numbers on it, simply.
+
+Say your company has earnings before interest, taxes, depreciation, and amortization, EBITDA, of forty million dollars. The sponsor and lead buyer agree on nine times EBITDA. That's an enterprise value of three hundred sixty million. The company has sixty million of net debt, so the equity value is three hundred million. The old fund originally invested about one hundred million of equity. So the existing fund is looking at roughly three times its money.
+
+Now the election. Suppose seventy percent of the fund's LPs choose cash, and thirty percent roll. Seventy percent of three hundred million is two hundred ten million. That's what the secondary buyers must fund to cash out the sellers. The rolling LPs carry ninety million into the new vehicle. For simplicity, treat the GP's rolled carry and commitment as part of that ninety million.
+
+Now say the business plan calls for thirty million of fresh capital for add-on acquisitions and new branches. The new investors fund that too. So the total capital in the CV is three hundred thirty million: three hundred for the purchase and thirty of new money. Of that, two hundred forty million is new investor money, and ninety is rolled.
+
+Now the question buyers ask: what do we earn? Assume they underwrite four more years. They believe EBITDA grows from forty to seventy million, through the branch ramp and acquisitions, the kind of programmatic and organic growth we covered in lessons 46 and 47. Assume the multiple stays at nine. That's no multiple expansion, which is how disciplined buyers like to underwrite. Enterprise value at exit is six hundred thirty million. Net debt stays around sixty. Equity value is five hundred seventy million.
+
+Five hundred seventy over three hundred thirty is about one point seven times their money over four years. That's an annual return of about fifteen percent, gross. That's in the neighborhood secondary buyers look for, though targets vary by buyer, by asset quality, and by credit cycle. And remember that's before fees and carry.
+
+Here's why this example matters to you. Run the downside. Suppose the freight cycle bites and EBITDA only reaches fifty-five million. At nine times, that's four hundred ninety-five million of enterprise value. Subtract sixty of net debt, and equity is four hundred thirty-five million. Divide by three hundred thirty, and the multiple of money is about one point three times, roughly seven percent a year. That's not a disaster, but it's well under what the buyers hoped for. And the rolling LPs, who stayed in at the three hundred million price, are living with that outcome.
+
+So the plan you hand buyers is not decoration. It's the product being sold. The price is the present value of your forecast, and people are committing hundreds of millions to it.
+
+Now, what does this mean for you as an operating executive?
+
+First, expect a real process. A CV is not a rubber stamp. The lead buyer will diligence the business as hard as any third party would. That means a quality of earnings, which we covered in lesson 53, a data room, customer concentration cuts, cohort analysis on branches, and management presentations. Your sponsor already knows the company well, but the new investors don't, and their advisers will ask the questions a strategic buyer would. If you did the preparation work from lesson 52, you're ahead. If you didn't, you'll do it under a deadline.
+
+Second, the KPIs have to hold up. Lesson 48 said buyers pay for numbers that tie to the general ledger and survive a recut. Here, the recut comes from people who will be your owners for the next four years. They'll look at gross profit retention, margin per load, branch cohort performance, and cash conversion. If your definitions drifted between the board deck and the lender package, now's when it shows.
+
+Third, the lenders. This is squarely your territory as General Counsel. Even though the sponsor is the same, the company is moving from one owner entity to another. Many credit agreements treat that as a change of control unless the buyer qualifies as a permitted holder or the lenders consent. So you need to read the change-of-control definition, the permitted holder language, and any consent requirements early. Often the deal comes with a refinancing or an amendment, which gives lenders leverage to reprice or tighten terms. Don't discover this after the price is agreed. The same goes for key customer contracts, carrier agreements, and any licenses or registrations with ownership-change notice rules.
+
+Fourth, management equity. Your incentive plan was built for the old fund's exit. In a CV, management usually is asked to roll a meaningful part of their proceeds into the new structure, and a new incentive pool is typically set at the new price. That means your existing equity might crystallize, and a new grant might reset your strike. Check whether the transaction triggers acceleration, how the 280G golden parachute rules apply, and what the tax treatment of any rollover is. Lesson 51 flagged those; here, the question is whether the sponsor and the buyers see you as continuing management on fresh terms. Get your own advisers, because as an executive you're a stakeholder, not just a messenger.
+
+Now, how do the others look at it?
+
+The sponsor sees a way to keep a winner and give LPs liquidity. But the sponsor also knows the conflict will be scrutinized, so it wants a clean process and a credible price. It will lean on you for consistent numbers.
+
+The board sees fiduciary questions. Directors who sit on the company board and also have roles with the old fund need to think about their duties. Good practice is clear documentation of who recused from what, and the company's counsel being careful about whom they actually represent.
+
+The lenders see a new owner structure and a business plan underwritten by new money. For them it can be positive, because fresh equity may come in, and a sponsor doubling down is a signal. But they'll check leverage, covenants, and whether the growth plan relies on more debt.
+
+Now three common mistakes.
+
+Mistake one: treating a CV as a friendly, informal deal. Because the sponsor is on both sides, some executives assume diligence will be light. The opposite is true. Because of the conflict, the process needs to be defensible, and the outside buyers have no loyalty to anyone. Prepare as if you were selling to a stranger.
+
+Mistake two: a hockey-stick plan. The temptation is to give the buyers a rosy plan because the sponsor wants a high price. But you're the one who has to deliver it for four years, and the incentive plan will be set against it. Build a base case you can actually hit, with downside cases, as we said in the turnaround lesson. A plan that's too aggressive makes the first missed quarter very expensive.
+
+Mistake three: ignoring the legal and people mechanics until the end. Change of control, lender consent, customer notices, equity plan terms, confidentiality, and employee communications all need a timeline. Leaks hurt. Branch managers and top sales reps who hear a rumor that "the company is being sold" will start taking recruiter calls. Decide who knows what, when, and keep a short insider list.
+
+Let's recap. A continuation vehicle lets a sponsor move a company out of an aging fund into a new vehicle it manages, with outside investors setting the price. Existing LPs can cash out or roll. The GP crystallizes carry and generally rolls a large part of it. The conflict is managed through competitive pricing, a lead investor, a fairness opinion, LPAC review, and disclosure. In our example, the old fund earned about three times its money, and new buyers underwrote around one point seven times over four years with no multiple expansion, which only works if the plan is delivered. For you, that means a full diligence process, KPIs that tie to the ledger, early work on credit agreement and contract consents, and clarity on management equity.
+
+Here's your question for today. If your sponsor called tomorrow and said they were considering a continuation vehicle, could you hand a new investor a four-year plan whose first-year numbers tie to your ledger? And which one assumption in that plan would you least want to defend in a room full of skeptical buyers?
+
+Next time, in lesson 55, we'll look at minority and growth equity structures, where a investor buys in without taking control.
+
+Key takeaways:
+- A continuation vehicle moves a company from an aging fund into a new GP-managed vehicle; outside investors set the price, existing LPs choose to sell or roll, and the conflict is managed through a competitive process, a fairness opinion, LPAC review, and disclosure.
+- The price is a bet on your plan: with flat multiples, buyers need real earnings growth to earn their return, so build a base case you can hit and run downside cases, because the first missed quarter will be expensive.
+- As COO and General Counsel, prepare as if selling to a stranger: tie KPIs to the ledger, review change-of-control, lender consent, customer contract, equity plan, and 280G terms early, and control communications to protect your people.
