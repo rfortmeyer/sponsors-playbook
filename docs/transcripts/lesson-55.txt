@@ -1,0 +1,81 @@
+The Sponsor's Playbook
+Lesson 55: Minority and growth equity structures
+
+Welcome to The Sponsor's Playbook. This is lesson 55: Minority and growth equity structures.
+
+Picture a Monday morning. Your sponsor's deal partner calls and says a growth investor wants to put fifty million dollars into the company. It's for new branches, a technology build, and maybe two regional brokerage acquisitions. The investor would own twenty-five percent, and the valuation is better than anyone expected.
+
+Then the term sheet arrives. It has an eight percent dividend, a redemption right in year five, and a consent right over the annual budget. The partner asks you one question: can we actually live with this?
+
+Today is about how to answer it.
+
+Start with definitions. A minority investment is any investment that buys less than control. Growth equity is the most common version. The investor puts money into a profitable, growing company, usually as new money going into the company, to fund expansion. Often the company adds little or no new debt. Some growth deals also include secondary shares, where existing holders sell some of their stake for liquidity. Your sponsor might use that as a partial exit.
+
+The key point is that the investor has no control. It can't fire the CEO by majority vote, and it can't force a sale by owning the company. So it protects itself with contract terms rather than votes. I think of those terms in three buckets: economics, control, and liquidity.
+
+Economics first. Growth investors usually buy convertible preferred stock, not plain common. Preferred has a liquidation preference, which is a claim on sale proceeds that sits ahead of common. The usual market-standard version is one times the money invested, non-participating. Non-participating means the investor chooses: take the preference back, or convert to common and share in the upside. It can't do both.
+
+The aggressive version is participating preferred. The investor takes its money back first, and then also shares in what's left as if it owned common. That is a double dip. Whether you see it depends on the credit cycle, the company's quality, and how badly the company needs the money. Strong, profitable companies can often push it away. Tougher markets bring it back.
+
+Preferred may also carry a dividend. It's often paid in kind, which means it accrues and adds to the preference rather than being paid in cash. That compounding quietly raises the investor's claim every year.
+
+Second bucket: control. Without votes, the investor negotiates protective provisions. These are consent rights, which are vetoes over a list of major actions. Typical items are issuing senior securities, taking on debt above a threshold, acquisitions above a size, selling the company, paying dividends, changing the budget, affiliate transactions with the sponsor, and hiring or firing the CEO. It usually also gets a board seat or an observer seat, and information rights.
+
+Third bucket: liquidity. This is the part people underestimate. The investor owns a minority stake in a private company and can't make it sell. So it asks for exit rights. Those can include a right to start a sale process after year five or six, registration rights if you go public, a redemption or put right where the company must buy back the shares, tag-along rights, and a right of first offer on the sponsor's shares. Remember lesson 51, on exit routes. The sponsor wants a clean drag-along, which lets it force everyone to sell in a sale. The growth investor will often want that drag to carry a condition, like a minimum return of one and a half times its money. That tension is where the real negotiation happens.
+
+One more mechanic: dilution. Preemptive rights let the investor buy its share of any new issuance. Anti-dilution protection adjusts its conversion price if you later sell shares at a lower price. Broad-based weighted average is the common, moderate version. A full ratchet resets the price to the new lower price entirely. That one is harsh and much less common.
+
+Now a worked example. I'll keep the numbers simple.
+
+Your company has an equity value of one hundred fifty million dollars before the investment. The investor puts in fifty million dollars of new money, so the post-money equity value is two hundred million. Fifty divided by two hundred is twenty-five percent. The investor owns twenty-five percent as-converted, which means as if its preferred were turned into common.
+
+Assume one times non-participating preferred, no dividend, to start.
+
+Scenario one: a few years later the company is sold and equity holders receive four hundred million dollars. The investor compares two options. Take its fifty million preference, or convert and take twenty-five percent of four hundred million, which is one hundred million. It converts. It earns two times its money, and everyone else shares the other three hundred million.
+
+Scenario two: the sale goes badly. Equity holders receive only one hundred twenty million. Twenty-five percent of that is thirty million, which is less than the fifty million preference. So the investor takes the preference. It gets its fifty million back, and common holders split the remaining seventy million. Notice the investor was protected while common took the loss.
+
+The breakpoint is simple. The investor is indifferent when twenty-five percent of the equity value equals fifty million, so at two hundred million. Below that, it takes the preference. Above, it converts. That is the entry price.
+
+Now change one term. Make it participating. In scenario one, at four hundred million, the investor takes fifty million off the top. Then it takes twenty-five percent of the remaining three hundred fifty million, which is eighty-seven and a half million. Total: one hundred thirty-seven and a half million, versus one hundred million before. Same valuation, same company, but thirty-seven and a half million dollars moved from common to the investor. That's why I say do not negotiate the headline valuation alone. A lower valuation with clean terms can be better than a higher one with participation.
+
+Now add an eight percent compounding dividend. Fifty million at eight percent for five years grows to about seventy-three and a half million. If the preference grows that much, the downside protection grows with it. And if there's a redemption right at year five, the company may owe nearly seventy-four million to buy the investor out. Remember that number when we get to the lenders.
+
+So what does this mean for you as COO and General Counsel?
+
+Start with the credit agreement, because lenders will look at this first. Your lenders will treat the new preferred as either equity or debt-like, depending on its terms. Most credit agreements allow preferred equity that is "qualified." Qualified usually means no mandatory cash dividends, and no redemption or put right before the debt matures, often with a cushion of about three months past maturity. Terms vary by lender and by deal size. If your preferred can force the company to pay out cash in year five, while the term loan runs to year six, you may have a restricted payment problem, a debt covenant problem, or both. The lender may also count the preferred in leverage. So before the term sheet is signed, read restricted payments, permitted investments, and the definitions of change of control and permitted holders. Is the growth investor a permitted holder? If its stake grows through dividend accretion or anti-dilution, does anything trip?
+
+Also check the new money against the lender's expectations. If the proceeds fund branch expansion, remember lesson 47. Start-up losses need to be defined, tracked by cohort, and tied to what the credit agreement permits as an addback. A new investor will want a use-of-proceeds plan, and lenders will want to see that it fits the covenants.
+
+Next, the sponsor. Your sponsor has its own constraints. A fund nearing the end of its life may like the partial liquidity of a secondary component. Remember lesson 54: a sponsor under time pressure has different incentives than one with years left. A newcomer's exit right in year five might collide with the sponsor's fund timeline. You may not set that, but you should understand it, because it will shape what the sponsor is willing to give.
+
+The board will care about governance. A new director appointed by the investor means new fiduciary dynamics and conflicts to manage. As General Counsel, you'll likely draft or review the shareholders' agreement, the charter changes, and the consent matrix. I'd push for one thing in particular: a consent matrix that is operational. That means a one-page list of what needs investor approval, at what dollar thresholds, with who approves and how fast. Vague consent rights turn into delay.
+
+For a brokerage, think about the actual rhythms. You open branches, hire reps by state, extend credit to shippers, and sometimes buy small books of business quickly. If the investor has a veto over any hire above a salary level, or any acquisition above a small threshold, or any capital spending outside the budget, and approvals take three weeks, you've damaged the business model. Propose thresholds tied to the approved budget, so anything inside the plan needs no consent. Offer a fast-track window, like five business days, with deemed consent if the investor doesn't respond.
+
+Information rights need care too. Investors want monthly financials and KPIs. From lesson 48, give them the same reconciled numbers that the sponsor, board, and lenders get. If the growth investor owns other logistics or freight-tech companies, treat it like a competitor-diligence issue from lesson 51: limit commercially sensitive information, such as customer-level margins and carrier rates, to a clean team or aggregated form. Make sure the agreement says what can be shared with the investor's own portfolio companies and advisors.
+
+Compliance matters as well. If the investor is a non-US fund, consider whether foreign-investment review applies. Also expect the investor's diligence to test classification, carrier selection, and cyber exposure, as in lesson 49. Better that your self-diligence finds it first, under privilege.
+
+Finally, consider the exit. Today's minority terms become tomorrow's closing conditions. A buyer in a few years will read the shareholders' agreement. Consents, drag mechanics, preferences, and any lingering redemption right all affect who gets what and how fast a deal can close. That's the lesson 52 point again: clean mechanics early.
+
+Now, three common mistakes.
+
+First, anchoring on valuation and ignoring terms. Participation, compounding dividends, ratchets, and minimum return rights can shift more value than a few turns of multiple. Always model the waterfall at several exit values: a good case, a flat case, and a bad one. That way you can see which holders get what. A deal that looks fine at two times may look very different when growth is slow.
+
+Second, drafting vetoes that freeze operations. Investors reasonably want protection, but a broad list of consent rights with low thresholds creates friction every week. Tie thresholds to the budget, define terms like "ordinary course" in writing, and set response deadlines. Then test the matrix against the last twelve months of actual decisions. How many would have needed approval?
+
+Third, missing the interaction with debt documents. Teams negotiate the equity terms and the credit agreement separately, and then discover they conflict. A redemption date inside the loan's life, a cash dividend that isn't permitted, or a change of control definition that the new investor's rights could trigger can all be expensive. Get lender counsel and equity counsel in the same conversation early, and ask the lenders for any consent or amendment before signing, not after.
+
+Let me recap.
+
+Minority and growth equity gives an investor a stake without control, so the protection lives in the terms. Think economics, control, and liquidity. Economics means preferred, preferences, participation, and dividends. Control means consent rights and board seats. Liquidity means exit rights, redemption, and drag conditions. The headline valuation tells you only part of the story, and the waterfall tells you the rest. In our example, the same twenty-five percent stake paid one hundred million at a four hundred million exit as non-participating, and one hundred thirty-seven and a half million if participating. And for you, the work is making sure the terms fit the credit agreement, the operating model, and the eventual exit, with one reconciled set of numbers shared across sponsor, board, lenders, and the new investor.
+
+Here's your question for today. If your company took on a growth investor next quarter, which single approval right would slow you down the most, and how would you write it so it protects the investor without freezing the next branch you want to open?
+
+Next time, in lesson 56, we'll look at holdco and opco structures and the tax considerations behind them.
+
+Key takeaways:
+- A growth investor protects a minority stake through terms rather than votes: economics (preference, participation, dividends), control (consent rights, board seats), and liquidity (redemption, drag conditions, exit rights), so model the waterfall at several exit values before focusing on the headline valuation.
+- Redemption rights, cash dividends, and change-of-control definitions must fit the credit agreement; preferred that can force cash out before the debt matures can be treated as debt-like or restricted, so involve lender counsel before signing.
+- Draft consent rights that work operationally: thresholds tied to the approved budget, defined ordinary-course terms, fast response deadlines, and clean-team limits on sensitive information, so the investor is protected without slowing branch growth.
