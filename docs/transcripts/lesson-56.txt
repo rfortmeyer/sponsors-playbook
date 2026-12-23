@@ -1,0 +1,75 @@
+The Sponsor's Playbook
+Lesson 56: Holdco and opco structures, and the tax considerations
+
+Welcome to The Sponsor's Playbook. This is lesson 56: Holdco and opco structures, and the tax considerations.
+
+Picture this. You're three weeks from signing a sale of your company. Late on a Tuesday, the buyer's tax advisor sends a one-line email: "Please confirm that the S corporation election for the operating company was valid from the date it was made."
+
+Nobody on your side has looked at that election in years. The founder's old accountant filed it. And the price the buyer agreed to assumed a tax election that treats the deal as an asset purchase, which gives the buyer a big new tax deduction. If the election was defective, that deduction disappears. The buyer will want the price reduced by some portion of its value, and that portion can run to eight figures.
+
+That's today's topic. The boxes on the org chart aren't decoration. They decide who owns what, who gets paid first, and how much tax everyone pays. And as General Counsel and COO, you'll be asked to defend them.
+
+Let's start with the vocabulary. A typical sponsor-backed structure has layers. At the top are the fund and its co-investors. Below them sits a holding company, usually called Holdco or Topco, which owns the equity of the business. Often there's a second layer, an intermediate holding company, which lenders usually call Holdings. Below that is the borrower, which is usually the main operating company, the opco. Under the opco are its subsidiaries, which might include the entity that holds your broker authority, your employer entity, and perhaps a subsidiary for new branches.
+
+Why all the layers? Three reasons. Liability, credit, and tax.
+
+Liability first. Each entity is a separate legal person. Claims against the operating company generally stop at the operating company. Claims against a holdco generally don't reach the assets underneath, except through its ownership of the equity. That separation only holds if you respect it, with intercompany agreements, adequate capital, and separate records. Courts pierce the veil when entities are treated as one pocket.
+
+Credit second. Lenders lend to the opco, and Holdings typically guarantees the loan and pledges the opco's equity. In return, Holdings is restricted by what's called a passive holding company covenant. It can own equity, but it can't run a business, take on other debt, or hold significant assets. That keeps the collateral package clean. Debt at the opco level also sits ahead of anything at the holdco level. So if the sponsor wants to put a holdco note or preferred equity above the opco, that's structurally junior to the senior loan. You saw in lesson 55 why preferred with redemption rights has to fit the credit agreement. This is the same idea seen from the structure side.
+
+Tax third, and this is where most of the money is.
+
+The first tax question is the entity type of the opco. Is it a C corporation, or a pass-through such as an LLC taxed as a partnership? A C corporation pays entity-level tax at the federal rate of 21 percent, plus state tax. A pass-through generally doesn't pay entity-level federal tax. Income flows to the owners, who pay tax on it. That means the company has to distribute cash for owners' taxes, usually called tax distributions. Those distributions are a leakage point lenders watch closely, and the credit agreement has to permit them explicitly.
+
+The second question is how the sponsor's investors are taxed. Tax-exempt investors, such as pension funds, and foreign investors often don't want to hold a pass-through directly. Income from a leveraged operating business can create unrelated business taxable income for the exempt investors, and effectively connected income for the foreign ones. So the fund will often invest through a corporate blocker, which is a corporation placed in the chain that absorbs that income. You don't need to design that. But when you see a corporation in the chain that looks pointless, that's often why.
+
+The third question is the one that matters most at exit and entry: basis step-up. When a buyer purchases stock of a C corporation, the company's tax basis in its assets doesn't change. When a buyer purchases assets, or something treated as assets, the basis resets to the purchase price. Most of the excess is goodwill, and acquired goodwill is generally amortized for tax over fifteen years. For a pass-through, buying the LLC interests is generally treated as buying the assets. For an S corporation, the parties can make an election, typically a 338(h)(10) election, to treat a stock sale as an asset sale for tax. For a plain C corporation, you usually can't get that benefit without a corporate-level tax that makes it uneconomic.
+
+Fourth is interest. Debt sits at the opco level because that's where the earnings are. But in the US, the deduction for business interest is generally capped at 30 percent of adjusted taxable income. For some recent years that measure was closer to EBIT than EBITDA, which hurt leveraged companies. Recent legislation restored the EBITDA-based version for years beginning in 2025. Rules like this change, so have your tax advisors confirm the current treatment. The point is that a highly leveraged structure can generate more interest than it can deduct currently, and the excess carries forward.
+
+Now a worked example, because the step-up is the most valuable thing to understand.
+
+Say your brokerage is an LLC owned by the founder and a few others, taxed as a partnership. The sponsor buys it for 240 million dollars. The company's tax basis in its assets is small, say 20 million, because a brokerage doesn't own much. It's receivables, some equipment, and software. So the step-up is about 220 million dollars, nearly all goodwill.
+
+Fifteen-year amortization means about 14.7 million dollars of extra deduction each year. At a combined federal and state rate of around 25 percent, that's roughly 3.7 million dollars a year in lower cash taxes. Over fifteen years, that's about 55 million dollars, undiscounted. Discounted at 10 percent, it's about 28 million dollars today.
+
+Notice what that means. The step-up is worth around 12 percent of the purchase price. That's real money, and it exists only because of how the deal is structured. This assumes the company has enough taxable income to use the deductions, which a profitable brokerage generally does. Interest limits can slow that down, and that's where the two rules interact.
+
+Now the negotiation. The buyer values the step-up and may bake it into its bid. The seller may argue it should share in that value. Sellers of pass-throughs often face little extra tax from an asset treatment, because most of the gain is capital gain. Brokerages have few fixed assets, so there's little depreciation to recapture as ordinary income. But some items, such as unrealized receivables for cash-basis taxpayers, can be taxed as ordinary income, and state taxes may differ. So the usual outcome is a negotiated split, or a gross-up to cover the seller's incremental tax.
+
+And if the founder is rolling equity, which is next lesson's topic, the rollover is usually structured as a tax-deferred contribution into the holdco partnership. The buyer still gets a step-up on the portion it buys, but not on the portion rolled. So the structure shapes how much step-up is available.
+
+That also explains the opening scenario. If the S election was invalid, the 338(h)(10) election fails, there's no step-up, and the buyer loses that 28 million dollars of value. There are IRS procedures for fixing late or defective elections. But fixing it under deadline pressure is exactly what lesson 52 told you to avoid. Check these things eighteen months out, not three weeks out.
+
+So what does this mean for you as COO and General Counsel?
+
+First, own the entity map. Keep a current chart showing every entity, its tax classification, its owners, its licenses, and its employees. Include the date and the document behind each tax election. When a buyer's counsel asks, you want to hand over the answer, not go searching.
+
+Second, remember that your operating assets are tied to specific legal entities. In freight brokerage, your FMCSA broker authority and your surety bond or trust fund are tied to a particular entity. Your shipper contracts may restrict assignment. Your carrier agreements, insurance policies, and state registrations all name the contracting party. If a tax advisor proposes moving the business into a new entity to get a better structure, check every one of those before you agree. A structure that saves tax but interrupts your authority or triggers consent rights is a bad trade.
+
+Third, think about where the new-branch business sits. Some companies put a start-up unit in its own subsidiary to ring-fence liability and make its losses visible. That can be sensible. But it's usually still inside the credit group, so the lenders get guarantees and liens from it, and for a consolidated corporate group the losses offset other income for tax. If someone proposes an unrestricted subsidiary, which lies outside the credit agreement's covenants, that's a lender-negotiation issue, and the credit agreement will limit how much can be invested there.
+
+Fourth, understand what each stakeholder is looking for. The sponsor cares about after-tax proceeds at exit, whether the structure allows a step-up, and whether it supports management incentives. The board approves entity changes, tax elections, and distributions, so it needs a clear summary, not a diagram with no explanation. Lenders care that the guarantor and collateral structure stays intact, that tax distributions stay within permitted baskets, and that the borrowing entity isn't leaking value upward.
+
+Fifth, management equity. If the holdco is a partnership for tax purposes, it can issue profits interests. These give you a share of future growth, with a participation threshold set at the current value. The key tax feature is that they're generally not taxed at grant if the right procedures are followed, and later gains are generally capital gains. If the holdco is a corporation, you'd typically use stock options or restricted stock, which have different tax rules, including 409A valuation requirements for options. Either way, the entity type decides which tools you have, and you should know which before you promise anyone anything. For employees, a protective 83(b) election on restricted stock or profits interests is usually time-sensitive, so build that into the grant process.
+
+Now the mistakes.
+
+Mistake one: treating the structure as a tax problem only. Tax advisors will optimize tax. They won't automatically check your broker authority, your customer assignment clauses, or your credit agreement's restricted payments covenant. A tax-efficient reorganization that breaks a contract or requires a lender consent isn't efficient. Make legal review a required step before any restructuring.
+
+Mistake two: assuming the tax benefit in the bid is the tax benefit you'll get. Step-up value, interest deductibility, and rollover treatment all depend on facts: valid elections, correct entity classification, enough taxable income, and the actual deal terms. If the model assumes 28 million dollars of tax value, someone should be able to point to the document that supports it. As lesson 53 showed, a quality of earnings review and a tax diligence review will test these things. Unresolved tax items often become debt-like items or specific indemnities, and those come out of equity proceeds.
+
+Mistake three: sloppy intercompany behavior. Management fees, shared services, intercompany loans, and cash sweeps between entities should be documented and priced consistently. If your entities act as one pocket, you weaken liability separation and invite state tax questions. Loose intercompany records also make your financial statements harder to reconcile, which hurts credibility with lenders, as lesson 50 emphasized.
+
+Let's recap.
+
+Holdco and opco layers do three jobs: they separate liability, they organize collateral and guarantees for lenders, and they shape taxes. The biggest tax levers are the opco's entity type, blockers for certain investors, interest deductibility limits, and basis step-up. In our example, a 220 million dollar step-up was worth roughly 28 million dollars in present value, which is why buyers care so much about whether the structure delivers it. Your job is to keep the entity map, elections, licenses, and contracts documented. Test any restructuring against both your operations and your credit agreement. And make sure every tax assumption in a deal can be backed by a document.
+
+Here's your question for today. If a buyer's tax advisor emailed you tomorrow asking for the classification history and election documents for every entity in your group, how many of those documents could you produce within a day, and who would you call first for the rest?
+
+Next time, in lesson 57, we'll look at rollover equity and the second bite of the apple.
+
+Key takeaways:
+- Holdco and opco layers serve three purposes, liability separation, a clean guarantee and collateral package for lenders, and tax efficiency, and each only works if entities are documented and treated as separate in practice.
+- A basis step-up can be worth around 10 to 15 percent of price, for example about 28 million dollars on a 240 million dollar deal, so valid tax elections and entity classification history are value items, not paperwork.
+- Before any restructuring, check broker authority, contract assignment terms, tax distribution and restricted payment limits, and management equity mechanics, and keep one documented entity map that the sponsor, board, and lenders can rely on.

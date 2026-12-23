@@ -879,6 +879,22 @@
         "Draft consent rights that work operationally: thresholds tied to the approved budget, defined ordinary-course terms, fast response deadlines, and clean-team limits on sensitive information, so the investor is protected without slowing branch growth."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 55,
+      "title": "Holdco and opco structures, and the tax considerations",
+      "file": "lesson-56.mp3",
+      "bytes": 6229097,
+      "duration": "0:12:59",
+      "pub_date": "Wed, 23 Dec 2026 16:26:10 +0000",
+      "generated": "20261223162610",
+      "words": 2106,
+      "takeaways": [
+        "Holdco and opco layers serve three purposes, liability separation, a clean guarantee and collateral package for lenders, and tax efficiency, and each only works if entities are documented and treated as separate in practice.",
+        "A basis step-up can be worth around 10 to 15 percent of price, for example about 28 million dollars on a 240 million dollar deal, so valid tax elections and entity classification history are value items, not paperwork.",
+        "Before any restructuring, check broker authority, contract assignment terms, tax distribution and restricted payment limits, and management equity mechanics, and keep one documented entity map that the sponsor, board, and lenders can rely on."
+      ],
+      "tts": "openai:default"
     }
   ]
 }
