@@ -895,6 +895,22 @@
         "Before any restructuring, check broker authority, contract assignment terms, tax distribution and restricted payment limits, and management equity mechanics, and keep one documented entity map that the sponsor, board, and lenders can rely on."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 56,
+      "title": "Rollover equity and the second bite of the apple",
+      "file": "lesson-57.mp3",
+      "bytes": 5728591,
+      "duration": "0:11:56",
+      "pub_date": "Thu, 24 Dec 2026 16:15:59 +0000",
+      "generated": "20261224161559",
+      "words": 2083,
+      "takeaways": [
+        "Rollover equity swaps part of your cash proceeds for a stake in the buyer's new structure, so your value depends on the security you hold, the price you roll at, and the waterfall, not just your percentage.",
+        "The second bite is a bet on the next plan: with flat multiples, returns depend on earnings growth and debt paydown, and rolled equity is illiquid, often junior to the sponsor's preferred, and may carry tax and tax-distribution issues.",
+        "As COO and General Counsel, disclose your rollover discussions to the board, use separate personal counsel, and review vesting, governance, liquidity, and credit agreement limits before agreeing."
+      ],
+      "tts": "openai:default"
     }
   ]
 }

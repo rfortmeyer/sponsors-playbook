@@ -1,0 +1,69 @@
+The Sponsor's Playbook
+Lesson 57: Rollover equity and the second bite of the apple
+
+Welcome to The Sponsor's Playbook. This is lesson 57: Rollover equity and the second bite of the apple.
+
+Picture this. It's a Friday afternoon, and your sponsor has been running a sale process for your brokerage for three months. The final bid arrives. The headline number is strong. Then, on page nine, there is a sentence you've been half expecting: "Senior management and the founder will reinvest fifty percent of their after-tax proceeds into the new holding company."
+
+Suddenly this is not only a company sale. It is your personal decision. You are being asked to sell and buy in the same transaction, from both sides of the table, while also being the person who runs legal and operations. Today is about that moment.
+
+Let's start with the concept. Rollover equity means that some of the existing owners, usually founders and management, do not cash out entirely. They exchange part of their old equity for equity in the buyer's new acquisition structure. Instead of receiving all cash and then writing a check to the new owner, they roll the value of part of their stake into the new deal.
+
+Why does anyone ask for this? There are three reasons. First, alignment. A buyer paying a large price for a business that depends on its people wants those people to keep winning after closing. Second, it reduces the cash equity the buyer has to raise, which matters when debt markets are tight. Third, it signals confidence. If management won't reinvest, a buyer starts asking why.
+
+For the seller, the pitch is the second bite of the apple. You get liquidity on the first bite, and you keep a stake in the next phase of growth. When the new owner sells in four or five years, your rolled stake gets sold too. If the plan works, that second bite can be worth more than the first.
+
+But the second bite carries risk. The first bite was cash. The second is illiquid, minority, and controlled by someone else's timeline.
+
+Now the mechanics, because this is where advanced details matter. Typical rollover sizes vary a lot. In a founder-owned company selling to a sponsor for the first time, rollover can be a large share of the founder's proceeds, often somewhere between twenty and fifty percent, and it commonly ends up as a meaningful minority of the new equity. In a sponsor-to-sponsor sale, management's rollover is usually smaller and tied to what each executive actually holds. Deal size, sector, and the state of the credit market all move these numbers. Don't treat any one figure as the standard.
+
+Tax is often a major reason rollovers are structured the way they are. In many deals, the rolled portion can be exchanged in a way that defers tax until the later sale. You pay tax now on the cash you take, and later on the rolled stake. The deferral depends on structure. Often the buyer uses a partnership or LLC holding company for the rollover, or, for an S corporation target, a pre-closing reorganization. Corporate structures can work too, but they bring control tests and other technical requirements. Your tax advisers decide this. Your job is to know that the structure is a negotiated term, not a footnote.
+
+And this connects to Lesson 56. Remember the basis step-up, worth maybe ten to fifteen percent of price. In many rollover structures, the buyer gets the step-up mainly on the portion it actually buys for cash. The rolled portion often carries over the old tax basis. So a larger rollover can shrink the tax benefit the buyer is modeling, and that changes the price conversation. Sometimes sponsors will push for a smaller rollover for that reason. Sometimes they accept it and price around it. Either way, it's a real trade-off, not an accident.
+
+Next is the security you roll into. This is the part people overlook. The sponsor often invests through a mix of preferred equity and common equity. Management, by contrast, frequently rolls into common only. Sometimes you roll into the same strip as the sponsor, the same mix of securities at the same price, which is the cleanest outcome. But often the sponsor holds preferred with a preference, and you hold common behind it. From Lesson 55, you know what that means. Your payout depends on the waterfall, and in a bad outcome, common gets squeezed first. So the question is never just "what percent do I own?" It's "what do I receive at different exit values?"
+
+Let's do a worked example, kept simple.
+
+Your brokerage is sold at an enterprise value of three hundred million dollars. After paying off the old debt, the equity value is one hundred eighty million. The founder and management together own twenty percent of that equity, so thirty-six million dollars is theirs. The buyer asks them to roll half of it. That means eighteen million in cash comes out, and eighteen million is rolled.
+
+Now look at the new structure. The buyer finances the three hundred million with one hundred fifty million of new debt and one hundred fifty million of new equity. Your eighteen million rollover is twelve percent of that new equity. The sponsor funds the other one hundred thirty-two million. To keep it simple, ignore fees and the new management incentive pool, though in real life that pool will dilute you, so ask about it.
+
+Now fast-forward five years, and test two outcomes.
+
+In the good case, the business grows. Enterprise value reaches four hundred fifty million, and debt has been paid down to one hundred twenty million. Equity is worth three hundred thirty million. Your twelve percent is about thirty-nine point six million dollars. That's roughly two point two times the eighteen million you rolled. The second bite was a good one.
+
+In the flat case, the multiple doesn't improve, and the business is worth three hundred million again. Debt has been paid down to a hundred ten million, so equity is one hundred ninety million. Twelve percent is about twenty-two point eight million. That's around one point three times your money over five years. It's fine, but it's not a windfall, and it's before any preference that might sit ahead of you. If the sponsor holds preferred with a return hurdle, your share could be lower than twelve percent of the total.
+
+The lesson in those numbers is that debt paydown and earnings growth do the work. This echoes Lesson 54. With flat multiples, you need real earnings growth to earn a return. A rollover is a bet on the next plan, so before you commit, ask whether you believe that plan's base case.
+
+There's a second point hidden in the example. You are rolling at the buyer's headline valuation. If that valuation relies on adjusted EBITDA with aggressive addbacks, you are buying back in at that price. Lessons 52 and 53 taught you to document and defend addbacks. Here the same discipline protects you personally. An inflated number helps you on the cash side, but it hurts you on the rolled side.
+
+Now, what does this mean for you as COO and General Counsel?
+
+Start with the conflict. You are advising the company and the board, and you are also negotiating your own economics with a bidder. That is a real conflict. The clean way to handle it is straightforward. Tell the board, and especially the sponsor, before you discuss rollover or employment terms with any bidder. Get permission on timing and process. Hire your own counsel for the personal terms, because company counsel represents the company, not you. And have someone else on the legal side run the sell-side process for anything touching management economics. A bidder who sees management quietly favoring them can create problems for everyone, including claims by the sponsor's own investors that the process was tainted.
+
+Next, how each party looks at your rollover. The sponsor selling to the new buyer wants management to stay and the deal to close. But the sponsor also wants the best price, so it will watch whether your rollover talks distract from the auction. The new buyer sees rollover as alignment and as less equity to raise. The board wants a clean, documented process and a clear record that management conflicts were managed. Lenders, on the other side, usually like rollover. It counts as real equity beneath their loan, and it shows management is invested. But they'll check that the rollover is truly common-style equity, with no redemption right or mandatory cash payment that behaves like debt. That's the same point from Lesson 55: anything that can force cash out before the debt matures raises lender questions.
+
+Then the terms you should read closely. There are about six. One, security and ranking. Are you in the same strip as the sponsor, or only in common behind a preferred? Two, vesting and forfeiture. Rolled equity is generally treated as already earned, since it came from stock you already owned. But some buyers try to attach forfeiture, repurchase at a discount, or clawbacks if you leave. Push back on anything that lets them take back value you already own. Repurchase rights on departure for bad conduct are common. Repurchase at a low price after a no-fault exit is a negotiation point. Three, governance. Do you get tag-along rights, so you can sell alongside the sponsor? Drag-along limits? Preemptive rights, so you can keep your percentage in a future raise? Information rights, even basic ones? Four, liquidity. Expect no put right. You are locked in until the sponsor sells, apart from limited exceptions like death or disability. Five, tax distributions. If the holding company is a partnership, you may be allocated taxable income without receiving cash. Make sure it distributes enough to cover your taxes, and check that your credit agreement permits those distributions. Lesson 56 covered that restriction. Six, related party matters. Look at management fees, expense reimbursements, add-on deals, and affiliate transactions that could move value away from the common holders.
+
+There's a practical side too. In a freight brokerage, the new owner may want your branch-growth startup funded aggressively, or may want it cut to protect earnings. That strategy affects your rolled equity. So understand the plan you're signing up for, especially the capital that will go into new branches and the earnings definitions that will measure success.
+
+Now, common mistakes.
+
+The first is focusing on headline valuation and ignoring the waterfall. Two offers with the same price per share can give you very different outcomes if one puts you behind a large preferred. Model the payoff at several exit values, as we did, before you compare bids.
+
+The second is handling your own rollover without separating roles. If you negotiate personal terms while directing the company's legal process, you create risk for yourself, for the sponsor, and for the deal. Disclose, get your own counsel, and keep a clean record.
+
+The third is treating rollover as free money or as a pure tax win. Deferral is not elimination. You still owe tax later, possibly on a stake you can't sell. Don't roll so much that your net worth rides on one illiquid investment, and make sure you will have cash to pay any tax on allocated income. Have your own tax adviser model both the cash you receive and the tax you could owe in each scenario.
+
+Let's recap. Rollover equity lets sellers take some cash now and keep a stake in the buyer's new structure. It aligns incentives, reduces the buyer's equity check, and can defer tax, but it is illiquid and often junior to the sponsor's preferred. The value depends on the security you hold, the price you roll at, debt paydown, and real earnings growth. As COO and General Counsel, manage your conflict openly, bring your own counsel, and read the vesting, governance, liquidity, and tax distribution terms as carefully as you'd read any customer contract. Lenders, the board, and the sponsor will all look at the same thing: whether management has real skin in the game and whether the process was clean.
+
+Here is your question for today. If you had to roll half of your proceeds into the next owner's deal, what would you need to see in the plan, the security, and the governance to believe the second bite is better than simply taking the cash?
+
+Next time, in Lesson 58, we look at carve-outs and transition services agreements, and what happens when you separate a business from its parent.
+
+Key takeaways:
+- Rollover equity swaps part of your cash proceeds for a stake in the buyer's new structure, so your value depends on the security you hold, the price you roll at, and the waterfall, not just your percentage.
+- The second bite is a bet on the next plan: with flat multiples, returns depend on earnings growth and debt paydown, and rolled equity is illiquid, often junior to the sponsor's preferred, and may carry tax and tax-distribution issues.
+- As COO and General Counsel, disclose your rollover discussions to the board, use separate personal counsel, and review vesting, governance, liquidity, and credit agreement limits before agreeing.
