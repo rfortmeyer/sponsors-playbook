@@ -911,6 +911,22 @@
         "As COO and General Counsel, disclose your rollover discussions to the board, use separate personal counsel, and review vesting, governance, liquidity, and credit agreement limits before agreeing."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 57,
+      "title": "Carve-outs and transition services agreements",
+      "file": "lesson-58.mp3",
+      "bytes": 6052509,
+      "duration": "0:12:37",
+      "pub_date": "Fri, 25 Dec 2026 16:22:19 +0000",
+      "generated": "20261225162219",
+      "words": 2091,
+      "takeaways": [
+        "A carve-out buys a perimeter, not a standalone company: allocated parent costs are not standalone costs, and because the multiple magnifies every recurring dollar, a one and a half million dollar cost gap at eight times is a twelve million dollar price issue.",
+        "A TSA is a priced, time-limited bridge: draft it around functions and service levels, include extension, partial termination, data and migration help, and clean-team rules, and treat the end date as a deadline by starting migration on day one.",
+        "Model separation costs, dual-running, and TSA fees in the thirteen-week cash flow and against credit agreement addback caps, and move broker authority, insurance, customer consents, and carrier payment mechanics onto the day-one list."
+      ],
+      "tts": "openai:default"
     }
   ]
 }

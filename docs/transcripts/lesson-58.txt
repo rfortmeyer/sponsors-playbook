@@ -1,0 +1,69 @@
+The Sponsor's Playbook
+Lesson 58: Carve-outs and transition services agreements
+
+Welcome to The Sponsor's Playbook. This is lesson 58: Carve-outs and transition services agreements.
+
+Picture day one after closing. Your sponsor has just bought the brokerage division of a big asset-based trucking company. Two hundred people come to work Monday morning. The load board works and the phones work. Then, at two in the afternoon, someone in finance notices that carrier payments didn't go out. The payment file runs through the seller's treasury system, and nobody wrote that down anywhere. By Wednesday, carriers are calling. By Friday, a major shipper asks which legal entity is actually moving its freight, because its routing guide still lists the seller's operating authority.
+
+That is a carve-out. Today we'll cover how to price one, how to survive one, and how the transition services agreement keeps the lights on.
+
+A carve-out is the purchase of a business that isn't a standalone company. It's a division, a product line, or a branch network inside a larger corporation. It shares systems, people, contracts, insurance, bank accounts, and legal entities with its parent. In a normal acquisition you buy a company that already works on its own. In a carve-out you buy a perimeter, and then you have to build the company inside it.
+
+That raises four problems.
+
+The first is the perimeter. What exactly is in the deal? Which employees, contracts, customer relationships, technology, and licenses transfer? Shared items cause the trouble. A shipper contract might cover both the brokerage and the parent's asset-based trucking. A software license might cover the whole enterprise. Purchase agreements handle this with shared-contract clauses, which split or replicate the contract, and with wrong-pockets clauses. A wrong-pockets clause says that if an asset or a payment lands with the wrong party after closing, it gets passed to the right one.
+
+The second is the financials. A carve-out has no audited standalone statements, because the business never stood alone. The numbers are carved out of the parent's books, and that means allocations. The parent charges the division a share of finance, HR, IT, legal, and insurance. Those allocations are usually formulas, not real costs. They can be too low or too high, and you won't know which until you build the standalone cost base yourself. Stranded costs are the other side of this. They're the overhead the seller is left with after the business leaves. That's the seller's problem, but it shapes how hard the seller pushes on price and on the transition agreement.
+
+The third is dis-synergies. Inside the parent, the division got scale benefits. It had the parent's insurance rates, its cloud contracts, and its credit. Standing alone, it may pay more for all of them. In freight brokerage, the big one is credit and authority. The brokerage operates under a federal broker authority and a financial security requirement, currently seventy-five thousand dollars through a surety bond or trust. If the division sits inside the seller's legal entity, the buyer's new entity needs its own authority. That takes time, and shippers and carriers have to re-vet you. Remember lesson 56: authority belongs to a legal entity, so the entity map matters on day one.
+
+The fourth is the transition services agreement, the TSA. This is the bridge. For a defined period after closing, the seller keeps providing services the business depends on, such as IT systems, payroll, accounting, benefits administration, treasury, and sometimes insurance or facilities. The buyer pays a fee. Usually that's cost, or cost plus a modest markup. The markup varies by deal and by how badly the seller wants out. A few percent to ten percent is common, and higher for extensions. Sometimes there's also a reverse TSA, where the buyer provides services back to the seller. For example, the parent's trucks might still need overflow freight from the brokerage, so you'd need a commercial agreement for that.
+
+Now, the negotiation dynamics. The seller wants a short TSA, at full cost, with a low liability cap and no promise of quality. The seller is selling a business and has no long-term interest in helping its former division. The buyer wants the opposite. Services should be delivered at the same level and manner as in the prior twelve months, with the right to extend, to terminate individual services early, and to get data and migration help. The usual compromise is liability capped at fees paid, with some carve-outs for data breaches and willful misconduct, and an extension right at a higher price.
+
+Here's a trap that applies to our industry. If the seller is a competitor, which a trucking parent often is, then the seller's IT team may be running the system that holds your customer lists, your carrier rates, and your margins by lane. That needs clean-team rules, access controls, and use restrictions in the TSA. Lesson 51 covered clean teams in an exit. This is the same discipline in reverse.
+
+Let's put numbers on it. Say the sponsor is paying eight times EBITDA for the division. The seller's carve-out financials show twenty million dollars of EBITDA. A quick glance says the price is a hundred and sixty million.
+
+Step one is to look at what's inside that twenty million. The division was charged two million dollars a year by the parent for shared finance, HR, IT, and insurance. But the buyer's team builds a standalone budget and finds those services will cost three and a half million. So standalone EBITDA is eighteen and a half million, not twenty.
+
+Step two is to see what that does to price. At eight times, eighteen and a half million is a hundred and forty-eight million dollars. The gap is twelve million dollars of value. That's one and a half million of recurring cost, multiplied by eight. The buyer should argue about it before signing. The seller will say the buyer can run lean, and the buyer will say the number has to reflect a real company. It's the same principle as lesson 53. A small error in earnings gets multiplied by the deal multiple.
+
+Step three is the one-time cost to separate. Say the buyer estimates six million dollars. That covers a new transportation management system instance, finance and payroll systems, a new insurance program, rebranding, carrier and customer re-papering, and a few hires. None of this is in EBITDA. It's cash, and it has to be funded at closing through the sources and uses, or through a delayed-draw term loan or the revolver.
+
+Step four is the TSA itself. Suppose the seller charges two hundred and fifty thousand dollars a month for a twelve-month term, so three million dollars in total. During that period, you're paying the seller and also paying for the new systems you're building. That's dual running, and it's a real cash drain.
+
+Step five is the slip. Migrations almost always run late. Say the finance system moves on time, but the transportation management system takes four extra months. The seller allows a four-month extension, but at a ten percent premium on the affected services. If those services are half the fee, that's another sixty or seventy thousand dollars a month, plus the delay in the savings. Meanwhile, if the whole separation overruns by twenty percent, that's another one point two million dollars. A realistic downside is not six million, it's closer to eight or nine.
+
+Step six is the lender view. Suppose the debt is five times standalone EBITDA, about ninety-two and a half million. The lender underwrote the deal on pro forma adjusted EBITDA. Most credit agreements let you add back one-time separation costs, but many cap them, either by dollar amount or as a percentage of EBITDA, and that varies with the deal and the credit market. If the cap is fifteen percent, that's about two point eight million dollars. Anything above the cap reduces covenant EBITDA while you're already stretched. So a six million dollar separation program can reduce your covenant cushion in the very quarters when you can least afford it.
+
+What does this mean for you as COO and General Counsel?
+
+First, you will probably own the details. The deal team negotiates the headline. You discover what the headline left out. The best preparation is a function-by-function map of how the business actually runs. For every function, ask who does it today, which system it runs on, which contract or license covers it, and who in the parent knows how it really works. Then write the TSA around functions and outcomes. Don't just list systems. Say "pay carriers weekly on the agreed terms," not "access to the treasury module." Hidden services are where the pain is. In freight, think about the bank accounts for carrier payments, quick-pay arrangements, insurance certificates, phone numbers, email domains, EDI connections, and the tax registrations.
+
+Second, get the legal entity and authority path moving before closing. Broker authority, the surety bond, process agents, insurance, and customer and carrier assignments all have lead times. Check the anti-assignment language in the top shipper contracts. Some of those customers will use consent as a chance to renegotiate rates. Brief the sales team on messaging, because customers and carriers will call.
+
+Third, think about how each group sees this. The sponsor wants a separation plan with named owners, milestones, and a budget with contingency. They'll want a separation office, weekly reporting, and early warning on timeline slips. The board will focus on whether the plan protects the customer base and the equity story. Your lenders will ask whether the TSA costs, one-time costs, and addbacks fit within the credit agreement, and whether you have enough liquidity during the dual-running period. Lesson 50's thirteen-week cash flow is the right tool here. Put TSA fees, migration spending, and carrier payments in it from week one, and never stretch carrier payments to cover separation costs.
+
+Fourth, plan your own people. Employee transfer mechanics matter: benefit plans, retirement plan transfers, accrued vacation, commission plans, restrictive covenants with the parent, and who actually gets offers. In a brokerage, your assets walk out the door at night. Retention agreements for key sales leaders and operations managers are part of the deal, not an afterthought.
+
+Fifth, if you're ever on the other side, selling a unit, say a branch business that has outgrown the company, you become the TSA provider. Price it to recover real costs, limit your liability, keep your own staff from being buried in service requests, and define an end date. Lesson 52's preparation logic applies here. A seller who has separated the unit's data, contracts, and financials beforehand sells faster and cleaner.
+
+Now the common mistakes.
+
+Mistake one is trusting the carve-out P&L. Allocations are not standalone costs. Build your own cost base, and tie it to the ledger. Reconcile it with the quality of earnings work, and make sure the number the lender sees is the number the sponsor and the board see.
+
+Mistake two is a thin TSA. Teams negotiate the big systems and forget the connective tissue, like data extracts, access for migration teams, knowledge transfer, service levels, and change control. Another version is a TSA with a fixed end date and no extension right. If the separation slips, you either pay a penalty or lose a service.
+
+Mistake three is treating the TSA as a safety net instead of a deadline. Every month under the TSA costs money, and the seller has little incentive to help you leave. Start the migration on day one, assign one accountable owner per service, and plan to be finished with a few months of margin. If your plan only works if nothing goes wrong, it's not a plan.
+
+Let's recap. A carve-out buys a perimeter, not a company, so you have to build the company inside it. Allocated costs are not standalone costs, and a gap in recurring cost gets multiplied by the deal multiple. The TSA is a bridge with a price, a service standard, and an end date, and the real risks are the hidden services, the slipped migration, and the dual-running cash. For lenders, one-time separation costs may be capped as addbacks, so model them against your covenants. And in freight, entity, authority, insurance, and carrier payments are day-one items, not integration items.
+
+Here's your question for today. Imagine that for ninety days, your business unit loses access to every shared system, person, and contract it borrows from the rest of the company. Which three things break first, and who owns fixing each one?
+
+Next time, in lesson 59, we move into Restructuring: out-of-court deals, Chapter 11, and 363 sales.
+
+Key takeaways:
+- A carve-out buys a perimeter, not a standalone company: allocated parent costs are not standalone costs, and because the multiple magnifies every recurring dollar, a one and a half million dollar cost gap at eight times is a twelve million dollar price issue.
+- A TSA is a priced, time-limited bridge: draft it around functions and service levels, include extension, partial termination, data and migration help, and clean-team rules, and treat the end date as a deadline by starting migration on day one.
+- Model separation costs, dual-running, and TSA fees in the thirteen-week cash flow and against credit agreement addback caps, and move broker authority, insurance, customer consents, and carrier payment mechanics onto the day-one list.
