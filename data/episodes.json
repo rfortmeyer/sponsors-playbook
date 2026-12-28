@@ -927,6 +927,22 @@
         "Model separation costs, dual-running, and TSA fees in the thirteen-week cash flow and against credit agreement addback caps, and move broker authority, insurance, customer consents, and carrier payment mechanics onto the day-one list."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 58,
+      "title": "Restructuring: out-of-court deals, Chapter 11, and 363 sales",
+      "file": "lesson-59.mp3",
+      "bytes": 6569734,
+      "duration": "0:13:41",
+      "pub_date": "Mon, 28 Dec 2026 19:55:18 +0000",
+      "generated": "20261228195518",
+      "words": 2284,
+      "takeaways": [
+        "Restructuring is a choice among out-of-court amendments, Chapter 11, and 363 sales, and priority of claims decides who bears the loss. Sponsor new money is a bet, and you can size it by its break-even probability of recovery.",
+        "In a freight brokerage, value is carrier and shipper trust and people, so speed matters; map broker authority, surety bond, carrier payment mechanics, and contract assignability before any filing or sale.",
+        "As COO and General Counsel, start early, keep a reconciled thirteen-week cash flow, document board process, review preference and insider payments, and design retention plans with counsel."
+      ],
+      "tts": "openai:default"
     }
   ]
 }

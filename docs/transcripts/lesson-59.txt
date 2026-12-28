@@ -1,0 +1,81 @@
+The Sponsor's Playbook
+Lesson 59: Restructuring: out-of-court deals, Chapter 11, and 363 sales
+
+Welcome to The Sponsor's Playbook. This is lesson 59: Restructuring: out-of-court deals, Chapter 11, and 363 sales.
+
+It's a Tuesday morning, and the CFO asks for ten minutes before the board call. Freight volumes have been soft for two years. Spot rates fell, your margins got squeezed, and a big shipper just moved half its lanes to a competitor. Trailing earnings are down by half. Your revolver availability is shrinking because eligible receivables are shrinking. Two of your biggest carriers have asked about quick pay, which is a polite way of asking whether you'll still be here in sixty days. And the lender's counsel just sent a note that begins, "We are reviewing our rights."
+
+This is the lesson nobody wants and everybody eventually needs. Today we cover the three main paths when a capital structure no longer fits the business: out-of-court deals, Chapter 11, and 363 sales. In this lesson we're treating restructuring as a tool, not a failure. The tool works best when you pick it early.
+
+Start with the core question. Restructuring is what happens when the business may be worth more than nothing, but less than the debt on top of it. Whoever owns the value gets decided by priority. Secured lenders come first, then unsecured creditors, then equity. That ordering is the spine of everything today.
+
+The first path is out of court. This is a negotiated deal between the company and its lenders, with no judge. The common forms are a waiver, which forgives a covenant breach once. Then there's an amendment, which resets the covenants. Next comes a forbearance agreement, where lenders agree not to exercise remedies for a set period while you work something out. And there's an amend-and-extend, where maturity moves out in exchange for fees, a higher margin, and tighter controls. In deeper trouble, you may see an exchange offer, where lenders swap old debt for new debt or equity, sometimes at a discount.
+
+The strength of the out-of-court route is speed, privacy, and cost. Customers and carriers may never hear about it. The weakness is that you generally need each affected lender to agree. Changing payment terms, maturity, or interest usually needs every affected lender, or at least a very high majority. Holdouts can block you. Anyone who isn't at the table, like trade vendors or landlords, isn't bound.
+
+Now a word on a more aggressive cousin. In recent years, some companies and sponsors have done what are called liability management transactions. Examples are moving assets to unrestricted subsidiaries, or an uptier, where a majority of lenders lend new money at a higher priority and exchange their old debt into it. These have been heavily litigated. Outcomes have turned on the exact words in the credit agreement, and excluded lenders have won some of those fights. For you as General Counsel, the point is simple. If someone proposes a creative structure, the risk is not just whether the documents allow it. It's whether you want a lawsuit with your own lenders in the middle of a turnaround.
+
+The second path is Chapter 11. This is a court-supervised process under the United States Bankruptcy Code. Four features matter most.
+
+First, the automatic stay. The moment you file, most collection actions and lien enforcement stop. That buys time.
+
+Second, debtor-in-possession financing, or DIP. It's new money, approved by the court, with priority over most existing claims. Often the existing lenders provide it, sometimes with a roll-up, meaning part of their old debt gets converted into the new priority loan. For a freight broker, a DIP often replaces the revolver, so it keeps carrier payments flowing.
+
+Third, the plan. A plan of reorganization sorts claims into classes. A class accepts if holders of at least two-thirds of the dollar amount, and more than half the number of claims that actually vote, say yes. If at least one impaired class accepts, the court can sometimes impose the plan on dissenting classes. That's called a cramdown. But it requires the plan to be fair and equitable, which brings in the absolute priority rule. A senior class has to be paid in full before a junior class gets anything, unless the senior class agrees otherwise.
+
+Fourth, executory contracts. In Chapter 11 the company can generally assume contracts it wants, reject the ones it doesn't, and in many cases assign them to a buyer even over an anti-assignment clause. Contract clauses that say "if you file bankruptcy, we can terminate" are generally unenforceable. But to assume a contract, you must cure existing defaults.
+
+There's also a faster version called a prepackaged plan. You negotiate with lenders and solicit votes before filing, so the case itself might take weeks rather than a year.
+
+The third path is the 363 sale. Section 363 of the Bankruptcy Code lets a company in Chapter 11 sell assets, including all or substantially all of its business, with court approval. A buyer can take the assets free and clear of liens and most claims. That's powerful. A buyer gets a clean business and doesn't inherit the old debt or most historic liabilities.
+
+A typical 363 process works like this. The company signs an agreement with an initial bidder, called the stalking horse. The court approves bidding procedures, which often include a breakup fee for the stalking horse if someone else wins. That fee is commonly a low single-digit percentage of price, though it varies and courts scrutinize it. Other bidders can then show up and bid higher in an auction. Secured lenders usually have the right to credit bid, meaning they bid their debt instead of cash. That sets a practical floor in many cases. After the sale, the leftover shell pays out proceeds according to priority, usually through a plan or liquidation.
+
+Now, let's make this concrete with a worked example.
+
+Your freight brokerage has four hundred million dollars in revenue. Two years ago, earnings were twenty-eight million. Today they're fourteen million. Debt is a ninety million dollar term loan plus a twenty-five million dollar revolver, fully drawn. That's one hundred fifteen million dollars of debt, more than eight times current earnings. Your covenant is breached. The sponsor owns the equity.
+
+Option one is out of court. Lenders will waive the breach for two quarters if the sponsor puts in fifteen million dollars of new equity, and that cash pays down debt. Debt drops from one hundred fifteen to one hundred million. They also charge a fee, raise the margin, and require a monthly cash report and a restructuring advisor.
+
+Is that worth it to the sponsor? Suppose the business recovers to twenty-two million in earnings, and sells at seven times. That's one hundred fifty-four million dollars of enterprise value. Subtract one hundred million of debt, and equity is worth fifty-four million. If it doesn't recover, equity is worth zero and the fifteen million is gone. So the sponsor has to believe the odds of recovery are better than roughly fifteen divided by fifty-four, which is about twenty-eight percent. That's the simple decision rule. It's not exact, because there are fees and time, but it frames the bet.
+
+Option two is a 363 sale. A strategic buyer offers eighty-four million dollars as a stalking horse. Take away roughly six million in professional fees and other costs, and about seventy-eight million is available to lenders. Lenders are owed one hundred fifteen. So they recover about sixty-eight percent. Equity gets nothing.
+
+Now look at it from the lenders' side. If the out-of-court plan works, they get paid in full. If it fails, they may get something like the sale outcome, or worse, because a failed turnaround bleeds value. A brokerage is asset-light. Its value is receivables, customer relationships, the carrier network, and the people. Those walk out the door fast if the news turns bad. So lenders often prefer the deal where the sponsor puts in fresh cash, because it improves their position without a filing. But if the sponsor won't put in money, or the plan isn't credible, lenders will lean toward the sale, or toward taking the keys.
+
+Notice the leverage. The sponsor's equity is an option. Lenders hold the priority. Each side is negotiating over who bears the risk of the next two quarters.
+
+Now, what does this mean for you as COO and General Counsel?
+
+First, you're not the decision-maker on the capital structure. The board and the sponsor are, along with the lenders. But you run the thing that preserves value. In freight brokerage, value is trust. Carriers need to believe you'll pay. Shippers need to believe their freight will move. If a Chapter 11 filing causes carriers to refuse loads, the business you're selling shrinks every week.
+
+So build the operational plan first. Know your broker authority and your surety bond requirements, because federal rules require brokers to maintain financial security and a lapse in authority can stop you from operating. Map your carrier payment mechanics. Decide in advance how you'll handle quick pay, and how you'll handle carriers who claim they can pursue the shipper directly for unpaid freight. That happens, and it puts your customers in a bad spot. In a filing, you may ask the court for permission to keep paying certain critical vendors or carriers. Prepare that list before you need it.
+
+Second, as General Counsel, you manage the process risks. In a distressed situation, directors and officers face sharper scrutiny. Fiduciary duties run to the corporation, and when a company is insolvent, creditors can gain standing to pursue claims on its behalf. So get independent advice, consider an independent director or special committee for any sponsor-related decisions, and keep clean minutes. Look at your D and O insurance, including the tail coverage.
+
+Also look backward. Payments to creditors in the ninety days before filing can be clawed back as preferences, and for insiders the lookback is one year. Dividends, tax distributions, management fees, and sponsor-affiliated payments can be challenged if the company was insolvent or became insolvent as a result. We touched on restricted payments and tax distributions in lesson 56. In distress, those same payments get reviewed with a magnifying glass. Sponsor loans can be pushed down in priority or recharacterized as equity if the facts look bad. Also, remember the Supreme Court's Purdue Pharma decision in 2024. Courts generally can't force nonconsensual releases of third parties, so releases for sponsors and directors now depend more on consent, and you should not assume one will be available.
+
+Third, retention. Your people are the asset. But paying retention bonuses to insiders in bankruptcy is tightly restricted. Courts allow incentive plans tied to real performance targets far more easily than pure stay-bonuses. So design retention early, with counsel, and focus on the branch managers, the carrier-sales leads, and the data team who can't be replaced in a quarter. And if you have a new branch business unit that's still burning cash, expect the sponsor and lenders to ask hard questions about whether it's funded, paused, or cut. Have the numbers ready.
+
+Fourth, how will the other parties look at you? The sponsor will want options and time. The board will want a process that protects the directors. Lenders will want a thirteen-week cash flow, which you remember from lesson 58, updated weekly and reconciled to actual cash. They'll want a financial advisor and, often, milestones, such as delivering a business plan by a certain date or launching a sale process. They'll also lean on the numbers discipline we discussed in lessons 52 and 53. If your adjusted EBITDA, your covenant EBITDA, and your cash flow tell three different stories, you lose credibility at the exact moment you need it.
+
+Let's cover common mistakes.
+
+The first is waiting too long. Restructuring options shrink as cash shrinks. With six months of liquidity you can negotiate. With six weeks, the lender writes the terms. So start the conversation when the forecast shows a problem, not when the covenant is breached.
+
+The second is assuming that Chapter 11 is just a pause button. It isn't. It's expensive, public, and operationally disruptive. In a brokerage, where customers can reroute freight overnight, a long case can destroy the value you're trying to protect. That's why many freight and logistics cases lean on prepacks or quick 363 sales, rather than long, open-ended reorganizations.
+
+The third is neglecting the contract and compliance details. In a 363 sale, the buyer will pick which contracts to take. You'll owe cure costs on any contract assigned. Customer contracts, carrier agreements, software licenses, and leases all need review. Also check whether your authority, insurance, and permits can transfer, or whether the buyer needs its own. A buyer who can't get your operating authority on day one is a buyer who may walk.
+
+Quick recap.
+
+Out-of-court deals are faster, quieter, and cheaper, but need broad lender agreement. Chapter 11 gives you a stay, new money, and a way to bind holdouts, at the cost of time, publicity, and disruption. A 363 sale lets a buyer purchase the business free and clear through a court-supervised auction, and lenders often shape it through credit bidding. Priority decides who gets paid, and the sponsor's decision to add fresh equity is a bet on recovery, so it needs a clear break-even probability. As COO and General Counsel, protect carrier trust, review past payments, document board process, plan retention carefully, and keep one set of reconciled numbers.
+
+Here's your question for today. If your lender called next week and said they were reviewing their rights, which three carriers, three customers, and three employees would you call first, and what could you honestly tell them?
+
+Tomorrow, in our final lesson, the capstone: thinking like a sponsor.
+
+Key takeaways:
+- Restructuring is a choice among out-of-court amendments, Chapter 11, and 363 sales, and priority of claims decides who bears the loss. Sponsor new money is a bet, and you can size it by its break-even probability of recovery.
+- In a freight brokerage, value is carrier and shipper trust and people, so speed matters; map broker authority, surety bond, carrier payment mechanics, and contract assignability before any filing or sale.
+- As COO and General Counsel, start early, keep a reconciled thirteen-week cash flow, document board process, review preference and insider payments, and design retention plans with counsel.
