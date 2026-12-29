@@ -943,6 +943,22 @@
         "As COO and General Counsel, start early, keep a reconciled thirteen-week cash flow, document board process, review preference and insider payments, and design retention plans with counsel."
       ],
       "tts": "openai:default"
+    },
+    {
+      "lesson_idx": 59,
+      "title": "Capstone: thinking like a sponsor",
+      "file": "lesson-60.mp3",
+      "bytes": 5928376,
+      "duration": "0:12:21",
+      "pub_date": "Tue, 29 Dec 2026 17:02:41 +0000",
+      "generated": "20261229170241",
+      "words": 2098,
+      "takeaways": [
+        "A sponsor underwrites the equity: value grows through EBITDA growth, debt paydown, and only sometimes multiple expansion, so assume a flat multiple and show where the return comes from.",
+        "Time and downside matter as much as the base case: missing earnings, a delayed exit, or a one-turn lower multiple each cut returns materially, so run downside cases and prepare for exit early.",
+        "As COO and General Counsel, translate every initiative into EBITDA, cash, risk, and timing, keep one reconciled set of numbers for sponsor, board, and lenders, and surface bad news early."
+      ],
+      "tts": "openai:default"
     }
   ]
 }

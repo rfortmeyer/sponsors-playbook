@@ -1,0 +1,75 @@
+The Sponsor's Playbook
+Lesson 60: Capstone: thinking like a sponsor
+
+Welcome to The Sponsor's Playbook. This is lesson 60: Capstone: thinking like a sponsor.
+
+Picture a Tuesday board meeting. You walk in with a strong update. Your new branch in the Southeast hit its volume target. Recruiting filled every open sales seat. Compliance closed out the audit with no findings. You feel good.
+
+Then the sponsor's partner asks one question. "If we sold this company in three years, what would the equity be worth, and what has to be true for that number to happen?"
+
+Nobody has a clean answer. Everything you reported was good, but none of it was connected to that question.
+
+That gap is what this final lesson is about. Over fifty-nine lessons, you've learned the pieces: leverage, covenants, addbacks, quality of earnings, structures, exits, and restructurings. Today we put them into one frame. Thinking like a sponsor doesn't mean thinking like a financier. It means seeing your company the way the owner of the equity sees it, so you can run it, and defend it, in a language everyone in the room shares.
+
+Start with the core idea. A sponsor buys a company to sell it. Everything flows from that. The sponsor raised money from investors, those investors expect it back with a return, and the fund has a life measured in years. So at every moment the sponsor is asking one thing: how does the equity value grow between now and exit?
+
+There are three sources of that growth. The first is earnings growth, usually measured as EBITDA. The second is debt paydown, using the company's cash flow to shrink what's owed, so more of the sale price belongs to equity holders. The third is multiple expansion, selling at a higher multiple of earnings than you paid.
+
+Experienced sponsors treat the third one as a bonus, not a plan. Multiples move with credit markets and buyer appetite, and you don't control them. Earnings growth and cash generation are the part management controls. So when a sponsor says "we underwrite to a flat multiple," they mean: assume we sell at the price multiple we paid, and show me where the return comes from. That's why, in the continuation vehicle lesson and the rollover lesson, the answer kept coming back to earnings growth and debt paydown.
+
+Two measures turn all this into a scorecard. One is the multiple on invested capital: how many dollars come back for each dollar put in. The other is the internal rate of return, which adds time. The same multiple earned faster is a better return. Time is an input that people forget. A good result that takes seven years can be a mediocre result.
+
+Let's work an example, with a freight brokerage, and keep the numbers round.
+
+A sponsor buys your company at ten times EBITDA. EBITDA is 20 million dollars, so the enterprise value is 200 million. The sponsor finances it with 100 million of debt, which is five times EBITDA, and 100 million of equity. To keep things simple, ignore fees and management equity for now.
+
+Now the plan. Over five years, EBITDA grows from 20 million to 30 million. Along the way, the company generates cash and pays debt down from 100 million to 70 million. The sponsor sells at the same ten times.
+
+Walk through the exit. Ten times 30 million is 300 million of enterprise value. Subtract the 70 million of remaining debt. Equity is worth 230 million. The sponsor put in 100 million, so that's a 2.3 times multiple on invested capital. Over five years, that works out to roughly an 18 percent annual return.
+
+Now ask where the 130 million of gain came from. Earnings grew by 10 million, and at ten times, that's 100 million of value. Debt paydown contributed 30 million. Multiple expansion contributed nothing, because we held it flat. So roughly three quarters of the gain came from EBITDA growth, and one quarter from cash flow. That is a sponsor's mental map of your business.
+
+Now stress it, the way a sponsor would. Suppose EBITDA reaches only 25 million, not 30. Exit value is 250 million, less the same 70 million of debt, so equity is 180 million. That's 1.8 times, or about 12 to 13 percent a year. Missing the earnings goal by a third of the growth cost half a turn of return. In reality the debt paydown might also be lower, because less earnings means less cash. So it's worse than this.
+
+Now suppose you hit 30 million but the sale slips to year seven. Same 2.3 times, but spread over seven years. The annual return falls to roughly 12 to 13 percent. Nothing went wrong with the business. The clock just ran.
+
+And suppose you hit 30 million on time, but the market only pays nine times. Nine times 30 is 270 million, less 70 million of debt, leaves 200 million. That's 2.0 times, about 15 percent a year. A one-turn drop in the multiple costs 30 million of equity value.
+
+So the sponsor's questions all become clear. Can we grow EBITDA, and how fast? Can we convert it to cash? Can we sell on time? And what happens to the equity if any one of those slips? That last question, the downside, is the one the continuation vehicle lesson stressed. A base case you can hit, and downside cases you've actually run.
+
+Now, what does this mean for you, as COO and General Counsel? Take the three groups who will judge your company: the sponsor, the board, and the lenders. Each looks at the same business from a different angle.
+
+The sponsor is looking at the equity bridge we just walked through. Every initiative you run is, to them, a bet with a cost, a return, and a timeline. Your new branch startup is a good example. To you, it's a growth engine. To a sponsor, it's a cash drain now in return for earnings later. They'll ask how much cumulative loss you expect, how many months until a branch breaks even, and what a mature branch contributes. If you can say, "Each branch burns about 600 thousand dollars over eighteen months and then earns about 900 thousand a year," you've turned a story into an investment case. They can then compare it to other uses of the same dollars. That comparison is what capital allocation is.
+
+The board looks at governance and the plan. Is management hitting the approved budget? Are risks surfacing early? Does the board have a clean record of how decisions were made? Directors have duties, and in a stressed situation, as lesson 59 showed, the quality of the process becomes evidence. As General Counsel, you are the person who keeps that process clean. You also keep the consent rights from lesson 55 workable, so the investor is protected and the branches can still move quickly.
+
+Lenders look at something different. They're not paid out of equity upside. They want predictable cash flow, covenant headroom, and collateral. Notice that the lenders and the sponsor can see the same quarter very differently. A quarter with heavy branch investment may be fine for the sponsor, because it builds future EBITDA. But it can squeeze a leverage covenant. That's why you reconcile deal EBITDA to covenant EBITDA, as we discussed in lesson 53, and why you check addback caps before you commit to spending.
+
+Here is how to put that into practice. First, connect your function to one of the three levers: earnings, cash, or risk and timing. Recruiting is earnings, through productive sales hires and lower turnover. Marketing is earnings, through customer acquisition cost and payback. Data and development may be earnings through margin, or cash through collections, or risk through better controls. Legal and compliance are mostly risk and timing. A clean broker authority, a valid surety bond, enforceable customer contracts, and clean entity records protect the exit date and the price. Lesson 56 said it plainly: a tax step-up worth 10 to 15 percent of price is a value item, not paperwork.
+
+Second, keep a single reconciled set of numbers, as lesson 52 insisted. The sponsor's model, the board deck, the lender compliance certificate, and the eventual data room should all tell the same story. If they don't, someone will find out, and the finding will cost you credibility, and probably price.
+
+Third, think about exit from day one. A buyer pays a multiple of verified earnings. So improvements need to show in reported results well before a sale process. The quality of earnings work, the legal clean-up, and the change-of-control review take time. If you start them in the launch quarter, you're too late.
+
+Fourth, understand your own position. If you hold equity, a rollover, or an incentive plan, you now have a personal stake in the waterfall. Lesson 57 said use separate counsel and disclose discussions to the board. A sponsor-minded executive knows that their own incentives are part of the structure too.
+
+Now, common mistakes. I see three.
+
+The first is treating the sponsor as a skeptic to be managed, rather than a partner to be informed. Executives who only show good news lose the sponsor's trust the first time a bad quarter appears. Sponsors expect volatility. In freight, they know about rate cycles and margin squeezes. What they don't forgive is surprise. Bring the problem early, with a range of outcomes and a plan, and you stay in control of the conversation.
+
+The second mistake is optimizing the metric instead of the business. When everyone is focused on EBITDA, it's tempting to defer recruiting, cut compliance spend, push carrier payments out, or stretch the definition of a start-up loss. Some of that might lift a quarter. But a buyer's accountants will find it, and a buyer's diligence will price it. Lesson 52 warned against managing the numbers at the expense of the business. In a brokerage, the business is carrier trust, shipper trust, and people. Damage those, and the earnings you protected are worth less than the earnings you lost.
+
+The third mistake is ignoring structure until it matters. Holdco and opco layers, redemption rights, rollover terms, credit agreement restrictions, and contract assignment clauses all seem remote in a good year. Then a refinancing, a sale, or a restructuring arrives, and the answers are in documents nobody has read for years. The sponsor mindset is to read the documents before you need them. Ask what your agreements say about change of control, who can sign for the broker authority, and what the restricted payment limits allow. It's boring work, and it's worth a lot of money when the moment comes.
+
+Let me pull the whole course together. The path ran like this. You started with how a fund is built and how a deal is financed. You learned that debt amplifies both gains and losses, and that covenants and lenders shape what you can do. You learned how sponsors create value through growth, cash, and discipline. And in this last module, you studied how it ends: exit preparation, sell-side diligence, continuation vehicles, minority capital, structures, rollovers, carve-outs, and restructuring. Across all of them, one logic held. Value comes from verified earnings, cash conversion, a sound structure, and time. Priority of claims decides who bears the loss when things go wrong. And trust, with customers, carriers, lenders, and investors, is what lets you move quickly in both good times and bad.
+
+So, a short recap. A sponsor underwrites the equity, not the operations. Equity value grows through earnings, debt paydown, and, only sometimes, multiple. In our example, 20 million of EBITDA growing to 30 million, with 30 million of debt paid down, turned 100 million of equity into 230 million. Missing earnings, missing the date, or losing a turn of multiple each cost real return. Your job is to connect what you do to those levers, keep one set of numbers, document and clean up early, and bring the sponsor, board, and lenders bad news before they find it.
+
+Here's your question for today, and for the road beyond this course. Pick the one initiative you're running right now that you care about most. If your sponsor asked you to explain it in terms of added EBITDA, cash required, risk, and the date it shows up in reported results, what would you say? And if you can't answer that in two minutes, what do you need to learn by Friday?
+
+That's the end of the course, so there's no next lesson. Thank you for spending these mornings with me, and good luck putting the playbook to work.
+
+Key takeaways:
+- A sponsor underwrites the equity: value grows through EBITDA growth, debt paydown, and only sometimes multiple expansion, so assume a flat multiple and show where the return comes from.
+- Time and downside matter as much as the base case: missing earnings, a delayed exit, or a one-turn lower multiple each cut returns materially, so run downside cases and prepare for exit early.
+- As COO and General Counsel, translate every initiative into EBITDA, cash, risk, and timing, keep one reconciled set of numbers for sponsor, board, and lenders, and surface bad news early.
